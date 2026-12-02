@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Twins in Warehouse Operations – Literature Review Dashboard</title>
+<meta name="description" content="Systematic literature review on digital twins for warehouse and logistics operations: PRISMA counts, source matrix, research gaps and a filterable list of 73 papers.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+<style>
+  body { font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  .card { background:#fff; border:1px solid #e2e8f0; border-radius:0.75rem; }
+  th.sortable { cursor:pointer; user-select:none; }
+  tr.paper:hover { background:#eef2ff; cursor:pointer; }
+  details > summary { cursor:pointer; }
+  .tab-on { background:#4f46e5; color:#fff; }
+  .tab-off { background:#fff; color:#334155; }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+<header class="bg-slate-900 text-white">
+  <div class="max-w-6xl mx-auto px-4 py-10">
+    <p class="text-emerald-400 text-sm font-semibold uppercase tracking-wide">Systematic literature review · Business Analytics (DE0750) · RTU</p>
+    <h1 class="text-3xl md:text-4xl font-bold mt-2">Digital Twins for Warehouse and Logistics Operations</h1>
+    <p class="mt-3 text-slate-300 max-w-3xl">What do we really know about digital twins in warehouses? This page shows how the papers were found and selected, what the seven most relevant studies say, where they disagree, and which questions are still open.</p>
+    <p class="mt-4 text-sm text-slate-400">Jakob Praus · Search date: 2 December 2026 · Source: OpenAlex, DOIs checked with Crossref</p>
+    <nav class="mt-6 flex flex-wrap gap-2 text-sm">
+      <a href="#prisma" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">Search &amp; PRISMA</a>
+      <a href="#charts" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">Charts</a>
+      <a href="#tools" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">Tool evidence</a>
+      <a href="#matrix" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">Source matrix</a>
+      <a href="#gaps" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">Synthesis &amp; gaps</a>
+      <a href="#papers" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">All papers</a>
+      <a href="#refs" class="px-3 py-1 rounded-full bg-slate-800 hover:bg-indigo-600">References</a>
+    </nav>
+  </div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-8 space-y-12">
+
+<!-- KPI cards -->
+<section aria-label="Key numbers" class="grid grid-cols-2 md:grid-cols-5 gap-4">
+  <div class="card p-4"><p class="text-xs uppercase text-slate-500">Records found</p><p class="text-3xl font-bold text-slate-900">415</p><p class="text-xs text-slate-500">OpenAlex, 2019–2026</p></div>
+  <div class="card p-4"><p class="text-xs uppercase text-slate-500">Duplicates removed</p><p class="text-3xl font-bold text-slate-900">2</p><p class="text-xs text-slate-500">413 unique records</p></div>
+  <div class="card p-4"><p class="text-xs uppercase text-slate-500">Excluded in screening</p><p class="text-3xl font-bold text-slate-900">340</p><p class="text-xs text-slate-500">4 written rules</p></div>
+  <div class="card p-4 border-indigo-300"><p class="text-xs uppercase text-indigo-600">Included papers</p><p class="text-3xl font-bold text-indigo-700">73</p><p class="text-xs text-slate-500">72 with DOI, 1 with URL</p></div>
+  <div class="card p-4 border-emerald-300"><p class="text-xs uppercase text-emerald-700">Read in full text</p><p class="text-3xl font-bold text-emerald-700">7</p><p class="text-xs text-slate-500">source matrix</p></div>
+</section>
+
+<!-- PRISMA -->
+<section id="prisma">
+  <h2 class="text-2xl font-bold text-slate-900">Search strategy and PRISMA flow</h2>
+  <div class="grid md:grid-cols-2 gap-6 mt-4">
+    <div class="card p-5">
+      <h3 class="font-semibold text-slate-900">Search string</h3>
+      <pre class="mt-2 text-xs bg-slate-900 text-emerald-300 p-3 rounded-lg whitespace-pre-wrap">("digital twin" OR "digital twins") AND (warehouse OR warehousing OR "distribution center" OR "distribution centre" OR intralogistics OR "material handling")</pre>
+      <ul class="mt-3 text-sm space-y-1 list-disc pl-5">
+        <li>Database: OpenAlex (API), search in title and abstract</li>
+        <li>Years 2019–2026, document types article and review, language English</li>
+        <li>Result: 415 records (397 articles, 18 reviews); 394 with DOI, 370 with abstract</li>
+        <li>A wider test search without the warehouse terms in title or abstract gave 2,190 records and was not used</li>
+      </ul>
+      <h3 class="font-semibold text-slate-900 mt-5">Exclusion rules</h3>
+      <table class="mt-2 w-full text-sm">
+        <tbody>
+          <tr class="border-t"><td class="py-1 pr-2 font-mono text-xs">E1</td><td>Not published in a journal</td><td class="text-right font-semibold">23</td></tr>
+          <tr class="border-t"><td class="py-1 pr-2 font-mono text-xs">E2</td><td>"Digital twin" is not in the title</td><td class="text-right font-semibold">221</td></tr>
+          <tr class="border-t"><td class="py-1 pr-2 font-mono text-xs">E3</td><td>Warehouse context too weak</td><td class="text-right font-semibold">88</td></tr>
+          <tr class="border-t"><td class="py-1 pr-2 font-mono text-xs">E4</td><td>Manual exclusion after reading title and abstract</td><td class="text-right font-semibold">8</td></tr>
+          <tr class="border-t border-slate-400"><td></td><td class="py-1 font-semibold">Total excluded</td><td class="text-right font-bold">340</td></tr>
+        </tbody>
+      </table>
+      <p class="mt-4 text-sm text-slate-600"><span class="font-semibold">Limitation:</span> only one database was searched. Search Smart rates OpenAlex as "limited" for systematic keyword searching, so some papers that Scopus or Web of Science would find may be missing. Two more papers were found later through citation mapping (see Tool evidence).</p>
+    </div>
+    <div class="card p-5">
+      <h3 class="font-semibold text-slate-900">PRISMA funnel</h3>
+      <div class="h-80 mt-2"><canvas id="funnelChart" aria-label="PRISMA funnel chart" role="img"></canvas></div>
+      <p class="text-xs text-slate-500 mt-2">DOI check of the 73 included papers: 69 confirmed in Crossref with matching title, 3 registered at doi.org with another agency, 1 paper has no DOI (URL only), 0 not found. Full-text PDFs obtained: 31.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Charts -->
+<section id="charts">
+  <h2 class="text-2xl font-bold text-slate-900">The literature in numbers</h2>
+  <div class="grid md:grid-cols-3 gap-6 mt-4">
+    <div class="card p-5 md:col-span-2">
+      <h3 class="font-semibold text-slate-900">Papers per year</h3>
+      <p class="text-sm text-slate-600">Interest grows fast: 272 of the 415 records found (66%) are from 2025 or 2026.</p>
+      <div class="h-72 mt-2"><canvas id="yearChart" aria-label="Bar chart of papers per year" role="img"></canvas></div>
+    </div>
+    <div class="card p-5">
+      <h3 class="font-semibold text-slate-900">Research method of the 7 full-text papers</h3>
+      <p class="text-sm text-slate-600">Only one study measures results in many sites.</p>
+      <div class="h-72 mt-2"><canvas id="methodChart" aria-label="Doughnut chart of research methods" role="img"></canvas></div>
+    </div>
+    <div class="card p-5">
+      <h3 class="font-semibold text-slate-900">Open access (73 included)</h3>
+      <div class="h-56 mt-2"><canvas id="oaChart" aria-label="Doughnut chart of open access status" role="img"></canvas></div>
+    </div>
+    <div class="card p-5 md:col-span-2">
+      <h3 class="font-semibold text-slate-900">Journals with the most included papers</h3>
+      <div class="h-56 mt-2"><canvas id="journalChart" aria-label="Bar chart of journals" role="img"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<!-- Tools -->
+<section id="tools">
+  <h2 class="text-2xl font-bold text-slate-900">Evidence from the AI research tools</h2>
+  <p class="text-sm text-slate-600 mt-1">Each tool was used for one step. Weak results are reported, not hidden.</p>
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 mt-4 text-sm">
+    <div class="card p-4"><h3 class="font-semibold text-indigo-700">Search Smart</h3><p class="mt-1">Scopus and Web of Science are rated better for systematic keyword searching than OpenAlex. OpenAlex was kept because it is open and its API makes every count repeatable. This limit is stated above.</p></div>
+    <div class="card p-4"><h3 class="font-semibold text-indigo-700">Consensus</h3><p class="mt-1">Question: "Do digital twins improve the operational performance of warehouses and intralogistics systems?" Consensus Meter: 11 papers, 100% "yes". Consensus itself warns that most evidence comes from single-site case studies.</p></div>
+    <div class="card p-4"><h3 class="font-semibold text-indigo-700">Elicit</h3><p class="mt-1">73 of 73 records uploaded; 50 analysed in a table. 13 rows show a measured result, 17 describe an evaluation without a number, 20 show no measured outcome. One checked row was wrong, so the table was not used to judge papers.</p></div>
+    <div class="card p-4"><h3 class="font-semibold text-indigo-700">ResearchRabbit</h3><p class="mt-1">71 of 73 papers matched. Citation mapping proposed two relevant papers that the search string missed: Coelho et al. (2021) and Le &amp; Fan (2024). Both DOIs were checked in Crossref. They are listed in the references but are not part of the 73.</p></div>
+    <div class="card p-4"><h3 class="font-semibold text-indigo-700">NotebookLM</h3><p class="mt-1">7 full-text PDFs, 3 prompts. Citation check of 3 inline citations: 1 fully supported, 2 only partly supported. Because of this, every number in the source matrix was checked again in the PDF text.</p></div>
+    <div class="card p-4"><h3 class="font-semibold text-indigo-700">Paperpal</h3><p class="mt-1">The synthesis paragraph was polished with "Make Academic" and the grammar check. One sentence was corrected by hand afterwards. Draft and polished version are both shown below.</p></div>
+  </div>
+</section>
+
+<!-- Matrix -->
+<section id="matrix">
+  <h2 class="text-2xl font-bold text-slate-900">Source matrix: seven papers read in full text</h2>
+  <p class="text-sm text-slate-600 mt-1">Selection: peer-reviewed journal, 2023 or later, the warehouse digital twin is the main subject, and together the papers cover different methods.</p>
+  <div class="card mt-4 overflow-x-auto">
+    <table class="w-full text-sm">
+      <thead class="bg-slate-100 text-left text-xs uppercase text-slate-600">
+        <tr><th class="p-3">Paper</th><th class="p-3">Method and data</th><th class="p-3">Digital twin and process</th><th class="p-3">Main result</th><th class="p-3">Limits named by the authors</th></tr>
+      </thead>
+      <tbody id="matrixBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<!-- Synthesis and gaps -->
+<section id="gaps">
+  <h2 class="text-2xl font-bold text-slate-900">Synthesis and research gaps</h2>
+
+  <h3 class="font-semibold text-slate-900 mt-5">Where the papers disagree</h3>
+  <div class="grid md:grid-cols-2 gap-4 mt-3 text-sm">
+    <div class="card p-4"><p class="font-semibold">1. How strong is the evidence?</p><p class="mt-1">Li et al. (2026) measure gains in 146 centres. Guerrazzi et al. (2024) and Drissi Elbouzidi et al. (2025) each study one site for a short time. Rizqi et al. (2024) and Pracucci (2024) report no measured effect in a real warehouse. The general benefit figures repeated in reviews are larger than what most case studies in this set can show.</p></div>
+    <div class="card p-4"><p class="font-semibold">2. Technology or organisation?</p><p class="mt-1">Li et al. (2026), Rizqi et al. (2024) and Alam et al. (2026) explain success with data quality, algorithms and standards. Ali et al. (2026) rank learning and training practices highest, and Pracucci (2024) starts from the needs of the workers.</p></div>
+    <div class="card p-4"><p class="font-semibold">3. How mature is the technology?</p><p class="mt-1">Li et al. (2026) show a twin at industrial scale, but inside one company and with proprietary software. Rizqi et al. (2024) argue that without a standard "each industry will have its own DT". Both can be true: mature inside one firm, not mature between firms.</p></div>
+    <div class="card p-4"><p class="font-semibold">4. Can enterprise systems deliver the data?</p><p class="mt-1">Guerrazzi et al. (2024) feed their twin from WMS and ERP, but with a file export once per day. Drissi Elbouzidi et al. (2025) show that the WMS has no activity data for most resources, so the twin must create these data itself.</p></div>
+  </div>
+
+  <h3 class="font-semibold text-slate-900 mt-8">Three research gaps for Business Informatics</h3>
+  <div class="grid md:grid-cols-3 gap-4 mt-3 text-sm">
+    <div class="card p-4 border-t-4 border-t-emerald-500"><p class="text-xs uppercase text-emerald-700 font-semibold">Gap 1</p><p class="font-semibold text-slate-900">The economic value is not measured</p><p class="mt-2">Alam et al. (2026) state that ROI and long-term financial sustainability "have not been thoroughly explored". The other six papers do not use the terms ROI, return on investment or payback at all; they report operational measures only. Rizqi et al. (2024) ask for "an economical way to implement DT".</p><p class="mt-2 text-slate-600"><span class="font-semibold">Missing:</span> studies that compare the cost of a warehouse digital twin with its financial benefit, especially for small and medium enterprises.</p></div>
+    <div class="card p-4 border-t-4 border-t-emerald-500"><p class="text-xs uppercase text-emerald-700 font-semibold">Gap 2</p><p class="font-semibold text-slate-900">Weak integration with enterprise information systems</p><p class="mt-2">Guerrazzi et al. (2024) name the "lack of integration between IT systems" as a barrier. Drissi Elbouzidi et al. (2025) say the twin should "pull data from and push insights to" existing systems. Rizqi et al. (2024) propose a standard but do not implement it physically. The only large deployment (Li et al., 2026) is proprietary.</p><p class="mt-2 text-slate-600"><span class="font-semibold">Missing:</span> tested, open reference architectures for a two-way, near real-time link between digital twin, WMS and ERP.</p></div>
+    <div class="card p-4 border-t-4 border-t-emerald-500"><p class="text-xs uppercase text-emerald-700 font-semibold">Gap 3</p><p class="font-semibold text-slate-900">Adoption and long-term use are not studied</p><p class="mt-2">Ali et al. (2026) find that organisational factors matter most, but with six experts, and they ask for "real-world testing". Pracucci (2024) collects user needs but has no results from use. Guerrazzi et al. (2024) observe managers using the twin for only six days.</p><p class="mt-2 text-slate-600"><span class="font-semibold">Missing:</span> long-term field studies that measure whether managers and workers really use the twin, and how it changes their decisions.</p></div>
+  </div>
+
+  <h3 class="font-semibold text-slate-900 mt-8">Synthesis paragraph</h3>
+  <div class="mt-3 inline-flex rounded-lg border border-slate-300 overflow-hidden text-sm" role="tablist">
+    <button id="tabPolished" class="px-4 py-2 tab-on" role="tab" aria-selected="true">Polished with Paperpal</button>
+    <button id="tabDraft" class="px-4 py-2 tab-off" role="tab" aria-selected="false">Own draft</button>
+  </div>
+  <div class="card p-5 mt-3 leading-relaxed">
+    <p id="paraPolished">Recent research consistently indicates that digital twins can facilitate decision-making in warehouse operations; however, the robustness of the evidence varies significantly. Li et al. (2026) provide the most compelling findings, demonstrating that their digital twin for parcel sorting, implemented in 146 distribution centers, enhanced average sorting throughput by 10.56%. In contrast, Guerrazzi et al. (2024) and Drissi Elbouzidi et al. (2025) each evaluated a digital twin in a single operational warehouse, focusing on picking strategies and carbon accounting, albeit for limited durations. Conversely, Rizqi et al. (2024) remain at the simulation stage, while Pracucci (2024) offers a design without accompanying test results. The authors present differing views on the determinants of a successful digital twin. Li et al. (2026) and Rizqi et al. (2024) emphasize the significance of data, algorithms, and standards. In contrast, Ali et al. (2026) argue that organizational practices, such as collaborative learning and training, are the primary success factors. Alam et al. (2026) further highlight that return on investment remains insufficiently examined, and none of the other six studies addresses it. While technical benefits are demonstrated in isolated cases, the economic value, integration with enterprise systems, and employee adoption remain underexplored.</p>
+    <p id="paraDraft" class="hidden">Recent studies agree that digital twins can support decisions in warehouses, but the strength of the evidence differs a lot. Li et al. (2026) report the strongest results: their digital twin for parcel sorting runs in 146 distribution centres and increased average sorting throughput by 10.56%. Guerrazzi et al. (2024) and Drissi Elbouzidi et al. (2025) each tested a digital twin in one real warehouse, for picking strategies and for carbon accounting, but only for a short period. In contrast, Rizqi et al. (2024) stay at the level of simulation, and Pracucci (2024) presents a design without test results. The authors also disagree about what makes a digital twin successful. Li et al. (2026) and Rizqi et al. (2024) focus on data, algorithms and standards, while Ali et al. (2026) find that organisational practices such as collaborative learning and training are the most important success factors. Finally, the review by Alam et al. (2026) notes that return on investment has not been thoroughly explored, and none of the other six papers reports it. Overall, the technical benefits are shown in single cases, but the economic value, the integration with enterprise systems and the adoption by employees are still weakly studied.</p>
+  </div>
+</section>
+
+<!-- Papers table -->
+<section id="papers">
+  <h2 class="text-2xl font-bold text-slate-900">All 73 included papers</h2>
+  <p class="text-sm text-slate-600 mt-1">Click a row to open the paper (DOI link, new tab). Click a column title to sort.</p>
+  <div class="card p-4 mt-4">
+    <div class="grid md:grid-cols-5 gap-3 text-sm">
+      <label class="md:col-span-2">Search<input id="q" type="search" placeholder="Title, author or journal" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2"></label>
+      <label>Year<select id="fYear" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2"><option value="">All years</option></select></label>
+      <label>Type<select id="fType" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2"><option value="">All types</option><option value="article">Article</option><option value="review">Review</option></select></label>
+      <label>Access<select id="fOa" class="mt-1 w-full border border-slate-300 rounded-lg px-3 py-2"><option value="">All</option><option value="1">Open access</option><option value="0">Closed</option></select></label>
+    </div>
+    <div class="mt-3 flex flex-wrap items-center gap-4 text-sm">
+      <label class="inline-flex items-center gap-2"><input id="fShort" type="checkbox" class="h-4 w-4"> Only the 7 full-text papers</label>
+      <button id="reset" class="px-3 py-1 rounded-lg border border-slate-300 hover:bg-slate-100">Reset filters</button>
+      <span id="count" class="ml-auto font-semibold text-indigo-700" aria-live="polite"></span>
+    </div>
+    <div class="overflow-x-auto mt-3">
+      <table class="w-full text-sm">
+        <thead class="bg-slate-100 text-left text-xs uppercase text-slate-600">
+          <tr>
+            <th class="p-2 sortable" data-k="year">Year</th>
+            <th class="p-2 sortable" data-k="authors">Authors</th>
+            <th class="p-2 sortable" data-k="title">Title</th>
+            <th class="p-2 sortable" data-k="journal">Journal</th>
+            <th class="p-2 sortable" data-k="type">Type</th>
+            <th class="p-2 sortable" data-k="oa">Access</th>
+            <th class="p-2 sortable text-right" data-k="cited">Cited by</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+    <p class="text-xs text-slate-500 mt-2">"Cited by" and open-access status come from OpenAlex on the search date.</p>
+  </div>
+</section>
+
+<!-- References -->
+<section id="refs">
+  <h2 class="text-2xl font-bold text-slate-900">References (APA 7)</h2>
+  <details class="card p-4 mt-4" open>
+    <summary class="font-semibold">Seven papers of the source matrix</summary>
+    <ol id="refList" class="mt-3 space-y-2 text-sm pl-1"></ol>
+  </details>
+  <details class="card p-4 mt-3">
+    <summary class="font-semibold">Two papers found through citation mapping (ResearchRabbit)</summary>
+    <ol class="mt-3 space-y-2 text-sm pl-1">
+      <li>Coelho, F., Relvas, S., &amp; Barbosa-Póvoa, A. P. (2021). Simulation-based decision support tool for in-house logistics: The basis for a digital twin. <em>Computers &amp; Industrial Engineering, 153</em>, Article 107094. <a class="text-indigo-700 underline" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.cie.2020.107094">https://doi.org/10.1016/j.cie.2020.107094</a></li>
+      <li>Le, T. V., &amp; Fan, R. (2024). Digital twins for logistics and supply chain systems: Literature review, conceptual framework, research potential, and practical challenges. <em>Computers &amp; Industrial Engineering, 187</em>, Article 109768. <a class="text-indigo-700 underline" target="_blank" rel="noopener" href="https://doi.org/10.1016/j.cie.2023.109768">https://doi.org/10.1016/j.cie.2023.109768</a></li>
+    </ol>
+  </details>
+</section>
+
+</main>
+
+<footer class="bg-slate-900 text-slate-400 text-sm">
+  <div class="max-w-6xl mx-auto px-4 py-6">
+    <p>Assignment for the guest workshop of Prof. Ingars Eriņš, course DE0750 Business Analytics, Riga Technical University. All counts come from the project log (prisma_log.md). Bibliographic data: OpenAlex and Crossref. Tools used: OpenAlex API, Search Smart, Consensus, Elicit, ResearchRabbit, NotebookLM, Paperpal; data preparation and this page were made with the help of an AI coding assistant (Claude Code).</p>
+  </div>
+</footer>
+
+<script>
+const PAPERS = /*PAPERS*/;
+const MATRIX = [
+  {p:"Li et al. (2026)", j:"Nature Communications", doi:"10.1038/s41467-026-76915-4", m:"Field deployment and field test; 146 parcel distribution centres (about 30% of the company's centres)", d:"Parcel-sorting twin fed by industrial IoT data, with a tree-search optimiser; process: sorting", r:"Average sorting throughput +10.56%, peak +7.72%, recirculated parcels −60.81%, compared with the method used in the field before", l:"Needs good operational data; high computing effort; limited adaptability; the twin software is proprietary"},
+  {p:"Alam et al. (2026)", j:"ICT Express", doi:"10.1016/j.icte.2026.01.009", m:"Literature review of AI-based digital twins in warehouses", d:"Many types; processes: routing of vehicles, storage, task allocation", r:"Collects results of other studies (for example 11.11% higher efficiency for Q-learning route planning); says that economic effects and ROI \"have not been thoroughly explored\"", l:"No own empirical data; human–AI collaboration is \"still in its early stages\""},
+  {p:"Ali et al. (2026)", j:"Logistics", doi:"10.3390/logistics10040073", m:"Expert study with the Best–Worst Method; 6 experts with more than 10 years of experience; Gurgaon, India", d:"No twin built; ranks 9 critical success factors for adoption", r:"Top factors: collaborative learning (weight 0.188), contextual training (0.170), gamification elements (0.153)", l:"Small expert group from one region; no real-world test; effects over time not studied"},
+  {p:"Drissi Elbouzidi et al. (2025)", j:"Cleaner Logistics and Supply Chain", doi:"10.1016/j.clscn.2025.100287", m:"Single case study; 28,000 m² warehouse of a logistics service provider in France", d:"Carbon-accounting twin that uses WMS and sensor data; process: all warehouse activities", r:"Twin results differ by 12–23% from conventional carbon accounting; it shows hotspots that the standard method hides (employee commuting, packaging)", l:"One site; data gaps filled with assumptions; up-front investment and link to existing WMS are barriers"},
+  {p:"Rizqi et al. (2024)", j:"Decision Analytics Journal", doi:"10.1016/j.dajour.2024.100509", m:"Simulation study; one smart warehouse in Taiwan", d:"Twin in FlexSim based on the Asset Administration Shell standard; process: capacity of automated guided vehicles", r:"A standard architecture that can monitor, control and optimise; best load capacity found for 5 vehicles", l:"\"Does not reach the physical implementation stage\"; asks for \"an economical way to implement DT\""},
+  {p:"Guerrazzi et al. (2024)", j:"Flexible Services and Manufacturing Journal", doi:"10.1007/s10696-024-09554-w", m:"Single case study; logistics hub of a tyre distributor; 30 days (24 for validation, 6 for use)", d:"Simulation twin fed with WMS, ERP and PLC data at the end of each day; process: picking and outbound loading", r:"Average cycle-time error below 5% in validation; 198 scenarios; an early completion point gives faster picking (260 s) but more overlaps (32) than a late one (415 s, 3 overlaps)", l:"Short period, no seasonal effects; barriers in practice: lack of specialists and \"lack of integration between IT systems\""},
+  {p:"Pracucci (2024)", j:"Applied Sciences", doi:"10.3390/app14156835", m:"Design study with user stories; one engineer-to-order manufacturer", d:"Design of a twin with IoT, BIM and AI; process: outdoor warehouse, optimisation and safety", r:"26 user stories, 19 of them (73%) about efficiency; \"preliminary testing results are not yet available\"", l:"One use case; impact on KPIs still has to be measured"}
+];
+const REFS = [
+  ["Alam, M. M., Ugli, R. A. N., Tanha, K. J., & Jun, T. (2026). AI-enhanced digital twin systems for warehouse logistics optimization: A review of challenges with solutions and future directions. ", "ICT Express, 12", "(2), 459–479.", "10.1016/j.icte.2026.01.009"],
+  ["Ali, S. S., Marmolejo-Saucedo, J. A., Piedra, R. L., & Weber, G.-W. (2026). Integrating digital twins into smart warehousing: A practice-based view framework for identifying and prioritizing critical success factors. ", "Logistics, 10", "(4), Article 73.", "10.3390/logistics10040073"],
+  ["Drissi Elbouzidi, A., Rosin, F., Pellerin, R., Lamouri, S., & Ait El Cadi, A. (2025). Leveraging digital twins for enhanced sustainable warehouse management. ", "Cleaner Logistics and Supply Chain, 17", ", Article 100287.", "10.1016/j.clscn.2025.100287"],
+  ["Guerrazzi, E., Mininno, V., & Aloini, D. (2024). Balancing picking and outbound loading efficiency in an SBS/RS through a digital twin. ", "Flexible Services and Manufacturing Journal", ". Advance online publication.", "10.1007/s10696-024-09554-w"],
+  ["Li, R., Zhang, W., Tian, Y., Liu, R., Huang, B., Liao, L., Song, X., Qin, X., Zhang, H., Cui, S., & Huang, C. (2026). Digital twin based sorting optimization for parcel distribution centers in logistics networks. ", "Nature Communications, 17", "(1), Article 10199.", "10.1038/s41467-026-76915-4"],
+  ["Pracucci, A. (2024). Designing digital twin with IoT and AI in warehouse to support optimization and safety in engineer-to-order manufacturing process for prefabricated building products. ", "Applied Sciences, 14", "(15), Article 6835.", "10.3390/app14156835"],
+  ["Rizqi, Z. U., Chou, S.-Y., & Cahyo, W. N. (2024). A simulation-based digital twin for smart warehouse: Towards standardization. ", "Decision Analytics Journal, 12", ", Article 100509.", "10.1016/j.dajour.2024.100509"]
+];
+
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const INDIGO = "#4f46e5", EMERALD = "#10b981", SLATE = "#94a3b8";
+Chart.defaults.font.family = 'ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif';
+Chart.defaults.color = "#475569";
+
+// PRISMA funnel
+new Chart(document.getElementById("funnelChart"), {
+  type: "bar",
+  data: { labels: ["Records found", "After removing duplicates", "After E1 (journal only)", "After E2 (title)", "After E3 (context)", "Included after E4", "Read in full text"],
+    datasets: [{ data: [415, 413, 390, 169, 81, 73, 7], backgroundColor: [SLATE, SLATE, SLATE, SLATE, SLATE, INDIGO, EMERALD], borderRadius: 4 }] },
+  options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false },
+      tooltip: { callbacks: { label: c => c.parsed.x + " records" } } },
+    scales: { x: { beginAtZero: true, grid: { color: "#e2e8f0" } }, y: { grid: { display: false } } } },
+  plugins: [{ id: "labels", afterDatasetsDraw(ch) { const {ctx} = ch; ctx.save(); ctx.fillStyle = "#0f172a"; ctx.font = "600 12px sans-serif"; ctx.textBaseline = "middle";
+      ch.getDatasetMeta(0).data.forEach((b, i) => ctx.fillText(ch.data.datasets[0].data[i], b.x + 6, b.y)); ctx.restore(); } }]
+});
+
+// Papers per year
+const YEARS = ["2019","2020","2021","2022","2023","2024","2025","2026"];
+new Chart(document.getElementById("yearChart"), {
+  type: "bar",
+  data: { labels: YEARS, datasets: [
+    { label: "Records found (415)", data: [8,12,14,29,33,47,122,150], backgroundColor: SLATE, borderRadius: 4 },
+    { label: "Included (73)", data: [1,2,5,1,12,9,16,27], backgroundColor: INDIGO, borderRadius: 4 } ] },
+  options: { maintainAspectRatio: false, plugins: { legend: { position: "bottom" } },
+    scales: { y: { beginAtZero: true, grid: { color: "#e2e8f0" } }, x: { grid: { display: false } } } }
+});
+
+// Methods of the 7 full-text papers
+new Chart(document.getElementById("methodChart"), {
+  type: "doughnut",
+  data: { labels: ["Single-site case study (2)", "Multi-site field deployment (1)", "Literature review (1)", "Expert study (1)", "Simulation study (1)", "Design study (1)"],
+    datasets: [{ data: [2,1,1,1,1,1], backgroundColor: ["#4f46e5","#10b981","#0ea5e9","#f59e0b","#64748b","#e11d48"], borderColor: "#fff", borderWidth: 2 }] },
+  options: { maintainAspectRatio: false, cutout: "55%", plugins: { legend: { position: "bottom", labels: { boxWidth: 12 } } } }
+});
+
+// Open access
+const oaYes = PAPERS.filter(p => p.oa).length;
+new Chart(document.getElementById("oaChart"), {
+  type: "doughnut",
+  data: { labels: [`Open access (${oaYes})`, `Closed (${PAPERS.length - oaYes})`], datasets: [{ data: [oaYes, PAPERS.length - oaYes], backgroundColor: [EMERALD, SLATE], borderColor: "#fff", borderWidth: 2 }] },
+  options: { maintainAspectRatio: false, cutout: "55%", plugins: { legend: { position: "bottom", labels: { boxWidth: 12 } } } }
+});
+
+// Journals
+const jc = {}; PAPERS.forEach(p => { jc[p.journal] = (jc[p.journal] || 0) + 1; });
+const topJ = Object.entries(jc).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 6);
+new Chart(document.getElementById("journalChart"), {
+  type: "bar",
+  data: { labels: topJ.map(x => x[0].length > 44 ? x[0].slice(0, 42) + "…" : x[0]), datasets: [{ data: topJ.map(x => x[1]), backgroundColor: INDIGO, borderRadius: 4 }] },
+  options: { indexAxis: "y", maintainAspectRatio: false, plugins: { legend: { display: false } },
+    scales: { x: { beginAtZero: true, ticks: { precision: 0 }, grid: { color: "#e2e8f0" } }, y: { grid: { display: false } } } }
+});
+
+// Source matrix
+document.getElementById("matrixBody").innerHTML = MATRIX.map(r =>
+  `<tr class="border-t align-top"><td class="p-3"><a class="font-semibold text-indigo-700 underline" target="_blank" rel="noopener" href="https://doi.org/${esc(r.doi)}">${esc(r.p)}</a><br><span class="text-xs text-slate-500 italic">${esc(r.j)}</span></td><td class="p-3">${esc(r.m)}</td><td class="p-3">${esc(r.d)}</td><td class="p-3">${esc(r.r)}</td><td class="p-3">${esc(r.l)}</td></tr>`).join("");
+
+// References
+document.getElementById("refList").innerHTML = REFS.map(r =>
+  `<li>${esc(r[0])}<em>${esc(r[1])}</em>${esc(r[2])} <a class="text-indigo-700 underline" target="_blank" rel="noopener" href="https://doi.org/${esc(r[3])}">https://doi.org/${esc(r[3])}</a></li>`).join("");
+
+// Paragraph tabs
+const tP = document.getElementById("tabPolished"), tD = document.getElementById("tabDraft");
+function showPara(polished) {
+  document.getElementById("paraPolished").classList.toggle("hidden", !polished);
+  document.getElementById("paraDraft").classList.toggle("hidden", polished);
+  tP.className = "px-4 py-2 " + (polished ? "tab-on" : "tab-off"); tD.className = "px-4 py-2 " + (polished ? "tab-off" : "tab-on");
+  tP.setAttribute("aria-selected", polished); tD.setAttribute("aria-selected", !polished);
+}
+tP.onclick = () => showPara(true); tD.onclick = () => showPara(false);
+
+// Table
+const $ = id => document.getElementById(id);
+[...new Set(PAPERS.map(p => p.year))].sort((a, b) => b - a).forEach(y => $("fYear").insertAdjacentHTML("beforeend", `<option>${y}</option>`));
+let sortK = "year", sortDir = -1;
+function render() {
+  const q = $("q").value.trim().toLowerCase(), y = $("fYear").value, t = $("fType").value, oa = $("fOa").value, sh = $("fShort").checked;
+  let rows = PAPERS.filter(p => (!q || (p.title + " " + p.authors + " " + p.journal).toLowerCase().includes(q)) && (!y || String(p.year) === y) && (!t || p.type === t) && (oa === "" || String(+p.oa) === oa) && (!sh || p.short));
+  rows.sort((a, b) => { const x = a[sortK], z = b[sortK]; return (typeof x === "number" || typeof x === "boolean" ? (x - z) : String(x).localeCompare(String(z))) * sortDir || a.title.localeCompare(b.title); });
+  $("count").textContent = `${rows.length} of ${PAPERS.length} papers`;
+  $("tbody").innerHTML = rows.map(p => `<tr class="paper border-t align-top" tabindex="0" data-url="${esc(p.url)}">
+    <td class="p-2">${p.year}</td><td class="p-2 whitespace-nowrap">${esc(p.authors)}</td>
+    <td class="p-2"><a class="text-indigo-700 hover:underline" target="_blank" rel="noopener" href="${esc(p.url)}">${esc(p.title)}</a>${p.short ? ' <span class="ml-1 text-xs bg-emerald-100 text-emerald-800 rounded px-1.5 py-0.5 whitespace-nowrap">full text</span>' : ""}</td>
+    <td class="p-2 italic">${esc(p.journal)}</td><td class="p-2 capitalize">${esc(p.type)}</td>
+    <td class="p-2">${p.oa ? '<span class="text-emerald-700">Open</span>' : '<span class="text-slate-500">Closed</span>'}</td><td class="p-2 text-right">${p.cited}</td></tr>`).join("")
+    || `<tr><td colspan="7" class="p-6 text-center text-slate-500">No paper matches these filters.</td></tr>`;
+  document.querySelectorAll("th.sortable").forEach(th => { th.textContent = th.textContent.replace(/ [▲▼]$/, "") + (th.dataset.k === sortK ? (sortDir > 0 ? " ▲" : " ▼") : ""); });
+}
+["q", "fYear", "fType", "fOa", "fShort"].forEach(id => $(id).addEventListener("input", render));
+$("reset").onclick = () => { $("q").value = ""; $("fYear").value = ""; $("fType").value = ""; $("fOa").value = ""; $("fShort").checked = false; render(); };
+document.querySelectorAll("th.sortable").forEach(th => th.onclick = () => { const k = th.dataset.k; if (k === sortK) sortDir = -sortDir; else { sortK = k; sortDir = (k === "year" || k === "cited") ? -1 : 1; } render(); });
+$("tbody").addEventListener("click", e => { if (e.target.closest("a")) return; const tr = e.target.closest("tr.paper"); if (tr) window.open(tr.dataset.url, "_blank", "noopener"); });
+$("tbody").addEventListener("keydown", e => { if (e.key === "Enter") { const tr = e.target.closest("tr.paper"); if (tr) window.open(tr.dataset.url, "_blank", "noopener"); } });
+render();
+</script>
+</body>
+</html>
