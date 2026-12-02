@@ -1,0 +1,414 @@
+﻿openalex_id,year,doi,title,decision
+W7240533485,2026,https://doi.org/10.5281/zenodo.24632876,AI-Driven Adaptive PLC Programming Framework for Intelligent Industrial Automation and Real-Time Process Optimization,E1 not a journal publication
+W7240250174,2026,https://doi.org/10.14738/tecs.1406.12661,Production Flow Improvement and Value Stream Mapping in Digitally Enabled Lean Manufacturing: An Integrated Framework Linking Digital Enablers to Sustainability Outcomes,E2 digital twin not in title
+W7239769086,2026,https://doi.org/10.3390/su182311986,A Digital-Twin Framework for Near-Miss Analysis and Lean Improvement in Automated Intralogistics: Implications for Sustainable Manufacturing,E2 digital twin not in title
+W7239853488,2026,https://doi.org/10.3390/app162311694,An Adaptive Discrete-Event Simulation Methodology That Connects the Assessment of Industry 4.0 Technologies with the Planning of Their Industrial Integration in Smart Manufacturing and Warehousing,E2 digital twin not in title
+W7238756646,2026,https://doi.org/10.4018/ijisscm.428491,A Study on Digital Twin-Driven Supply Chain Logistics in Smart Manufacturing,E3 warehouse context too weak
+W7235378974,2026,https://doi.org/10.1007/s00170-026-19543-y,Intelligent multi-objective warehouse scheduling using reinforcement learning integrated with tri-optimization scheduler,E2 digital twin not in title
+W7225313669,2026,https://doi.org/10.1016/j.dte.2026.100147,Digital twin-enabled end-to-end spatial–temporal traceability for intralogistics operations,INCLUDED
+W7225169904,2026,https://doi.org/10.1016/j.future.2026.108904,From silos to trust: A conceptual framework and multi-agent architecture for engineering policy-aware digital twin federation,E3 warehouse context too weak
+W7225226088,2026,https://doi.org/10.3390/technologies14110711,Technology Integration in Warehouse Storage and Dispatch Operations: A Field-Grounded State-of-the-Art Review and Research Agenda for Latin American Distribution Centers,E2 digital twin not in title
+W7229651731,2026,https://doi.org/10.33545/2618060x.2026.v9.i11sd.90950,"Artificial intelligence for smarter agricultural supply chains: Market forecasting, risk management and operational efficiency",E2 digital twin not in title
+W7237136419,2026,https://doi.org/10.5281/zenodo.24387496,DIGITAL TWIN AND AI-ASSISTED MODEL PREDICTIVE CONTROL FOR ENERGY-EFFICIENT COLD-STORAGE WAREHOUSES: A REPRODUCIBLE NUMERICAL ASSESSMENT,INCLUDED
+W7239348751,2026,https://doi.org/10.5281/zenodo.24489661,PRODUCT-TEMPERATURE-AWARE DIGITAL TWIN AND QUALITY-AWARE MPC FOR COLD-STORAGE WAREHOUSES: A REPRODUCIBLE NUMERICAL STUDY,INCLUDED
+W7222888924,2026,https://doi.org/10.5281/zenodo.23430590,"Artificial Intelligence in Pharmaceutical Manufacturing and Quality Assurance: Applications, Opportunities, Challenges, and Future Perspectives",E1 not a journal publication
+W7222449425,2026,https://doi.org/10.18664/1994-7852.217.2026.372815,DECISION MAKING ON THE ORGANIZATION OF LOCOMOTIVE DEPOT WAREHOUSE MANAGEMENT UNDER LIMITED INFORMATION,E2 digital twin not in title
+W7222827608,2026,https://doi.org/10.30574/wjaets.2026.21.1.0430,CONTEXT-AWARE DIGITAL TWIN ARCHITECTURES FOR REAL-TIME TRANSPORTATION AND WAREHOUSE OPTIMIZATION IN CLOUD-NATIVE SUPPLY CHAIN PLATFORMS,INCLUDED
+W7221781645,2026,https://doi.org/10.1007/s40032-026-01454-2,An Integrated Order Postponement Framework for Multi-Stage Production-Logistics Synchronization in Smart Manufacturing,E2 digital twin not in title
+W7221038740,2026,https://doi.org/10.1111/itor.70281,Impacts of Edge AI/agentic AI on supply chain management and operations research,E2 digital twin not in title
+W7221360357,2026,,"Analisis Evaluasi Keberhasilan Sistem Informasi Distribution Center System (DCS) Pada Distribution Center PT Sumber Alfaria Trijaya, Tbk Alang Alang Lebar Wilayah Palembang Menggunakan Model Delone Dan Mclean",E2 digital twin not in title
+W7223470449,2026,https://doi.org/10.32983/2222-4459-2026-8-300-310,Digitalization and Integration of Commercial and LogisticProcesses As a Driver of Enterprise Development,E2 digital twin not in title
+W7220382829,2026,https://doi.org/10.70818/pjaei.v03i02.0279,"Smart Infrastructure Systems: Integrating AI, Building Information Modeling, and Sustainable Materials for Enhanced Construction Safety",E2 digital twin not in title
+W7220471432,2026,https://doi.org/10.4108/eetsis.14737,Supply Chain Resilience Optimization Integrating Transformers and Multi-Agent Reinforcement Learning,E2 digital twin not in title
+W7218363182,2026,https://doi.org/10.36887/2524-0455-2026-4-41,Evolutionary transformation and ontology of logistics systems in the context of national economic development,E2 digital twin not in title
+W7222821177,2026,https://doi.org/10.47392/eclearnix.2026.b071,"Intelligent Warehouse Transformation: Enterprise Strategies for Modern WMS, Automation, and Omnichannel Supply Chain Execution",E2 digital twin not in title
+W7222933650,2026,https://doi.org/10.55041/ijsrem68110,"AI and Automation in Manufacturing: Applications, Benefits, Challenges, and Future Scope",E2 digital twin not in title
+W7214921066,2026,https://doi.org/10.38124/ijisrt/26sep1187,Hierarchical Reinforcement Learning for Multi-Robot Task Allocation and Path Planning in Digital Twin Enabled Smart Warehouses,INCLUDED
+W7223973845,2026,https://doi.org/10.7862/rz.2026.hss.29,Development of logistics in the context of the digital revolution,E2 digital twin not in title
+W7214779363,2026,https://doi.org/10.1007/s13218-026-00927-x,Digital Twins as a Necessary Foundation for Deploying Physical AI on the Shop Floor,E3 warehouse context too weak
+W7214671467,2026,https://doi.org/10.67014/jadeia.v1i1.0030,Physics Informed Constrained Reinforcement Learning for Carbon-Regulated Cold Chain Inventory with Digital Twins,E3 warehouse context too weak
+W7214682177,2026,https://doi.org/10.5194/isprs-archives-l-4-w2-2026-55-2026,From Information Silos to Integrated Ecosystems: A GIS–BIM Data-Driven Framework for the Pietrafitta Innovation Hub,E2 digital twin not in title
+W7225141603,2026,https://doi.org/10.62441/actainnovations.v63i1s.3035,EVENT-BASED PREDICTIVE EXCEPTION MANAGEMENT ARCHITECTURE FOR TRANSPORTATION AND WAREHOUSE MANAGEMENT SYSTEMS IN HIGH-VOLUME OMNICHANNEL SUPPLY CHAINS,E2 digital twin not in title
+W7225787598,2026,https://doi.org/10.62441/actainnovations.vi.3124,AGENTIC CONTROL TOWERS FOR SAP EWM AND TM EXCEPTION MANAGEMENT,E2 digital twin not in title
+W7213949267,2026,https://doi.org/10.1016/j.cie.2026.112385,Building smart sustainable warehouses using sustainable value framework: an integrated ISM-DEMATEL framework,E2 digital twin not in title
+W7213367414,2026,https://doi.org/10.55041/ijcope.v2i9.113,"Spectral-Scale Operators for Battery Digital Twins, Connected Mobility, And Integrity-Gated Quantum Logistics",E3 warehouse context too weak
+W7208833438,2026,https://doi.org/10.70382/ajsitr.v13i9.078,Artificial Intelligence for Green Logistics in Emerging Economies: A Policy Framework for Nigeria's Sustainable Development,E2 digital twin not in title
+W7207804907,2026,https://doi.org/10.55041/ijcope.v2i9.010,IOT-Enabled FKF–FKL Spectral Analysis for Intelligent and Resilient Supply Chains,E2 digital twin not in title
+W7204885056,2026,https://doi.org/10.33545/2618060x.2026.v9.i9sa.6457,Digital ergonomics and AI-based evaluation in agricultural work systems,E2 digital twin not in title
+W7202211681,2026,https://doi.org/10.22214/ijraset.2026.84554,Modernization of Jute Mills through Advanced Technologies,E2 digital twin not in title
+W7212034323,2026,https://doi.org/10.64388/irev10i2-1722178,Developing an AI-Augmented Warehouse Resilience Framework for Real-Time Disruption Prediction and Adaptive Supply Chain Continuity,E2 digital twin not in title
+W7204813906,2026,https://doi.org/10.3390/computers15090568,An AI-Driven Framework for Automating SME Commercial Workflows with Robotics and Immersive Technologies,E2 digital twin not in title
+W7204253485,2026,https://doi.org/10.1038/s41467-026-76915-4,Digital twin based sorting optimization for parcel distribution centers in logistics networks,INCLUDED
+W7204206987,2026,https://doi.org/10.71097/ijsat.v17.i3.11524,"Digital Twins for Real-Time Supply Chain Visibility: Architecture, Use Cases, and Implementation Framework",E3 warehouse context too weak
+W7204119352,2026,https://doi.org/10.56201/ijemt.vol.12.no5.2026.pg1.31,A Review of Advances in AI-AMR Integration for Real-Time Material Flow Optimization in EV Manufacturing,E2 digital twin not in title
+W7203992216,2026,https://doi.org/10.38124/ijisrt/26aug468,"Advanced Inventory Management: A Systematic Review of Control Techniques, Warehouse Design and Digital Transformation in Modern Supply Chains",E2 digital twin not in title
+W7203768758,2026,https://doi.org/10.55041/ijsmt.v2i8.051,"Review of Dust and Noise Pollution Control Technologies in Opencast Mines: Challenges, Emerging Solutions, and Lessons from Indian Coal Fields",E2 digital twin not in title
+W7203827857,2026,https://doi.org/10.3390/futuretransp6040174,Analysis of Smart Port Practices Across the Globe to Evaluate the Status of Bangladeshi Ports and Future Perspectives,E2 digital twin not in title
+W7203829947,2026,https://doi.org/10.3390/s26165284,A Digital Twin-Driven Sensing and Fuzzy Decision Framework for Safety Monitoring of Autonomous Mobile Robot Systems in Intralogistics,INCLUDED
+W7203837639,2026,https://doi.org/10.18623/rvd.v23.8074,DIGITAL LOGISTICS AND INVENTORY MANAGEMENT FOR CALIBRATION EQUIPMENT IN ENERGY PROJECTS,E2 digital twin not in title
+W7221154504,2026,https://doi.org/10.6919/icje.202608_12(8).0011,Digital Twin Visualization Design for Intelligent Warehousing and AGV Scheduling System,INCLUDED
+W7203624483,2026,https://doi.org/10.54254/2753-8818/2026.pu36250,Logistics Systems in Industrial Engineering: An Operations Research Perspective,E2 digital twin not in title
+W7203632666,2026,https://doi.org/10.30564/jees.v8i8.13531,Circular Logistics Engineering: Minimizing Waste and Carbon Footprint,E2 digital twin not in title
+W7201871322,2026,https://doi.org/10.36887/2524-0455-2026-3-8,Intelligent transport systems as a tool for implementing ESG strategies of industrial enterprises,E2 digital twin not in title
+W7202029689,2026,https://doi.org/10.36948/ijfmr.2026.v08i04.85354,Synchronized Supply Chain: Leveraging AI for resilience and visibility in 2026 Automotive Operations,E2 digital twin not in title
+W7213642294,2026,https://doi.org/10.57237/j.wjmst.2026.02.002,Counterfactual Digital Twin: A Robust Optimization Approach for Automated Warehouses Facing Unknown Shocks,INCLUDED
+W7203750146,2026,https://doi.org/10.55041/ijsrem66842,"Intelligent Warehouse Automation Using PLC, IoT and Artificial Intelligence: A Novel Framework for Smart Material Handling Systems",E2 digital twin not in title
+W7225148498,2026,https://doi.org/10.62517/jnse.202617414,Research on Digital Twin-Based Practical Teaching for Intelligent Manufacturing,E3 warehouse context too weak
+W7167927409,2026,https://doi.org/10.30574/ijsra.2026.20.1.1178,Intelligent process optimization for global logistics and fulfillment systems using advanced analytics and automation,E2 digital twin not in title
+W7203739767,2026,https://doi.org/10.21474/jnbms01/141,ARTIFICIAL INTELLIGENCE AND THE FUTURE OF GLOBAL SUPPLY CHAIN LOGISTICS,E2 digital twin not in title
+W7170198645,2026,https://doi.org/10.24891/ggjmut,Fundamentals of loss management in transport and logistics systems for the delivery of perishable agricultural products,E2 digital twin not in title
+W7170131090,2026,https://doi.org/10.1016/j.jmsy.2026.07.009,Coordinated optimization of visual inspection and facility layout in PCB manufacturing under bottleneck drift: A DSE-YOLO and EH-SLP-GA framework,E2 digital twin not in title
+W7169727897,2026,https://doi.org/10.56258/issn.2763-8197.v5n1.p208-222,WAYS TO IMPLEMENT INNOVATION AND AUTOMATION IN LOGISTICS,E2 digital twin not in title
+W7221168880,2026,https://doi.org/10.68406/mme.2026.vol7iss3nm3:28-41,Edge-Adaptive VMamba-UNet for Congestion Prediction in Automated Warehouse Digital Twins,INCLUDED
+W7169529010,2026,https://doi.org/10.5530/bems.12.2.9,How Data and AI Can Optimise Pharmaceutical Supply Chains,E2 digital twin not in title
+W7168024426,2026,https://doi.org/10.1016/j.rcim.2026.103381,Mixed reality and Digital Twins for human–robot training: A comparative study of skill transfer in industrial navigation,E3 warehouse context too weak
+W7168040091,2026,https://doi.org/10.1016/j.ymssp.2026.114678,A data-driven digital twin update technology based on an invertible attention-enhanced conditional invertible neural network,E3 warehouse context too weak
+W7167888380,2026,https://doi.org/10.3390/jtaer21070222,Toward Industry 5.0: An IoT-Enabled Digital Twin for Joint Sustainability and Resilience Optimization in Automated Warehouses,INCLUDED
+W7167469990,2026,https://doi.org/10.1016/j.rcim.2026.103368,Temporal-digital twin-network enabled Out-of-Order synchronized control for production-intralogistics considering disturbance propagation,INCLUDED
+W7225427401,2026,https://doi.org/10.33140/acem.03.03.05,Strategic Digital Twin Architecture for National Energy Logistics Enhancing Operational Resilience through Predictive Simulation and Integrated Risk Intelligence,E3 warehouse context too weak
+W7240220191,2026,https://doi.org/10.22271/27083969.2026.v7.i2a.92441,Digital twin simulation and multiagent coordination for optimising robotic shuttle scheduling in automated storage and retrieval,INCLUDED
+W7167739445,2026,https://doi.org/10.31673/2415-8089.2026.209817,CONCEPTUAL FEATURES OF FORMING INTERNATIONAL LOGISTICS SYSTEMS IN THE DIGITAL ERA,E2 digital twin not in title
+W7168161450,2026,https://doi.org/10.31673/2415-8089.2026.212746,PROPOSALS FOR IMPROVING THE LOGISTICS INVENTORY MANAGEMENT MECHANISM BASED ON DIGITAL TECHNOLOGIES,E2 digital twin not in title
+W7169536506,2026,https://doi.org/10.26855/acc.2026.06.009,Data-driven Pathways for Optimizing Supply Chain Operational Efficiency in Physical Industries,E2 digital twin not in title
+W7166801765,2026,https://doi.org/10.5552/drvind.2026.0263,Application methods of digital twin technology in quality control and management of customised furniture,E3 warehouse context too weak
+W7166085491,2026,https://doi.org/10.36948/ijfmr.2026.v08i03.81678,The Impact of Collaborative Robots in Manufacturing,E2 digital twin not in title
+W7164940657,2026,https://doi.org/10.1007/s42452-026-08990-7,Intelligent warehouse supply chain order picking optimization based on digital twin and genetic algorithm,INCLUDED
+W7164345103,2026,https://doi.org/10.1016/j.rcim.2026.103347,An integrated simulation framework enabling flexible robotic palletizing,E2 digital twin not in title
+W7164359338,2026,https://doi.org/10.36348/gajeb.2026.v08i03.020,RFID-Enabled Inventory Visibility and Warehouse Efficiency in Oil and Gas Supply Chains: A Systematic Literature Review,E2 digital twin not in title
+W7163988715,2026,https://doi.org/10.18623/rvd.v23.6678,DIGITAL SUPPLY CHAIN TRANSFORMATION IN SAUDI INDUSTRIAL MANUFACTURING UNDER VISION 2030,E2 digital twin not in title
+W7162995014,2026,https://doi.org/10.65770/jmjw4287,An End-to-End Material Flow Strategy Framework for Heavy-Duty Electric Vehicle Powertrain Production,E2 digital twin not in title
+W7166838097,2026,https://doi.org/10.64917/ircee.v13.i01.a02,A Comprehensive Framework for Integrating RFID Enabled Internet of Things Architectures with Smart Logistics and Cyber Physical Supply Chains,E2 digital twin not in title
+W7167700525,2026,https://doi.org/10.62517/jbdc.202601213,Research on Optimization of Manufacturing Workshop Facility Layout Based on Simulation and Genetic Algorithm,E2 digital twin not in title
+W7221033343,2026,https://doi.org/10.56975/ijrti.v11i10.301078,Supply Chain Resilience Framework Using Multi Agent Intelligence and Digital Twin,E3 warehouse context too weak
+W7163533121,2026,https://doi.org/10.31673/2786-8362.2026.019813,Information technology of IoT device integration into warehouse management systems,E2 digital twin not in title
+W7225413372,2026,https://doi.org/10.64216/3106-4612.26.05.009,Research on the Application of Digital Twin Technology in Smart Warehouse Management,INCLUDED
+W7162133455,2026,https://doi.org/10.23939/sisn2026.19.458,Multiagent Decision Support Technologies in Corporate Environment: Analytical Review,E2 digital twin not in title
+W7161231623,2026,https://doi.org/10.1016/j.jemet.2026.100007,Leveraging digital technologies in E-waste management,E2 digital twin not in title
+W7161136531,2026,https://doi.org/10.1016/j.clscn.2026.100340,Towards resilient and sustainable smart warehousing: A systematic literature review and multi-dimensional cross-functional framework,E2 digital twin not in title
+W7161181975,2026,https://doi.org/10.1007/s00607-026-01668-3,6G-enabled digital twin-based smart warehouse for supply chain of things,INCLUDED
+W7161139406,2026,https://doi.org/10.51584/ijrias.2026.110400134,A Unified AR Navigation Framework for Indoor and Outdoor Environments Using Point Clouds and GPS,E2 digital twin not in title
+W7160017019,2026,https://doi.org/10.3390/systems14050494,Deliberate Assignment Deferral for Multi-Agent Pickup and Delivery with Deadlines,E2 digital twin not in title
+W7160061761,2026,https://doi.org/10.15199/54.2026.4.1,Cyfrowy bliźniak opakowania z tektury falistej – czy to już możliwe?,E2 digital twin not in title
+W7161387579,2026,,Digital twin technology and sustainable construction logistics in Saudi Arabia: a conceptual model,E1 not a journal publication
+W7156677738,2026,https://doi.org/10.5281/zenodo.19858151,SYSTEMATIC LITERATURE REVIEW ON INTELLIGENT WAREHOUSE MANAGEMENT FOR LOGISTICS,E1 not a journal publication
+W7155685710,2026,https://doi.org/10.55041/isjem06905,Integration of AI in Smart Logistics and Delivery Systems,E2 digital twin not in title
+W7155703628,2026,https://doi.org/10.5281/zenodo.19790056,Industrial IoT(IIoT)-Enabled Robotics-as-a-Service (RaaS),E1 not a journal publication
+W7155417107,2026,https://doi.org/10.1007/s00170-026-18109-2,AI-enabled digital twin framework for reconfigurable robotic palletizing of irregularly shaped products,INCLUDED
+W7166865450,2026,https://doi.org/10.46544/tnl.v26n60.02,Digital Transformation in Commercial Logistics: An Overview of the Adoption of Digital Tools and Automation in Operational Processes,E2 digital twin not in title
+W7154130530,2026,https://doi.org/10.5171/2025.4544125,"A Digital Twin of a Galvanic Production Line in the Unity Environment as a Multi-Agent System for Modeling, Testing and Optimization of Process Flows and Intralogistics Involving Mobile Robots",INCLUDED
+W7154077664,2026,https://doi.org/10.3390/machines14040429,Digital Twin of a Material Handling System Based on a Physical Construction-Kit Model for Educational Applications,INCLUDED
+W7164997973,2026,https://doi.org/10.20998/2313-8890.2026.02.03,LOGISTICS MECHANISMS FOR ENSURING RESILIENCE AND INNOVATIVE DEVELOPMENT OF ENTERPRISES' PRODUCTION POTENTIAL,E2 digital twin not in title
+W7153067274,2026,https://doi.org/10.3991/ijim.v20i07.61239,A Mobile Agent–Based Method for Logistics Coordination Management,E2 digital twin not in title
+W7151477928,2026,https://doi.org/10.3390/su18073635,Maturity Model for Cognitive Twin-Enabled Sustainable Supply Chains,E2 digital twin not in title
+W7148658264,2026,https://doi.org/10.1016/j.clscn.2026.100325,"Sustainable digitalization of manufacturing supply chains: An integrated framework for resilience, efficiency, and circularity",E2 digital twin not in title
+W7163736490,2026,https://doi.org/10.47392/eclearnix.2026.b035,Forecasting Racks-as-a-Service: Translating Demand Signals into Infrastructure Capacity,E2 digital twin not in title
+W7160018591,2026,https://doi.org/10.46783/smart-scm/2026-36-5,Intelligent simulation-based approach to sustainable supply chain design,E2 digital twin not in title
+W7210264606,2026,https://doi.org/10.31442/0235-2494-2026-0-4-217-225,Strategic planning of spatial development of regions based on territorial digital twins for the agro-industrial complex: methodology and toolkit,E3 warehouse context too weak
+W7140481365,2026,https://doi.org/10.3390/logistics10040073,Integrating Digital Twins into Smart Warehousing: A Practice-Based View Framework for Identifying and Prioritizing Critical Success Factors,INCLUDED
+W7134232795,2026,https://doi.org/10.1038/s41598-026-43380-4,Logistics equipment condition monitoring and prediction based on digital twin and machine learning,E3 warehouse context too weak
+W7134190531,2026,https://doi.org/10.1016/j.tifs.2026.105670,Intelligent label systems in fresh food supply chain: from single-function to multi-parameter integration,E2 digital twin not in title
+W7133791058,2026,https://doi.org/10.1080/27525783.2026.2633468,A digital twin simulation framework for assessing the impact of autonomous vehicles on agri-food supply chain performance: a case study,E3 warehouse context too weak
+W7133226299,2026,https://doi.org/10.1177/09544054261420540,Calculation method of dynamic tension of belt conveyor based on digital twins,E3 warehouse context too weak
+W7135087749,2026,https://doi.org/10.1177/29776481261427592,Sustainable Design of Smart Multimodal Urban Logistics in the Era of AI and Low-Altitude Economy,E2 digital twin not in title
+W7138834023,2026,https://doi.org/10.1002/eng2.70671,Application of Embodied Intelligence in Intelligent Warehousing and Logistics Scenarios,E2 digital twin not in title
+W7166447244,2026,https://doi.org/10.2478/bipcm-2026-0007,State-of-the-Art of 3D Printing in Remanufacturing Within Industry 4.0,E2 digital twin not in title
+W7131835711,2026,https://doi.org/10.18421/tem151-03,Augmented Reality Integration in Festo CP Factory: Real-Time Data Visualization via Node-RED and MES4,E2 digital twin not in title
+W7131346279,2026,https://doi.org/10.1016/j.dte.2026.100092,Digital twin-driven joint predictive and optimization scheduling method for parcel sorting systems,E3 warehouse context too weak
+W7129589457,2026,https://doi.org/10.1016/j.jmsy.2026.01.005,Heterogeneous multi-agent fleet control system for material handling in a Software-Defined Factory,E2 digital twin not in title
+W7134166714,2026,https://doi.org/10.71465/fair652,Generative AI-Driven Optimization of Intelligent Supply Chain Decision-Making: Mechanisms and Applications,E2 digital twin not in title
+W7150759092,2026,https://doi.org/10.31548/itees.2025.02.045,MODELING EVALUATION FRAMEWORK FOR ROBOTICS AND DIGITAL TWIN SIMULATION PLATFORMS WITH AN UNREAL ENGINE 5 WAREHOUSE CASE STUDY,INCLUDED
+W7128294255,2026,https://doi.org/10.14207/ejsd.2026.v15n1p703,Adaptive and Sustainable Supply Chain Management under Systemic Instability: Evidence from the COVID-19 Pandemic and the Ukraine Conflict,E2 digital twin not in title
+W7127427437,2026,https://doi.org/10.47772/ijriss.2026.10100211,Intelligent Multi-Agent Reinforcement Learning Architectures for Coordinated Autonomous Logistics and Real-Time Network Optimization,E2 digital twin not in title
+W7124975850,2026,https://doi.org/10.1016/j.icte.2026.01.009,AI-enhanced Digital Twin systems for warehouse logistics optimization: A review of challenges with solutions and future directions,INCLUDED
+W7124751837,2026,https://doi.org/10.1007/s00170-026-17403-3,Digital twin based full lifecycle warehousing system for aviation MRO materials,INCLUDED
+W7124426965,2026,https://doi.org/10.1108/ijlm-01-2026-784,"Research agenda and Guest editorial: Metaverse adoption and implementation in logistics and supply chain management: challenges, issues and opportunities",E2 digital twin not in title
+W7120064850,2026,https://doi.org/10.1016/j.eswa.2026.131147,LogiFusion: a semantic-kinetic-dynamic expert system for closed-loop intralogistics decision intelligence,E2 digital twin not in title
+W7122368566,2026,https://doi.org/10.5281/zenodo.18213102,"De-Risking SAP S/4HANA Migrations To Hyperscalers: A ""Strangler Fig"" Pattern Using SNP Glue And AI-Driven Data Validation",E2 digital twin not in title
+W7221613203,2026,https://doi.org/10.68406/jdces.2026.vol4iss1na1:1-13,Causal Temporal Fusion for Twin Temperature Prediction in Cold-Chain Logistics under Vehicle Sensing and Route Data Conditions,E2 digital twin not in title
+W4415317541,2026,https://doi.org/10.1109/tmlcn.2026.3746374,Memory-Augmented Generative AI for Real-Time Wireless Prediction in Dynamic Industrial Environments,E2 digital twin not in title
+W7118123856,2026,https://doi.org/10.1049/dgt2.70022,The Automatic Packing Box Positioning of Production Line in Digital Twin Logistics System Based on YOLOv8,E3 warehouse context too weak
+W7124213625,2025,https://doi.org/10.2478/ama-2025-0084,"Autonomous Mobile Robots in Logistics and Supply Chain Management of Industry 4.0, A Review",E2 digital twin not in title
+W7125600747,2026,https://doi.org/10.1109/tem.2026.3657042,Modeling a Process Shop Floor Digital Twin in Smart Manufacturing: Best Practices From a Case Study,E3 warehouse context too weak
+W7128740194,2026,https://doi.org/10.1016/j.procir.2026.01.017,"Mobile, multimodal, vision-based data acquisition system for passive monitoring in production and intralogistics",E2 digital twin not in title
+W7130510038,2026,https://doi.org/10.1504/ijlsm.2026.151733,Predictive digital twin for 3PL activity,INCLUDED
+W7130705540,2026,https://doi.org/10.2298/tsci2601041l,Digital twin-based intelligent warehouse thermal environment simulation and automated control optimization,INCLUDED
+W7131088277,2026,https://doi.org/10.5281/zenodo.18741166,Cybersecurity Challenges In IoT-Enabled Supply Chains,E1 not a journal publication
+W7140095986,2026,https://doi.org/10.1109/access.2026.3676984,Optimizing Material Flow in Industrial Warehousing: A Human-Centric Industrial Metaverse,E2 digital twin not in title
+W7154147717,2026,https://doi.org/10.1109/comst.2026.3683120,"Advancing Multi-Robot Networks via MLLM-Driven Sensing, Communication, and Computation: A Comprehensive Survey",E2 digital twin not in title
+W7154665332,2026,,Initiatives and Technologies for Smart Urban Logistics and Sustainable Cities,E1 not a journal publication
+W7155516389,2026,https://doi.org/10.33051/2500-2325-2026-1-96-103,Economic aspects of digitalization of dual-use goods and technologies production in the defense industry,E2 digital twin not in title
+W7155620105,2026,https://doi.org/10.36871/ek.up.p.r.2026.05.01.019,DIGITAL TRANSFORMATION OF WAREHOUSE LOGISTICS IN THE METALLURGICAL INDUSTRY BASED ON ARTIFICIAL INTELLIGENCE TECHNOLOGIES,E2 digital twin not in title
+W7160180205,2026,https://doi.org/10.1109/access.2026.3686824,Optimization Methods for Human–Machine Interaction Performance in the Design Phase,E2 digital twin not in title
+W7162879740,2026,https://doi.org/10.5281/zenodo.20464682,From Smart Home to Smart Warehouse : A Comprehensive DIY case study on IoT-Enabled Digital Twins,E1 not a journal publication
+W7162948793,2026,https://doi.org/10.5281/zenodo.20474836,Digital Twin–Enabled Continuous Safety Monitoring in Cement Manufacturing,E1 not a journal publication
+W7163336267,2026,https://doi.org/10.23977/cpcs.2026.100106,Design and Implementation of an Express Warehousing Cloud Platform Based on Multimodal AI,E2 digital twin not in title
+W7165663043,2026,https://doi.org/10.7166/37-1-3254,Smart Warehouse Management Using Digital Twins and Machine Learning,INCLUDED
+W7168132680,2026,https://doi.org/10.1109/jiot.2026.3712321,"Digital Twin-Based UAV Path Planning for Edge IoT Networks: Leveraging Reinforcement Learning, Attention, and Fuzzy Logic",E3 warehouse context too weak
+W7171874615,2026,https://doi.org/10.1109/access.2026.3717950,Digital Twin-Driven Machine Learning and Physics-Informed Data Augmentation for Clutter-Resilient Chipless RFID Decoding in Smart Logistics,"E4 RFID signal decoding, not of warehouse operations"
+W7202194785,2026,https://doi.org/10.4236/oalib.1115751,"Revolutionizing E-Commerce through Artificial Intelligence: Applications, Challenges, and Future Trends",E2 digital twin not in title
+W7203503811,2026,https://doi.org/10.36871/u.i.k.2026.09.01.016,DIGITAL TWIN OF WAREHOUSE ACCOUNTING AS AN IT-SERVICE FOR THE TRANSITION TO SYSTEMIC DIGITAL AUTOMATION AT AN INDUSTRIAL ENTERPRISE,INCLUDED
+W7203974660,2026,https://doi.org/10.56975/ijrar.v13i3.338959,"Artificial Intelligence and Digital Transformation in Supply Chain Management: Trends, Challenges, and Future Directions",E2 digital twin not in title
+W7240213425,2026,https://doi.org/10.17515/resm2026-2359ic0917rs,A digital twin and lean principles framework for real-time waste management on construction sites,E3 warehouse context too weak
+W7117709716,2025,https://doi.org/10.1016/j.rcim.2025.103215,A unified framework for large language model-guided reinforcement learning in digital twin industrial environments,E3 warehouse context too weak
+W7126119582,2025,https://doi.org/10.46687/yt25knz,"ENGINEERING LOGISTICS AND DIGITAL TECHNOLOGIES IN MANUFACTURING SYSTEMS: MODELS, DATA AND INTEGRATION APPROACHES",E2 digital twin not in title
+W7117660843,2025,https://doi.org/10.3390/app16010386,Agent-Based Decentralized Manufacturing Execution System via Employment Network Collaboration,E2 digital twin not in title
+W7157293930,2025,https://doi.org/10.62225/2583049x.2025.5.6.6182,A Systematic Review of AI-Driven Autonomous Mobile Robots (AMR) in Scalable Micro-Fulfillment Centers,E2 digital twin not in title
+W7117251404,2025,https://doi.org/10.21275/sr251212174539,The Role of Automated Assembly Systems in Improving the Precision and Quality of Commercial Trailer Production,E2 digital twin not in title
+W7117124013,2025,https://doi.org/10.54691/5x62k692,Research on Logistics Tracking System for Intelligent Manufacturing Workshop in Shipbuilding based on Digital Twin Automata,E3 warehouse context too weak
+W7117318479,2025,https://doi.org/10.62311/nesx/rp-dp625,Swarm Autonomy at Scale: Graph Neural Control for Industry 5.0 and Disaster Response,E2 digital twin not in title
+W7116422153,2025,https://doi.org/10.5281/zenodo.18002696,A Review of the Recent Developments of Global Industry 4.0 in the Internet of Things (IoT) Market,E1 not a journal publication
+W7124966106,2025,https://doi.org/10.54684/ijmmt.2025.17.3.168,DATA-DRIVEN PLANNING OF A WAREHOUSE USING TX PLANT SIMULATION,E2 digital twin not in title
+W7125970611,2025,https://doi.org/10.35631/jistm.1041019,TECHNOLOGICAL ADVANCEMENTS IN WAREHOUSING AND THEIR IMPLICATIONS FOR SUSTAINABLE LOGISTICS TRANSFORMATION,E2 digital twin not in title
+W7115582661,2025,https://doi.org/10.1016/j.simpat.2025.103246,Towards a digital twin solution for manual order-picking operations in a wholesale distribution center,INCLUDED
+W4417313735,2025,https://doi.org/10.17122/ngdelo-2025-6-237-245,INCREASING THE ENERGY EFFICIENCY OF ARTIFICIAL OIL LIFT BY OPTIMIZATION OF PLACEMENT OF GROUND ELECTRIC WELL EQUIPMENT,E2 digital twin not in title
+W7113903770,2025,https://doi.org/10.1109/lsens.2025.3642424,Digital Twin for Drone Indoor Autonomous Navigation,E3 warehouse context too weak
+W4417200045,2025,https://doi.org/10.65009/qwr5dj80,"AUTOMATED CONVERGENCE: A UNIFIED FRAMEWORK LINKING MANUFACTURING ROBOTICS AND WAREHOUSE INTELLIGENCE FOR RESILIENT, HIGH-THROUGHPUT, AND SOCIALLY INCLUSIVE SUPPLY CHAINS",E2 digital twin not in title
+W4416947460,2025,https://doi.org/10.1007/s11740-025-01400-8,Sensor-Driven PCA–DEA framework for efficiency optimization in manual material handling: application to industrial purification systems with ergonomic redesign validation,E2 digital twin not in title
+W4416428260,2025,https://doi.org/10.1115/1.4070437,Toward Smart Manufacturing Metaverse via Digital Twinning in Extended Reality,E3 warehouse context too weak
+W7124154538,2025,https://doi.org/10.5281/zenodo.18232493,Digital solutions for multimodal freight transport optimisation in Europe - The FOR-FREIGHT platform,E1 not a journal publication
+W7127241475,2025,,EMERGING INFORMATION TECHNOLOGIES: A DUAL TAXONOMY BY PARADIGM AND APPLICATION DOMAIN,E2 digital twin not in title
+W4416764738,2025,https://doi.org/10.3390/machines13121090,Integrated Production–Logistics Scheduling in Flexible Assembly Shops Using an Improved Genetic Algorithm,E2 digital twin not in title
+W4416420387,2025,https://doi.org/10.1016/j.clscn.2025.100287,Leveraging digital twins for enhanced sustainable warehouse management,INCLUDED
+W4416668217,2025,https://doi.org/10.6007/ijarped/v14-i4/27061,AI-IoT Integration in Smart Warehousing: A Systematic Review of Forecasting Technologies and Strategic Applications,E2 digital twin not in title
+W7109835532,2025,https://doi.org/10.5281/zenodo.17837689,Optimizing Quality Across Manufacturing and Storage Systems: Strategies for Efficiency and Integrity,E2 digital twin not in title
+W4416021819,2025,https://doi.org/10.55670/fpll.futech.4.4.6,Autonomous mobile robotics in smart warehousing: a cyber-physical systems approach to inventory management,E2 digital twin not in title
+W4415916617,2025,https://doi.org/10.54254/2754-1169/2025.bl29098,The Integration of Green Logistics and Industry 5.0: Towards Sustainable and Intelligent Supply Chain Management,E2 digital twin not in title
+W4416837708,2025,https://doi.org/10.18280/jesa.581019,"AI-Driven Metaheuristic Optimization of Facility Layouts for Safety, Sustainability, and Adaptability in Smart Manufacturing",E2 digital twin not in title
+W4415620534,2025,https://doi.org/10.3390/logistics9040153,Real-Time Warehouse Monitoring with Ceiling Cameras and Digital Twin for Asset Tracking and Scene Analysis,INCLUDED
+W4415567286,2025,https://doi.org/10.3389/ffutr.2025.1720356,Freight and logistics grand challenges,E2 digital twin not in title
+W7116148644,2025,https://doi.org/10.82417/0wck-g672,A systematic literature review of self-healing mechanisms in cyber-physical systems,E1 not a journal publication
+W4415361837,2025,https://doi.org/10.3390/app152011186,Enhancing Warehouse Picking Efficiency Through Integrated Allocation and Routing Policies: A Case Study Towards Sustainable and Smart Warehousing,E2 digital twin not in title
+W4414999830,2025,https://doi.org/10.4028/p-yj3lfw,A Digital Twin-Driven Framework for Talent Training and Certification in Wafer Dicing Processes,E3 warehouse context too weak
+W4415136204,2025,https://doi.org/10.1186/s40807-025-00203-w,Research on energy efficiency optimization strategies for E-commerce platform product supply chain based on artificial intelligence,E2 digital twin not in title
+W4415145521,2025,https://doi.org/10.51594/gjabr.v3i10.167,Conceptual framework for ship-from-hub and ship-from-spoke fulfillment strategies to reduce cycle time,E2 digital twin not in title
+W4414947113,2025,https://doi.org/10.64848/wjst.1.2.2025.69-90,"Revolutionizing stock management with IoT: Real-time visibility, automation, and efficiency",E2 digital twin not in title
+W4415077511,2025,https://doi.org/10.26906/sunz.2025.3.081,DATA PROCESSING METHODS IN A CORPORATE NETWORK,E2 digital twin not in title
+W7109970706,2025,https://doi.org/10.18104/kalc.2025.40.3.95,Operational Optimization of Fulfillment Centers by Using Smart Logistics Technologies,E2 digital twin not in title
+W7214958758,2025,https://doi.org/10.55041/ijcope.v2i9.239,"Causal Relativity of Multi-Echelon Events: Invariant Intervals, Lead-Time Cones, and FKF-Covariant Diagnostics",E2 digital twin not in title
+W7214970754,2025,https://doi.org/10.55041/ijcope.v2i9.240,Operational Einstein Equations for Lead-Time Geometry: Stress-Energy of Flow and Curvature of the Multi-Echelon Metric,E2 digital twin not in title
+W4414599067,2025,https://doi.org/10.18494/sam5896,Design and Implementation of a Semi-automated Warehouse System for Smart Logistics in Urban Infrastructure,E2 digital twin not in title
+W7220484363,2025,,Smart Supply Chain Systems: Integrating IoT and AI for Real-Time Logistics Optimization,E2 digital twin not in title
+W7220184566,2025,,3D Object Detection and Localization for Industrial Threat Monitoring,E2 digital twin not in title
+W4414391867,2025,https://doi.org/10.54254/3049-5768/2025.26918,Application of digital twin technology in smart warehousing and distribution network optimization,INCLUDED
+W7216443578,2025,,"AI Driven Optimization in Specific SCM Domains: Warehousing, Logistics, Transport",E2 digital twin not in title
+W4414341771,2025,https://doi.org/10.3390/app151810222,Digital Twin-Driven Sorting System for 3D Printing Farm,E3 warehouse context too weak
+W4414142244,2025,https://doi.org/10.1186/s10033-025-01274-y,Intelligent Manufacturing of a Bibliometric Review: From Frontier Hotspots to Key Technologies and Applications,E2 digital twin not in title
+W4414105486,2025,https://doi.org/10.1016/j.future.2025.108127,Artificial intelligence-empowered industrial framework for extreme vulnerability analysis,E2 digital twin not in title
+W4414093491,2025,https://doi.org/10.3390/app15179846,Integrated Digital Twin and BIM Approach to Minimize Environmental Loads for In-Situ Production and Yard-Stock Management of Precast Concrete Components,E3 warehouse context too weak
+W7148377654,2025,https://doi.org/10.5281/zenodo.19384621,"Definition of battery system testing for automotive, off-road and stationary use cases",E1 not a journal publication
+W4414182219,2025,https://doi.org/10.63593/ist.2788-7030.2025.08.006,Digital Twin-Driven Intelligent Collaborative Automation Model for Global Warehouse Networks and Application Validation,INCLUDED
+W4414183329,2025,https://doi.org/10.56397/jwe.2025.08.12,Creating Smart Manufacturing Based on AGI Twins and Interacting Intelligent Platforms,E2 digital twin not in title
+W4413893482,2025,https://doi.org/10.71097/ijsat.v16.i3.7919,Artificial Intelligence in Pharmaceutical Supply Chain Management,E2 digital twin not in title
+W4413556923,2025,https://doi.org/10.1109/tmc.2025.3602213,DARWIN: D igital Twin A ssisted R obot Navigation and WI reless N etwork Management,E2 digital twin not in title
+W4413430856,2025,https://doi.org/10.1007/s44245-025-00124-4,Advancing smart multi-robot welding through pre-setting and digital twin-based feedback to mitigate angular welding distortion,E3 warehouse context too weak
+W4413406939,2025,https://doi.org/10.1080/00207543.2025.2546030,Digital twin-based adaptive opti-state control approach for production-logistics synchronisation system,INCLUDED
+W4413309852,2025,https://doi.org/10.3390/app15169102,Simulation-Based Optimization of Material Supply in Automotive Production Using RTLS Data,E2 digital twin not in title
+W4413289352,2025,https://doi.org/10.1016/j.sasc.2025.200379,Optimization of automated guided vehicle scheduling model based on hybrid genetic algorithm and digital twin,INCLUDED
+W4413294494,2025,https://doi.org/10.1016/j.rcim.2025.103103,"Robot digital twin systems in manufacturing: Technologies, applications, trends and challenges",E3 warehouse context too weak
+W7240234822,2025,https://doi.org/10.29284/c679hm06,"Event-Sourced Digital Twins For Commercial Fleet Operations: Predictive Exception Management Across Driver, Vehicle, Trip, And Document Lifecycles",E3 warehouse context too weak
+W4413143023,2025,https://doi.org/10.1016/j.compind.2025.104347,A platform to support the fast development of digital twins for agricultural holdings,E3 warehouse context too weak
+W4413118951,2025,https://doi.org/10.1016/j.jmsy.2025.07.020,Digital-twin data driven multi-dimensional control for dualistic production-intralogistics synchronization in assembly systems under out-of-order execution framework,E2 digital twin not in title
+W4412947618,2025,https://doi.org/10.1016/j.rcim.2025.103099,Digital twin driven opti-state control approach for smart warehousing in the synchronous operating environment,INCLUDED
+W4413948252,2025,https://doi.org/10.1016/j.mfglet.2025.06.018,Scheduling in Industry 4.0: A Digital Twin-based approach for scheduling and smart Material-Handling Considerations,INCLUDED
+W4412686911,2025,https://doi.org/10.32971/als.2025.008,Edge–cloud integration for logistics quality assurance,E2 digital twin not in title
+W4412138490,2025,https://doi.org/10.70315/uloap.ulbec.2025.0203004,Adaptive Business Models at the Intersection of Online and Offline Logistics,E2 digital twin not in title
+W4412914264,2025,https://doi.org/10.55248/gengpi.6.0725.2407,Artificial Intelligence in Motion: Redefining Courier and Logistics Services in India,E2 digital twin not in title
+W4411088412,2025,https://doi.org/10.30574/wjaets.2025.15.3.0947,The transformative impact of AI on future supply chain operations,E2 digital twin not in title
+W4411252846,2025,https://doi.org/10.30574/wjarr.2025.26.3.2275,Design and implementation of a digital twin for a line-follower robot,E3 warehouse context too weak
+W4411728148,2025,https://doi.org/10.22306/atec.v11i2.279,Application of digital twin using discrete event simulation in intralogistics processes,INCLUDED
+W4416387894,2025,https://doi.org/10.59675/e314,Smart Logistics Integration: 5G Networks and IoT Technologies in Modern Supply Chain Management,E2 digital twin not in title
+W4411557341,2025,https://doi.org/10.3390/systems13070505,Using Digital Twin Technology to Improve the Organization of the Supply Chain in Piece Type of Production,E3 warehouse context too weak
+W4411469785,2025,https://doi.org/10.1016/j.cirpj.2025.05.012,Low-cost and non-intrusive human digital twin component for task and navigation tracking through pose estimation,E3 warehouse context too weak
+W7217186048,2025,,DIGITAL TRANSFORMATION IN THE LOGISTICS INDUSTRY: AN EVIDENCE-BASED SYNTHESIS OF LOGISTICS ACTIVITY,E2 digital twin not in title
+W4411088188,2025,https://doi.org/10.32628/ijsrst25123101,Developing Climate-Adaptive Digital Twin Architectures for Predictive Supply Chain Disruption Management Using Spatio-Temporal Analytics and Edge Computing,E3 warehouse context too weak
+W4411805379,2025,https://doi.org/10.61186/jsurgtrauma.13.2.63,Registry Event Log Warehouse: Toward Designing A Care Process Digital Twin,"E4 data warehouse in health care, not a physical warehouse"
+W4411825121,2025,https://doi.org/10.53364/24138614_2025_37_2_8,Optimisation of risk management processes in logistics using digital technologies,E2 digital twin not in title
+W4410809458,2025,https://doi.org/10.1109/jsac.2025.3574625,AI-Powered Digital Twins for Robotic Control in 5G-Enabled Industrial Automation,E3 warehouse context too weak
+W4410643879,2025,https://doi.org/10.54392/ajir2523,Leveraging Innovative Logistics for Strengthening Supply Chain Resilience in the Face of Disruptions,E2 digital twin not in title
+W4410581671,2025,https://doi.org/10.17148/iarjset.2025.125306,OPTIMIZING FIRST MILE AND LAST MILE OPERATION,E2 digital twin not in title
+W4411115336,2025,https://doi.org/10.37745/ejcsit.2013/vol13n371124,Transforming Manufacturing Supply Chains Through ERP Implementation: A Case Study in Digital Excellence,E2 digital twin not in title
+W4410188772,2025,https://doi.org/10.32996/jcsts.2025.7.3.82,Real-Time Inventory Optimization in Retail Using Streaming Data,E2 digital twin not in title
+W4410195640,2025,https://doi.org/10.1016/j.jmsy.2025.04.015,A digital twin calibration for an automated material handling system in a semiconductor fab,INCLUDED
+W4410196441,2025,https://doi.org/10.1016/j.jmsy.2025.04.019,An LLM-guided SD-LDM Digital Twin Construction Strategy (LSDT) for multi-industrial scenarios: Enhancing adaptability and efficiency,E3 warehouse context too weak
+W4412648099,2025,https://doi.org/10.52674/jkikt.v7i1.203,Article Review : Application of Technology in Pharmaceutical Industry Warehouse Management System,E2 digital twin not in title
+W7125218283,2025,https://doi.org/10.52783/cana.v32.5261,IoT and Machine Learning-Driven Predictive Maintenance for Enhanced Supply Chain Performance,E2 digital twin not in title
+W4409907101,2025,https://doi.org/10.54097/sx8bd911,Design of an Intelligent AGV System Based on Dynamic Navigation and Warehouse Visualization,E2 digital twin not in title
+W4409844597,2025,https://doi.org/10.37547/tajet/volume07issue04-16,The Future of Smart Warehousing: From Barcoding to Drone Integration,E2 digital twin not in title
+W4409603163,2025,https://doi.org/10.61091/jcmcc127b-095,Application and Challenges of IoT Technology in the Logistics Economy: Efficiency Enhancement in Smart Warehousing and Automated Delivery Systems,E2 digital twin not in title
+W4409414990,2025,https://doi.org/10.1016/j.autcon.2025.106190,Conceptual model for aligning construction logistics capacity through simulation,E2 digital twin not in title
+W7218294602,2025,,Palletization Robot for an Industry 6.0 Revolution using AI for Smart Technology,E2 digital twin not in title
+W7162244551,2025,https://doi.org/10.55057/ijbtm.2025.7.2.30,The Impact of Warehouse Management Systems on Supply Chain Resilience and Business Competitiveness in a Rapidly Changing Global Market,E2 digital twin not in title
+W4408989381,2025,https://doi.org/10.30574/ijsra.2025.14.3.0792,Exploring the Role of Digital Twin Technologies in Transforming Modern Supply Chain Management,E3 warehouse context too weak
+W4412557238,2025,https://doi.org/10.21177/1998-4502-2025-17-1-103-114,Speed and accuracy increase of modeling 3D objects in the mining industry based on modification of software algorithms,E2 digital twin not in title
+W4408894561,2025,https://doi.org/10.3389/fdgth.2025.1530321,"DATA 5.0—Data Acquisition, Translation & Analysis—a prospective urooncological data warehouse for the 21st century",E2 digital twin not in title
+W4408410283,2025,https://doi.org/10.3390/app15063116,Material Flow Optimization as a Tool for Improving Logistics Processes in the Company,E2 digital twin not in title
+W4408949351,2025,https://doi.org/10.36948/ijfmr.2025.v07i02.38601,The Future of Supply Chain Automation: How AI and Cloud Integration Are Transforming Logistics,E2 digital twin not in title
+W4408074187,2025,https://doi.org/10.1007/s12597-025-00936-8,Crisis logistics and natural hazards risk management in Morocco: a discrete-event simulation—based assessment of proactiveness and responsiveness,E2 digital twin not in title
+W7172394045,2025,https://doi.org/10.5281/zenodo.21792607,D3.1 - Design Implementation of Contextualization Services (a),E1 not a journal publication
+W4408097578,2025,https://doi.org/10.37796/2211-8039.1643,Mini-Review of Clinical Data Service Platforms in the Era of Artificial Intelligence: A Case Study of the iHi Data Platform,E2 digital twin not in title
+W4407825699,2025,https://doi.org/10.1109/tii.2025.3538064,Rapid and Precise Online Surface Reconstruction Method for Digital Modeling of Bulk Material Flow,E2 digital twin not in title
+W4407859729,2025,https://doi.org/10.34218/ijitmis_16_01_017,AUTONOMOUS ROBOTS AND AI IN WAREHOUSING: IMPROVING EFFICIENCY AND SAFETY,E2 digital twin not in title
+W7172165306,2025,https://doi.org/10.5281/zenodo.21752189,A Multi-Agent AI Framework for Swarm Intelligence in Autonomous Mobile Robot (AMR) Fleet Coordination,E2 digital twin not in title
+W4407084738,2025,https://doi.org/10.51551/verimlilik.1524701,Optimizing Human-Centric Warehouse Operations: A Digital Twin Approach Using Dynamic Algorithms and AI/ML,INCLUDED
+W4406894270,2025,https://doi.org/10.1016/j.rcim.2025.102965,Towards a trusted synchronized decision-making method for social production logistics systems based on blockchain and digital twin,E3 warehouse context too weak
+W7236557607,2025,https://doi.org/10.15662/ijeetr.2025.0701012,AI-Driven Cyber-Physical Warehouse Digital Twin for Uncertainty-Aware Inventory Prediction and Adaptive Demand-Based Material Replenishment,INCLUDED
+W4406073635,2025,https://doi.org/10.12694/scpe.v26i1.3765,The Factory Supply Chain Management Optimization Model based on Digital Twins and Reinforcement Learning,INCLUDED
+W4406104105,2025,https://doi.org/10.53469/wjimt.2025.08(01).04,Application Status and Development Trend of Intelligent Storage Based on Digital Twin Technology,INCLUDED
+W4410062606,2025,https://doi.org/10.14569/ijacsa.2025.0160449,Database-Based Cooperative Scheduling Optimization of Multiple Robots for Smart Warehousing,E2 digital twin not in title
+W4411034705,2025,https://doi.org/10.32782/bses.92-24,TRANSFORMATION OF LOGISTICS UNDER THE INFLUENCE OF DIGITALIZATION,E2 digital twin not in title
+W4411213260,2025,https://doi.org/10.56975/tijer.v12i6.158470,Infrastructure as Code: Advancements for Scalable Reporting and Logistics Platforms,E2 digital twin not in title
+W4413022191,2025,https://doi.org/10.56975/ijrar.v12i3.318564,"Cross-Functional SAP EWM Integration with SD, MM, 3PL, Production, and Quality management",E2 digital twin not in title
+W4413062962,2025,https://doi.org/10.3934/jimo.2025117,Simultaneous scheduling optimization for machines and multiple-load AGVs in a digital-twin-based environment,E2 digital twin not in title
+W4413187220,2025,https://doi.org/10.31651/2076-5843-2025-1-121-130,DIGITAL TOOLS IN THE LEAN PRODUCTION SYSTEM AS A FACTOR FOR REDUCING OPERATING COSTS,E2 digital twin not in title
+W4413856782,2025,https://doi.org/10.36871/ek.up.p.r.2025.08.02.021,RESEARCH OF MODERN APPROACHES TO DEVELOPMENT OF SOFTWARE ARCHITECTURE FOR CREATION OF DIGITAL TWINS OF PRODUCTION,E3 warehouse context too weak
+W4414306734,2025,https://doi.org/10.63282/3050-922x.ijeret-v6i3p106,Enhancing Retail Distribution Center Operations through the Integration of Artificial Intelligence and SCADA System with Automated Material Handling Equipment Solutions,E2 digital twin not in title
+W4414567681,2025,https://doi.org/10.1016/j.ifacol.2025.09.130,Human Activity Recognition in MMH: Pilot Study on Lifting and Lowering Classification,E2 digital twin not in title
+W4414567892,2025,https://doi.org/10.1016/j.ifacol.2025.09.274,Digital Twin Applications for Intralogistics Processes: A Literature Review,INCLUDED
+W7116772707,2025,https://doi.org/10.1016/j.ifacol.2025.12.372,MOV path planning with partially known AGV paths in a simulated warehouse environment,E2 digital twin not in title
+W7123411983,2025,https://doi.org/10.32971/als.2025.022,Creating a digital twin for a production logistics model system using Discrete Event Simulation,E3 warehouse context too weak
+W7123945245,2025,https://doi.org/10.47297/taposatwsp2633-456941.20250610,Design and Application of Industrial Robots in Electric Vehicle Battery Assembly,E2 digital twin not in title
+W7125833446,2025,https://doi.org/10.25236/ajcis.2025.081004,Research on the Application of Artificial Intelligence in Commercial Robots,E2 digital twin not in title
+W7126161016,2025,https://doi.org/10.36871/ek.up.p.r.2025.12.10.034,COST OPTIMIZATION AND MODELING OF THE DISTRIBUTION CHANNEL (LOGISTICS OPERATIONS) WHEN USING DIGITAL TECHNOLOGIES (DIGITALIZATION) IN E-COMMERCE,E2 digital twin not in title
+W7212352018,2025,https://doi.org/10.18535/ijsrm/v13i05.ec07,AI-Driven Fleet Optimization for Supply-Chain Resilience and Logistics Efficiency,E2 digital twin not in title
+W4406881222,2024,https://doi.org/10.4038/jdrra.v2i1.30,Revolutionizing Manufacturing: The Role of Robotics in the 21st Century,E2 digital twin not in title
+W7157197351,2024,https://doi.org/10.62225/2583049x.2024.4.6.6181,An Integrated Path-Planning and Slotting Optimization Model for AMR-Enabled High-Density Warehousing,E2 digital twin not in title
+W4405798230,2024,https://doi.org/10.1002/rob.22494,A Unified Topological Representation for Robotic Fleets in Agricultural Applications,E2 digital twin not in title
+W4405050161,2024,https://doi.org/10.1016/j.esmoop.2024.103734,Beyond the sarcoma center: establishing the Sarcoma HASM network—a Hub and Spoke Model network for global integrated and precision care,E2 digital twin not in title
+W4404511772,2024,https://doi.org/10.1016/j.sca.2024.100091,A conceptual digital twin framework for supply chain recovery and resilience,E3 warehouse context too weak
+W4404474967,2024,https://doi.org/10.9728/dcs.2024.25.10.2951,Developing a Trusted Fire Detection Service Platform Based on the AWS Cloud,E2 digital twin not in title
+W4403782962,2024,https://doi.org/10.1007/s10479-024-06342-5,Data-driven approach for dwell point positioning in automated storage and retrieval system: a metaheuristic-optimized ensemble learning,E2 digital twin not in title
+W4403145082,2024,https://doi.org/10.1080/00207543.2024.2408671,Digital twin-based multi-granularity synchronisation for production-warehousing under batch processing mode,INCLUDED
+W4403441287,2024,https://doi.org/10.1016/j.mfglet.2024.09.146,An initial approach to industry 5.0,E2 digital twin not in title
+W4403705469,2024,https://doi.org/10.17270/j.log.001080,The use of simulation techniques and management tools to optimize the logistics process,E2 digital twin not in title
+W4402992167,2024,https://doi.org/10.3390/jmmp8050214,Development and Application of Digital Twin Control in Flexible Manufacturing Systems,E3 warehouse context too weak
+W4401804296,2024,https://doi.org/10.1115/1.4066335,Ultrasonic Levitation as a Handling Tool for In-Space Manufacturing Processes,E2 digital twin not in title
+W4402819325,2024,https://doi.org/10.1108/jm2-02-2024-0050,Catastrophe-related disruptions’ preparedness and emergency management in Morocco: a proactive risks and resilience digital twin-based analysis,E3 warehouse context too weak
+W4401928419,2024,https://doi.org/10.18280/jesa.570426,Applications of Artificial Intelligence for Smart Conveyor Belt Monitoring Systems: A Comprehensive Review,E2 digital twin not in title
+W4401829977,2024,https://doi.org/10.1016/j.ijpe.2024.109382,Fine-grained digital twin sharing framework for smart construction through an incentive mechanism,E3 warehouse context too weak
+W4401664887,2024,https://doi.org/10.1016/j.dajour.2024.100509,A simulation-based Digital Twin for smart warehouse: Towards standardization,INCLUDED
+W4401978796,2024,,Improving the User Interface of the DeepLynx Data Warehouse,E1 not a journal publication
+W4401379751,2024,https://doi.org/10.1109/mnet.2024.3439514,Probabilistic Representation and Its Application of Digital-Twin of Spatio-Temporal Real-World Toward Trustable Cyber-Physical Interactions,E2 digital twin not in title
+W4401322493,2024,https://doi.org/10.3390/app14156835,Designing Digital Twin with IoT and AI in Warehouse to Support Optimization and Safety in Engineer-to-Order Manufacturing Process for Prefabricated Building Products,INCLUDED
+W4401276075,2024,https://doi.org/10.21821/2309-5180-2024-16-3-379-390,Simulation model of prestacking at the seaport container terminal,E2 digital twin not in title
+W4401139302,2024,https://doi.org/10.56028/aetr.11.1.551.2024,Digital Twin System of Substation Equipment,E3 warehouse context too weak
+W4400116793,2024,https://doi.org/10.3233/idt-240324,Digital twin model construction for intelligent Internet of Things logistics and warehousing systems,INCLUDED
+W4410915894,2024,https://doi.org/10.32628/ijsrset241487,"Supporting AI in Logistics Optimization through Data Integration, Real-Time Analytics, and Autonomous Systems",E2 digital twin not in title
+W4399939172,2024,https://doi.org/10.1109/mnet.2024.3418624,Robotic Digital Twin Based Full Lifecycle Decision Framework for Automotive Productions,E3 warehouse context too weak
+W4400006543,2024,https://doi.org/10.46684/2687-1033.2024.2.173-178,Digital twins and their economically effective using in the logistics field,E3 warehouse context too weak
+W4399686756,2024,https://doi.org/10.1007/s10696-024-09554-w,Balancing picking and outbound loading efficiency in an SBS/RS through a digital twin,INCLUDED
+W4399695944,2024,,Digital Threads and DeepLynx: Empowering Digital Twins through Digital Engineering,E1 not a journal publication
+W4399124418,2024,https://doi.org/10.15587/2706-5448.2024.301423,Study of digital twins as the driving force of digital transformation and achieving the goals of sustainable development,E3 warehouse context too weak
+W4394063044,2024,https://doi.org/10.1186/s10033-024-01012-w,Digital Twin Technology of Human–Machine Integration in Cross-Belt Sorting System,E3 warehouse context too weak
+W4392908407,2024,https://doi.org/10.14733/cadaps.2024.1031-1044,STEP-based Digital Twin Model Construction for Assembly,E3 warehouse context too weak
+W4392623890,2024,https://doi.org/10.1016/j.ijpe.2024.109176,Multi-level digital twin-driven kitting-synchronized optimization for production logistics system,E3 warehouse context too weak
+W4392165077,2024,https://doi.org/10.1080/0951192x.2024.2314772,Discrete event simulation and Digital Twins in warehouse logistics: a bibliometric and content analysis-based systematic literature review,INCLUDED
+W4392057644,2024,https://doi.org/10.3390/s24051405,Advancing Digital Twin-Based Collision Avoidance: A Comprehensive Analysis of Communication Networks for Safety-Critical Applications in Industry 4.0,"E4 wireless communication analysis, not of warehouse operations"
+W4391845034,2024,https://doi.org/10.1080/0951192x.2024.2314787,Digital twin-based reinforcement learning framework: application to autonomous mobile robot dispatching,E3 warehouse context too weak
+W4391617292,2024,https://doi.org/10.1016/j.robot.2024.104654,MARLIN: A cloud integrated robotic solution to support intralogistics in retail,E2 digital twin not in title
+W4391480459,2024,https://doi.org/10.1016/j.spc.2024.01.016,"Virtual agri-food supply chains: A holistic digital twin for sustainable food ecosystem design, control and transparency",E3 warehouse context too weak
+W4390628712,2024,https://doi.org/10.1016/j.jmsy.2023.12.009,A new description model for enabling more general manufacturing systems representation in digital twin,E3 warehouse context too weak
+W4400655340,2024,https://doi.org/10.1016/j.trpro.2024.03.003,Recent developments in urban freight analytics for collaborative city logistics,E2 digital twin not in title
+W4402359395,2024,https://doi.org/10.34680/beneficium.2024.2(51).23-31,Digital Transformation of Enterprise Logistics Using Digital Twins,E3 warehouse context too weak
+W4402592746,2024,https://doi.org/10.1109/access.2024.3463531,A Systematic Review of Optimization Approaches Employed in Digital Warehousing Transformation,E2 digital twin not in title
+W4403242736,2024,https://doi.org/10.1016/j.ifacol.2024.09.127,Initialization of Simulation-Based Digital Twins for Internal Transport Systems,INCLUDED
+W4404643384,2024,https://doi.org/10.57239/pjlss-2024-22.2.001010,Cross-Model Interaction Of Digital Twins Of Business Processes,E3 warehouse context too weak
+W4404725418,2024,https://doi.org/10.1177/17483026241298238,Research on time forecasting model in digital twin for logistic activity in intelligent manufactory,E3 warehouse context too weak
+W4407526411,2024,https://doi.org/10.5171/2024.4433424,The Popularity of Digital Twins at Intralogistics,INCLUDED
+W4408833683,2024,https://doi.org/10.54660/.ijmrge.2024.5.1.1536-1548,Big Data Analytics and AI for Optimizing Supply Chain Sustainability and Reducing Greenhouse Gas Emissions in Logistics and Transportation,E2 digital twin not in title
+W7165685534,2024,https://doi.org/10.5281/zenodo.20806282,Advanced Information Systems and Digital Twins in SCM Education: Bridging Theory and Real-World Logistics Execution. Case Study: Student Engagement at the Logistics and SCM Academic Program in Duy Tan University,E1 not a journal publication
+W7171291643,2024,https://doi.org/10.67228/30715636/ijetmr-2024pi4k7x,Digital Twin-Assisted Intelligent Logistics and Warehouse Automation,INCLUDED
+W7127344657,2022,https://doi.org/10.54660/ijmer.2022.3.2.213-220,Developing a Real-Time Analytics and Decision Intelligence Model for Amazon Fulfillment Center Operations,E2 digital twin not in title
+W7217025412,2023,,Digital Twins and Sustainability: A Comprehensive Review of Limitations and Opportunities,E1 not a journal publication
+W4388960982,2023,https://doi.org/10.1007/s00170-023-12660-y,A method for developing and validating simulation models for automated storage and retrieval system digital twins,INCLUDED
+W7217609226,2023,,Digital Twin Technology and IoT-Enabled AI Using Real-Time Analytics for Smart Warehouse Management and Predictive Inventory Optimization,INCLUDED
+W4388398910,2023,https://doi.org/10.1080/0951192x.2023.2278100,A digital twin-based modularized design approach for smart warehouses,INCLUDED
+W4390057520,2023,https://doi.org/10.1007/s11015-023-01613-1,Examples of Using Modern Digital Technology Control Methods in Traditional Metallurgical Processes,E2 digital twin not in title
+W4387745904,2023,https://doi.org/10.1016/j.inffus.2023.102074,FL-CTIF: A federated learning based CTI framework based on information fusion for secure IIoT,E2 digital twin not in title
+W4386644974,2023,https://doi.org/10.3390/en16186576,Battery Swapping Station Service in a Smart Microgrid: A Multi-Method Simulation Performance Analysis,E2 digital twin not in title
+W7215345909,2023,,The Programmable Virtual Model of the Mechatronic System Using NX 12 Environment,E2 digital twin not in title
+W4386219980,2023,https://doi.org/10.3390/machines11090860,Low-Cost Digital Twin Approach and Tools to Support Industry and Academia: A Case Study Connecting High-Schools with High Degree Education,E3 warehouse context too weak
+W4385234345,2023,https://doi.org/10.1007/s10472-023-09872-z,MADTwin: a framework for multi-agent digital twin development: smart warehouse case study,INCLUDED
+W4389493751,2023,,Digital Twin for Optimizing Real-time Economy of the Integrated Energy Systems,E1 not a journal publication
+W4383740951,2023,https://doi.org/10.1016/j.adhoc.2023.103254,Proof of Evaluation-based energy and delay aware computation offloading for Digital Twin Edge Network,E3 warehouse context too weak
+W4382877045,2023,https://doi.org/10.1108/ijlm-01-2023-0030,Digital twin-based warehouse management system: a theoretical toolbox for future research and applications,INCLUDED
+W4382701145,2023,https://doi.org/10.1016/j.iot.2023.100753,Real-time Mixed Reality (MR) and Artificial Intelligence (AI) object recognition integration for digital twin in Industry 4.0,E3 warehouse context too weak
+W4379231690,2023,https://doi.org/10.3390/app13116746,The Role of AI in Warehouse Digital Twins: Literature Review,INCLUDED
+W4378527669,2023,https://doi.org/10.1016/j.rcim.2023.102592,"Production logistics digital twins: Research profiling, application, challenges and opportunities",E3 warehouse context too weak
+W4378084601,2023,https://doi.org/10.3390/s23104977,"Educational Case Studies: Creating a Digital Twin of the Production Line in TIA Portal, Unity, and Game4Automation Framework",E3 warehouse context too weak
+W4377103558,2023,https://doi.org/10.3390/app13106171,Experimental Evaluation of AGV Dispatching Methods in an Agent-Based Simulation Environment and a Digital Twin,INCLUDED
+W4318997140,2023,https://doi.org/10.6036/10736,DIGITAL TWIN MODELING OF REFRIGERATED WAREHOUSES,INCLUDED
+W4362698953,2023,https://doi.org/10.3390/app13084652,Towards a Digital Twin Warehouse through the Optimization of Internal Transport,INCLUDED
+W4393361891,2023,https://doi.org/10.30574/wjarr.2024.21.3.0924,AI-enhanced manufacturing robotics: A review of applications and trends,E2 digital twin not in title
+W4321113844,2023,https://doi.org/10.1016/j.jii.2023.100443,Internet of Everything and Digital Twin enabled Service Platform for Cold Chain Logistics,E3 warehouse context too weak
+W4320085791,2023,https://doi.org/10.1016/j.jmsy.2023.02.008,Digital twin-enabled automated anomaly detection and bottleneck identification in complex manufacturing systems using a multi-agent approach,INCLUDED
+W4318619069,2023,https://doi.org/10.1016/j.rcim.2023.102536,Software framework concept with visual programming and digital twin for intuitive process creation with multiple robotic systems,E3 warehouse context too weak
+W4310985519,2023,https://doi.org/10.3233/rft-221513,"Architecture, application and implementation of a digital twin of the RFID-enabled material flow in real-time for automotive intralogistics",INCLUDED
+W4380682035,2023,https://doi.org/10.23977/ieim.2023.060601,Optimizing Cellular Manufacturing Facility Layout Design through Digital Twin Simulation: A Case Study,E3 warehouse context too weak
+W4382310404,2023,https://doi.org/10.1109/access.2023.3275010,An Auxiliary Model of Intelligent Logistics Distribution Management for Manufacturing Industry Based on Refined Supply Chain,E2 digital twin not in title
+W4384521487,2023,https://doi.org/10.1109/access.2023.3295819,Construction of Digital Twin System for Cold Chain Logistics Stereo Warehouse,INCLUDED
+W4386503195,2023,https://doi.org/10.29119/1641-3466.2023.173.21,MODELLING OF E-COMMERCE PACKING LINE IN THE WAREHOUSE – CASE STUDY,E2 digital twin not in title
+W4388918066,2023,https://doi.org/10.1016/j.ifacol.2023.10.808,Digital Twin for Complex Logistics Systems: The Case Study of a Large-Scale Automated Order Picking and Fulfillment System,E3 warehouse context too weak
+W4390829853,2023,https://doi.org/10.1016/j.procir.2023.09.147,5G Indoor Positioning for Manufacturing using Convolutional Neural Networks,E2 digital twin not in title
+W4395667246,2023,https://doi.org/10.36871/ek.up.p.r.2023.12.07.012,MANAGEMENT OF WAREHOUSE AND DISTRIBUTION SYSTEMS BASED ON SIMULATION MODELING,E2 digital twin not in title
+W4313414850,2022,https://doi.org/10.3390/risks11010008,Opportunities for the Application of a Model of Cost Management and Reduction of Risks in Financial and Economic Activity Based on the OLAP Technology: The Case of the Agro-Industrial Sector of Russia,E2 digital twin not in title
+W4415273981,2022,https://doi.org/10.63125/teherz38,SYSTEMATIC REVIEW OF INDUSTRIAL ENGINEERING APPROACHES TO APPAREL SUPPLY CHAIN RESILIENCE IN THE U.S. CONTEXT,E2 digital twin not in title
+W4297219977,2022,https://doi.org/10.1002/ceat.202200358,Simulation Model for Digital Twins of Pneumatic Vacuum Ejectors,E3 warehouse context too weak
+W4297341722,2022,https://doi.org/10.1155/2022/7999091,Design of Cross-Platform Information Retrieval System of Library Based on Digital Twins,E3 warehouse context too weak
+W4297901074,2022,,The DeepLynx Data Warehouse,E1 not a journal publication
+W4295749209,2022,https://doi.org/10.1007/s00170-022-10057-x,A proposed integrated manufacturing system of a workshop producing brass accessories in the context of industry 4.0,E2 digital twin not in title
+W4291743205,2022,https://doi.org/10.3390/app12168156,Machine-Learning-Based Digital Twin System for Predicting the Progression of Prostate Cancer,E3 warehouse context too weak
+W4290068901,2022,https://doi.org/10.1007/s10845-022-01991-4,Automated manufacturability analysis in smart manufacturing systems: a signature mapping method for product-centered digital twins,E3 warehouse context too weak
+W4289705126,2022,https://doi.org/10.3390/app12157794,5G Digital Twin: A Study of Enabling Technologies,"E4 twin of a 5G radio network, not of warehouse operations"
+W4281739472,2022,https://doi.org/10.1115/1.4054673,Special Section: Symbiotic Human–Artificial Intelligence Partnership for Next-Generation Factories,E2 digital twin not in title
+W4282823140,2022,https://doi.org/10.3390/machines10060472,Integrated Smart Warehouse and Manufacturing Management with Demand Forecasting in Small-Scale Cyclical Industries,E2 digital twin not in title
+W4281666422,2022,https://doi.org/10.3389/fenrg.2022.891184,Prediction Method of Coal and Gas Outburst Intensity Based on Digital Twin and Deep Learning,E3 warehouse context too weak
+W4224112175,2022,https://doi.org/10.3390/designs6020039,Design of Cyber-Physical Waste Management Systems Focusing on Energy Efficiency and Sustainability,E2 digital twin not in title
+W4221025550,2022,https://doi.org/10.1016/j.jfoodeng.2022.111077,Optimizing the postharvest supply chain of imported fresh produce with physics-based digital twins,"E4 twin of the product (fruit quality), not of warehouse operations"
+W4220998456,2022,https://doi.org/10.1016/j.ssci.2022.105766,Industrial internet of things and unsupervised deep learning enabled real-time occupational safety monitoring in cold storage warehouse,E2 digital twin not in title
+W4220655850,2022,https://doi.org/10.1155/2022/7778952,Digital Twin-Driven Performance Optimization for Hazardous Waste Landfill Systems,E3 warehouse context too weak
+W4220730958,2022,https://doi.org/10.1016/j.aei.2022.101571,Just Trolley: Implementation of industrial IoT and digital twin-enabled spatial-temporal traceability and visibility for finished goods logistics,E3 warehouse context too weak
+W4229044796,2022,https://doi.org/10.23919/csms.2021.0028,Trajectory Predictions with Details in a Robotic Twin-Crane System,E2 digital twin not in title
+W4211201810,2022,https://doi.org/10.1080/00295450.2021.2011574,Foundations for a Fission Battery Digital Twin,E3 warehouse context too weak
+W4210593727,2022,https://doi.org/10.24143/2072-9502-2022-1-60-71,Conceptual structure of transport and logistics project management system based on simulation modeling,E2 digital twin not in title
+W4205903114,2022,https://doi.org/10.3389/fbioe.2021.793782,Genetic Algorithm-Based Trajectory Optimization for Digital Twin Robots,E3 warehouse context too weak
+W4206969699,2022,https://doi.org/10.1109/access.2022.3145984,Manufacturing Operator Ergonomics: A Conceptual Digital Twin Approach to Detect Biomechanical Fatigue,E3 warehouse context too weak
+W4225871718,2022,https://doi.org/10.52348/2712-8873_mmtt_2022_1_110,DEVELOPMENT OF INFORMATION 3D-MODEL OF STORAGE FACILITIES OF AN ENTERPRISE OF FINE CHEMISTRY,E2 digital twin not in title
+W4285117727,2022,https://doi.org/10.1016/j.ifacol.2022.04.219,Challenges in Automated Commercial Aircraft Production,E2 digital twin not in title
+W4285265217,2022,https://doi.org/10.1016/j.procir.2022.05.009,Extending the Intelligent Digital Twin with a context modeling service: A decision support use case,E3 warehouse context too weak
+W4312278584,2022,https://doi.org/10.1016/j.ifacol.2022.10.128,Detecting failure of a material handling system through a cognitive twin,E2 digital twin not in title
+W4312636411,2022,https://doi.org/10.1016/j.ifacol.2022.09.676,A Roadmap towards an Automated Warehouse Digital Twin: current implementations and future developments,INCLUDED
+W4320080968,2022,https://doi.org/10.37614/2949-1215.2022.13.2.012,Computer modeling of the processes of formation of a blending warehouse of a mining enterprise,E2 digital twin not in title
+W4200576224,2021,https://doi.org/10.7315/cde.2021.313,Development and Application of Digital Twin for the Design Verification and Operation Management of Automated Material Handling Systems,INCLUDED
+W3215195244,2021,https://doi.org/10.3390/s21237830,A Digital Twin Approach for the Improvement of an Autonomous Mobile Robots (AMR’s) Operating Environment—A Case Study,INCLUDED
+W3213146672,2021,https://doi.org/10.1016/j.ijpe.2021.108353,From traditional warehouses to Physical Internet hubs: A digital twin-based inbound synchronization framework for PI-order management,INCLUDED
+W3207563987,2021,https://doi.org/10.3390/machines9100231,A Digital Twin-Oriented Lightweight Approach for 3D Assemblies,E3 warehouse context too weak
+W3200900293,2021,https://doi.org/10.1016/j.resconrec.2021.105914,Mapping the postharvest life of imported fruits from packhouse to retail stores using physics-based digital twins,"E4 twin of the product (fruit quality), not of warehouse operations"
+W3188316251,2021,https://doi.org/10.3390/en14164919,How Digital Twin Concept Supports Internal Transport Systems?—Literature Review,INCLUDED
+W3186696767,2021,,FRAMEWORK OF O2DES.NET DIGITAL TWINS FOR NEXT GENERATION PORTS AND WAREHOUSE SOLUTIONS,E1 not a journal publication
+W3177139931,2021,https://doi.org/10.17323/2587-814x.2021.2.7.20,Digital plant: methods of discrete-event modeling and optimization of production characteristics,E2 digital twin not in title
+W3180710606,2021,https://doi.org/10.22306/al.v8i2.212,POSSIBILITIES OF USING AUGMENTED REALITY IN WAREHOUSE MANAGEMENT: A STUDY,E2 digital twin not in title
+W3134781396,2021,https://doi.org/10.3390/app11052167,Interoperability between Building Information Modelling (BIM) and Building Energy Model (BEM),E2 digital twin not in title
+W3127558155,2021,https://doi.org/10.3390/app11041495,Digital Twin Lean Intralogistics: Research Implications,INCLUDED
+W3132147660,2021,https://doi.org/10.1016/j.procir.2020.08.005,On modelling and handling of flexible materials: A review on Digital Twins and planning systems,"E4 robot handling of flexible materials, not warehouse operations"
+W3193668542,2021,,Developing Distribution Digital Twin on The Basis of the Economic and Mathematical Modeling,E3 warehouse context too weak
+W3217414520,2021,https://doi.org/10.1016/j.procir.2021.11.077,Architecture of a Human-Digital Twin as Common Interface for Operator 4.0 Applications,E3 warehouse context too weak
+W3110867873,2020,https://doi.org/10.1016/j.cor.2020.105183,IoT and digital twin enabled smart tracking for safety management,E3 warehouse context too weak
+W3081821521,2020,https://doi.org/10.33889/ijmems.2020.5.6.111,Concept for a Supply Chain Digital Twin,E3 warehouse context too weak
+W3111849922,2020,,A Digital Twin Framework of a Material Handling Operator in Industry 4.0 Environments,E1 not a journal publication
+W3094212051,2020,https://doi.org/10.1038/s41467-020-19059-3,Triboelectric nanogenerator sensors for soft robotics aiming at digital twin applications,E3 warehouse context too weak
+W3093380613,2020,https://doi.org/10.1080/00207543.2020.1817999,Digital twin design for real-time monitoring – a case study of die cutting machine,"E4 twin of a single production machine, not of warehouse operations"
+W3039325843,2020,https://doi.org/10.3390/s20133709,Reliable Identification Schemes for Asset and Production Tracking in Industry 4.0,E2 digital twin not in title
+W7168260783,2020,https://doi.org/10.69894/20200321,2020 USPI-NL member meeting,E2 digital twin not in title
+W3031513235,2020,https://doi.org/10.1016/j.jmsy.2020.04.015,Modeling and implementation of a digital twin of material flows based on physics simulation,INCLUDED
+W3093347259,2020,https://doi.org/10.33276/s265838870011661-0,On the development of agent-based models for the transition to the digital economy,E2 digital twin not in title
+W3098698939,2020,https://doi.org/10.1016/j.promfg.2020.10.228,Discrete Event Simulation and Digital Twins: Review and Challenges for Logistics,INCLUDED
+W3111657454,2020,https://doi.org/10.33764/2411-1759-2020-25-4-58-67,"CREATING METRIC SIMULATED MODEL OF A ""DIGITAL TWIN"" BY THE ACTIVE EARTH REMOTE SENSING METHOD",E3 warehouse context too weak
+W7171322249,2020,https://doi.org/10.67228/30715628/ijmiet-2020pii8t1f,Integrating Robotics in Modern Warehouse Logistics,E2 digital twin not in title
+W3016149110,2019,,Analysis of Repetitive Motion in Manual Material Handling Systems Using a Digital Twin Framework,E1 not a journal publication
+W2978435286,2019,https://doi.org/10.1080/0951192x.2019.1667032,Digital twin-driven joint optimisation of packing and storage assignment in large-scale automated high-rise warehouse product-service system,INCLUDED
+W2967286357,2019,https://doi.org/10.3389/fict.2019.00017,Toward Industry 4.0 With IoT: Optimizing Business Processes in an Evolving Manufacturing Factory,E2 digital twin not in title
+W2968147040,2019,https://doi.org/10.1016/j.rcim.2019.101849,A proactive material handling method for CPS enabled shop-floor,E2 digital twin not in title
+W7217001299,2019,,Quantum-Inspired Computing Approaches for Complex Optimization Problems in Industrial Engineering,E2 digital twin not in title
+W2965075522,2019,https://doi.org/10.1016/j.trpro.2019.07.137,Designing of logistics systems with using of computer simulation and emulation,E2 digital twin not in title
+W2998607476,2019,https://doi.org/10.1016/j.ifacol.2019.11.465,"Integration of automatic generated simulation models, machine control projects and management tools to support whole life cycle of industrial digital twins.",E3 warehouse context too weak
+W3005073154,2019,https://doi.org/10.1016/j.promfg.2020.01.197,Automatic generation of digital twin industrial system from a high level specification,E3 warehouse context too weak

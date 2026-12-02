@@ -1,0 +1,2192 @@
+TY  - JOUR
+TI  - 6G-enabled digital twin-based smart warehouse for supply chain of things
+AU  - Erel-Özçevik, Müge
+AU  - Özçevik, Yusuf
+AU  - Bozkaya-Aras, Elif
+AU  - Bilen, Tuğçe
+PY  - 2026
+DA  - 2026/05/14
+JO  - Computing
+T2  - Computing
+SN  - 0010-485X
+VL  - 108
+IS  - 6
+SP  - 79
+DO  - 10.1007/s00607-026-01668-3
+UR  - https://doi.org/10.1007/s00607-026-01668-3
+AB  - Traditional warehouses face several challenges, including limited technological integration, inefficient storage management, unproductive operations, and the lack of centralized monitoring due to manual processes. The Supply Chain of Things (SCoT) integrates the Internet of Things (IoT) with smart warehouse operations to support efficient decision-making. In such environments, digital twins enable data-driven warehouse management, while 6G provides the high data rates, ultra-low latency, and reliability required for real-time coordination. In this context, this paper addresses the Storage Location Assignment Problem (SLAP), a key challenge in smart warehouse management. First, we identify the main research questions, technological challenges, and representative use cases arising in digital twin–enabled smart warehouse environments. Based on these observations, we propose a 6G-enabled digital twin-based smart warehouse architecture that enables continuous interaction between physical warehouse assets and their digital counterparts. Within this architecture, SLAP is formulated as an optimization problem and solved using a Genetic Algorithm (GA) to support efficient, real-time, and energy-aware storage decisions. We also analyze warehouse investment aspects by considering energy consumption, equipment operating time, and warehouse cost per square foot. Evaluation results show that the proposed digital twin-driven approach improves warehouse efficiency by reducing energy consumption, operational time, and battery recharging requirements, while achieving approximately 2.5× lower warehouse storage investment cost through improved space utilization. Sources available at https://github.com/yusufozcevik/DT-based-Smart-Warehouse-for-SLAP.
+KW  - digital twin
+KW  - smart warehouse
+KW  - 6G
+KW  - warehouse management
+KW  - Internet of Things
+KW  - genetic algorithm
+KW  - space use
+KW  - low-latency communication
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7161181975; cited by: 3
+ER  - 
+
+TY  - JOUR
+TI  - A Digital Twin of a Galvanic Production Line in the Unity Environment as a Multi-Agent System for Modeling, Testing and Optimization of Process Flows and Intralogistics Involving Mobile Robots
+AU  - KROWICKI, Pawel
+AU  - POSKART, Bartosz
+AU  - ISKIERKA, Grzegorz
+AU  - BEREZNICKI, Jan
+PY  - 2026
+DA  - 2026/04/13
+JO  - Journal of Eastern Europe Research in Business & Economics
+T2  - Journal of Eastern Europe Research in Business & Economics
+SN  - 2169-0367
+DO  - 10.5171/2025.4544125
+UR  - https://doi.org/10.5171/2025.4544125
+AB  - This article presents the development and validation of a digital twin of a galvanic production line and a multi-agent system using the Unity environment as a simulation platform. The primary objective was to create a tool that supports the analysis, testing and optimization of process flows and intralogistics involving autonomous mobile robots. The model replicates the actual structure of the technological line, taking into account the sequence of operations, energy consumption, processing times and transport logic. By applying a modular architecture, input data—such as layout configuration, energy usage and operation sequences—are imported from external configuration files, enabling rapid generation and comparison of various scenarios. A series of simulation experiments was conducted and the results were compared with an idealized mathematical model. The analysis revealed the presence of bottlenecks, shifting throughput limitations, as well as queuing and routing conflicts that cannot be captured by simplified analytical models. Furthermore, it was shown that expanding the process structure increases total energy consumption but improves energy efficiency per produced unit. The developed digital twin enables safe testing of structural and operational changes and provides a foundation for future integration with MES or SCADA systems, as well as the advancement of predictive production process management.
+KW  - digital twin
+KW  - multi-agent systems
+KW  - Unity game engine
+KW  - intralogistics
+KW  - autonomous mobile robots
+KW  - bottleneck analysis
+KW  - energy consumption
+KW  - energy efficiency
+KW  - production line optimization
+KW  - manufacturing process modeling
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7154130530; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - A Digital Twin-Driven Sensing and Fuzzy Decision Framework for Safety Monitoring of Autonomous Mobile Robot Systems in Intralogistics
+AU  - Werbińska-Wojciechowska, Sylwia
+AU  - Giel, Robert
+AU  - Stryhunivska, Olena
+PY  - 2026
+DA  - 2026/08/20
+JO  - Sensors
+T2  - Sensors
+SN  - 1424-8220
+VL  - 26
+IS  - 16
+SP  - 5284
+EP  - 5284
+DO  - 10.3390/s26165284
+UR  - https://doi.org/10.3390/s26165284
+AB  - The increasing use of autonomous mobile robots (AMRs) in internal logistics systems improves operational efficiency. However, it also introduces challenges related to safety, reliability, sensor-based monitoring and human-robot interaction. This study proposes a sensor-driven Digital Twin and fuzzy decision-support framework for operational risk monitoring in AMR-based transportation systems. The proposed approach integrates Digital Twin technology with fuzzy logic methods to support continuous sensing, operational data acquisition, and data-driven risk evaluation in autonomous logistics environments. In the proposed framework, the Digital Twin acts as a continuous monitoring and early-warning environment. It enables continuous observation of system states, robot condition, navigation performance, traffic intensity and operational disturbances. To support decision-making under uncertainty, the fuzzy Analytic Hierarchy Process (fuzzy AHP) is applied to determine the relative importance of selected safety and reliability indicators. These indicators include condition monitoring parameters, mean time between failures, sensor-related disturbances and task completion performance. Subsequently, a hierarchical Mamdani fuzzy inference system is used to evaluate the operational risk level of the transportation system based on aggregated KPI values derived from Digital Twin data. The applicability of the proposed approach is illustrated through a case study involving multiple AMRs operating in a dynamic intralogistics environment. The results indicate that the integration of sensor-based Digital Twin monitoring with fuzzy decision-support mechanisms improves operational risk visibility and supports more effective risk identification and management in Industry 4.0 intralogistics systems.
+KW  - autonomous mobile robots
+KW  - digital twin
+KW  - fuzzy decision support
+KW  - intralogistics
+KW  - safety monitoring
+KW  - fuzzy analytic hierarchy process
+KW  - Mamdani fuzzy inference
+KW  - human-robot interaction
+KW  - condition monitoring
+KW  - mean time between failures
+KW  - early warning
+KW  - Industry 4.0
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7203829947; cited by: 3
+ER  - 
+
+TY  - JOUR
+TI  - AI-enabled digital twin framework for reconfigurable robotic palletizing of irregularly shaped products
+AU  - Theodoropoulos, Nikolaos
+AU  - Castro, Andres
+AU  - Tragianni, Stella Dimitra
+AU  - Andronas, Dionisis
+AU  - Zaplana, Isiah
+AU  - Ayan, Bengisu
+AU  - Suarez, Raul
+AU  - Suppa, Michael
+AU  - Makris, Sotiris
+PY  - 2026
+DA  - 2026/04/23
+JO  - The International Journal of Advanced Manufacturing Technology
+T2  - The International Journal of Advanced Manufacturing Technology
+SN  - 0268-3768
+VL  - 144
+IS  - 7-8
+SP  - 4875
+EP  - 4900
+DO  - 10.1007/s00170-026-18109-2
+UR  - https://doi.org/10.1007/s00170-026-18109-2
+AB  - Palletizing in intralogistics and manufacturing remains particularly challenging when dealing with irregularly shaped products, large variant sets, and frequently changing customer orders. This paper presents an AI-enabled digital twin framework for reconfigurable robotic palletizing of irregularly shaped products. At its core, the framework uses a digital twin that maintains a unified representation of the robotic cell, its resources, and the handled products, and exposes consistent information to all software modules, enabling their interoperation. The palletizing pipeline integrates key enabling technologies to answer how products should be handled, where they are located in the workspace, and how they should be stacked at the output station. First, geometry-based preprocessing and an analytical grasping procedure extract key attributes and grasp points for each product type and store them in a knowledge base. Second, a perception module combines deep learning–based instance segmentation with template matching to identify and localize aluminium profiles that arrive in mixed, colour-oriented stacks without explicit identifiers. Third, a pallet loading optimizer employs a deep reinforcement learning–assisted selector, a constraint satisfaction stage, and a multi-criteria placement evaluation to generate near-optimal stacking configurations that satisfy stability and handling constraints. The digital twin mediates the exchange of this information across the participating enabling technologies, serving as a single source of truth and dispatching the solution execution components responsible for materializing the generated palletizing plan. The framework is deployed and validated in an industrial aluminium extrusion packaging use case using a dual-arm robotic palletizing cell, illustrating a viable path toward reconfigurable automation of irregular product palletizing in intralogistics and manufacturing environments.
+KW  - robotic palletizing
+KW  - digital twin
+KW  - intralogistics
+KW  - grasping
+KW  - instance segmentation
+KW  - template matching
+KW  - deep reinforcement learning
+KW  - constraint satisfaction
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7155417107; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - AI-enhanced Digital Twin systems for warehouse logistics optimization: A review of challenges with solutions and future directions
+AU  - Alam, Md Mahinur
+AU  - Ugli, Reimbaev Azizbek Nurkat
+AU  - Tanha, Kanita Jerin
+AU  - Jun, Taesoo
+PY  - 2026
+DA  - 2026/01/20
+JO  - ICT Express
+T2  - ICT Express
+SN  - 2405-9595
+VL  - 12
+IS  - 2
+SP  - 459
+EP  - 479
+DO  - 10.1016/j.icte.2026.01.009
+UR  - https://doi.org/10.1016/j.icte.2026.01.009
+AB  - Digital transformation is revolutionizing warehousing by integrating advanced technologies like Digital Twins, AI, and IoT. Digital Twins create virtual warehouse replicas for simulation and optimization, enhancing resource allocation and proactive problem-solving. AI-driven systems predict and optimize processes, while Automated Guided Vehicles (AGVs) streamline the movement of goods. IoT improves connectivity and data collection, supporting decision-making through machine learning and deep learning. Robots, utilizing reinforcement learning and computer vision, automate tasks like picking and packing, boosting efficiency and reducing errors. Additionally, anomaly and intrusion detection enhance security. This review highlights key advancements in path planning, task allocation, inventory management, and storage assignment, which improve operational effectiveness. It also addresses the lack of analysis on the economic impacts of digital transformation, particularly in cost reduction, return on investment (ROI), and customer satisfaction. The paper identifies research gaps, including the integration of sustainability, adaptation to dynamic environments, collaborative robots, and optimization of reverse logistics. This review provides a foundation for future research on the potential of digitalization to transform warehousing practices.
+KW  - digital twin
+KW  - warehouse logistics
+KW  - warehouse automation
+KW  - automated guided vehicles
+KW  - warehouse robots
+KW  - inventory management
+KW  - storage location assignment
+KW  - path planning
+KW  - task allocation
+KW  - anomaly detection
+KW  - intrusion detection
+KW  - warehouse security
+KW  - reverse logistics
+KW  - collaborative robots
+KW  - digital transformation
+KW  - economic impact of digitalization
+LA  - en
+M3  - review
+N1  - OpenAlex ID: https://openalex.org/W7124975850; cited by: 22
+ER  - 
+
+TY  - JOUR
+TI  - CONTEXT-AWARE DIGITAL TWIN ARCHITECTURES FOR REAL-TIME TRANSPORTATION AND WAREHOUSE OPTIMIZATION IN CLOUD-NATIVE SUPPLY CHAIN PLATFORMS
+AU  - Anwar, Mahir
+PY  - 2026
+DA  - 2026/10/16
+JO  - World Journal of Advanced Engineering Technology and Sciences
+T2  - World Journal of Advanced Engineering Technology and Sciences
+SN  - 2582-8266
+VL  - 21
+IS  - 1
+SP  - 176
+EP  - 176
+DO  - 10.30574/wjaets.2026.21.1.0430
+UR  - https://doi.org/10.30574/wjaets.2026.21.1.0430
+AB  - Context-aware digital twins are emerging as enabling architectures for coordinating responses to disruptions across inventory, warehouse, and transportation operations in cloud-based supply-chain platforms. They are important because they can be used to link continually evolving operational representations with optimization services that are able to react to traffic conditions, order arrivals, equipment status, changes in inventory, and facility constraints. This article reviews peer-reviewed journal literature on digital supply-chain twins, warehouse intelligence, dynamic vehicle routing, Internet of Things-enabled logistics, microservice architectures, and computational modelling. Some studies indicate that digital-twin approaches can improve visibility, scenario evaluation, and decision coordination in specific settings, but there is very little evidence of fully integrated real-time optimization of transportation and warehouse operations. Closed-loop orchestration has not been a primary focus of existing implementations, which tend to focus on warehouse simulation or monitoring, route adjustment, or resilience analysis across logistics domains. Other limitations include insufficient semantic interoperability, inadequate model fidelity, inconsistent latency assessment, deployment evidence, and consideration of cybersecurity and human intervention. The field therefore needs architectures that integrates event-driven context management, federated twin models, scalable optimization, auditable decision services, and explicit uncertainty handling.
+KW  - warehouse optimization
+KW  - transport optimization
+KW  - microservices
+KW  - dynamic vehicle routing
+KW  - semantic interoperability
+KW  - uncertainty management
+KW  - real-time optimization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7222827608; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Counterfactual Digital Twin: A Robust Optimization Approach for Automated Warehouses Facing Unknown Shocks
+AU  - Fengxia, Zhao
+AU  - Hunan, Li
+AU  - Wenyan, Hou
+AU  - Xiaoyan, Qu
+PY  - 2026
+DA  - 2026/08/05
+JO  - World Journal of Management Science and Technology
+T2  - World Journal of Management Science and Technology
+SN  - 2996-1467
+VL  - 5
+IS  - 2
+SP  - 28
+EP  - 36
+DO  - 10.57237/j.wjmst.2026.02.002
+UR  - https://doi.org/10.57237/j.wjmst.2026.02.002
+AB  - Digital twin technology provides decision support by simulating warehouse operations. Traditional approaches, however, rely on historical data to predict the future—once an extreme situation that has never occurred in history emerges (e.g., sudden order surges or simultaneous failures of multiple AGVs), the model fails. This paper proposes a counterfactual digital twin framework that proactively "imagines" various extreme scenarios within the twin model—even combinations that have never occurred in reality—and trains the decision model to learn how to respond in these "virtual extremes." This is analogous to pilots practicing engine failures in simulators rather than waiting to face them during actual flights. A warehouse model is constructed using discrete-event simulation with Python and SimPy. Experimental results show that strategies trained with counterfactual data achieve decision accuracy improved from approximately 50% to over 85%, order completion time reduced by 14%–25%, and performance degradation decreased by 43%–86% when facing unknown shocks. This paper provides a new paradigm for digital twins to transition from "passive prediction" to "proactive preparation".
+KW  - automated warehouses
+KW  - robust optimization
+KW  - extreme scenarios
+KW  - automated guided vehicles
+KW  - discrete event simulation
+KW  - warehouse operations
+KW  - proactive decision-making
+KW  - order completion time
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7213642294; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - DIGITAL TWIN AND AI-ASSISTED MODEL PREDICTIVE CONTROL FOR ENERGY-EFFICIENT COLD-STORAGE WAREHOUSES: A REPRODUCIBLE NUMERICAL ASSESSMENT
+AU  - Allanov, Muso Berdiyor ugli
+PY  - 2026
+DA  - 2026/11/01
+JO  - MUHANDISLIK VA IQTISODIYOT
+T2  - MUHANDISLIK VA IQTISODIYOT
+SN  - 3060-463X
+DO  - 10.5281/zenodo.24387496
+UR  - https://doi.org/10.5281/zenodo.24387496
+AB  - This article investigates a digital-twin-assisted, energy-aware model predictive control strategy for refrigerated warehouses, incorporating machine-learning forecasts of thermal disturbance. Published field and simulation evidence is critically separated from a new reproducible numerical case study covering mild weather, hot weather and intensive door operation. The model compares a thermostat, conventional MPC, AI-assisted MPC and a perfect-forecast reference. RU В данной статье исследуется стратегия прогнозного управления моделью с цифровым двойником, учитывающая энергетические потребности, для холодильных складов, включая прогнозы тепловых возмущений с помощью машинного обучения. Опубликованные полевые и симуляционные данные критически отделены от нового воспроизводимого численного кейс-стади, охватывающего мягкую погоду, жаркую погоду и интенсивную работу дверей. Модель сравнивает термостат, традиционный ПДК, ПДК с помощью ИИ и ориентир с идеальным прогнозом. UZ Annotatsiya (inglizça). Uşbu maqolada sovutiş omborlari uçun raqamli egizaklar yordamida işlab çiqilgan, energiyadan xabardor modelning başoratli boşqaruv strategiyasi örganiladi, bunda issiqlik ta'sirining maşinaviy örganiş başoratlari hisobga olinadi. Çop etilgan dala va simulyatsiya dalillari yumşoq ob-havo, issiq ob-havo va eşiklarning intensiv işlaşini qamrab olgan yangi takrorlanadigan raqamli amaliy tadqiqotdan keskin farq qiladi. Model termostat, an'anaviy MPC, AI yordamidagi MPC va mukammal prognoz namunasini taqqoslaydi. Kalit sözlar: raqamli egizak, sovutiladigan ombor, sun'iy intellekt, MPC, energiya sarfi, başoratlaş, issiqlik modeli.
+KW  - digital twin
+KW  - model predictive control
+KW  - cold storage facilities
+KW  - energy efficiency
+KW  - temperature perturbation
+KW  - hot weather
+KW  - energy consumption
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7237136419; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - DIGITAL TWIN OF WAREHOUSE ACCOUNTING AS AN IT-SERVICE FOR THE TRANSITION TO SYSTEMIC DIGITAL AUTOMATION AT AN INDUSTRIAL ENTERPRISE
+AU  - Gabdullin, Rafael Rainurovich
+AU  - Nuryakhmetova, Svetlana Mazgutovna
+AU  - Pugacheva, Maria Aleksandrovna
+AU  - Zainutdinova, Elnara Elmasovna
+PY  - 2026
+DA  - 2026/01/01
+JO  - ACCOUNTING AND CONTROL
+T2  - ACCOUNTING AND CONTROL
+SN  - 2415-7783
+VL  - 9/1
+SP  - 175
+EP  - 185
+DO  - 10.36871/u.i.k.2026.09.01.016
+UR  - https://doi.org/10.36871/u.i.k.2026.09.01.016
+AB  - The article is dedicated to the research of the concept of a digital twin for warehouse accounting as an IT service that ensures the transition from manual accounting to systematic digital automation of management processes at an industrial enterprise. The theoretical foundations of digital twins, their architectural components, advantages of application in logistics and inventory management, as well as the main implementation challenges are examined. Based on the analysis of modern literature and practical implementation, conclusions are drawn about the impact of digital models on the efficiency of warehouse inventory management, and methodological recommendations for implementing the technology are proposed. The research results show that the application of a digital twin allows reducing the processing time of warehouse operations by 60-70%, increasing the accuracy of inventory accounting to 98-99%, and optimizing the level of inventory by 15-20%.
+KW  - digital twin
+KW  - warehouse accounting
+KW  - inventory management
+KW  - digital automation
+KW  - industrial enterprises
+KW  - logistics
+KW  - inventory accuracy
+KW  - inventory optimization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7203503811; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin Visualization Design for Intelligent Warehousing and AGV Scheduling System
+AU  - Song, Qiong
+AU  - Long, Jiarui
+PY  - 2026
+DA  - 2026/08/20
+JO  - International Core Journal of Engineering
+T2  - International Core Journal of Engineering
+SN  - 2414-1895
+VL  - 12
+IS  - 8
+DO  - 10.6919/icje.202608_12(8).0011
+UR  - https://doi.org/10.6919/icje.202608_12(8).0011
+AB  - To address information silos, delayed equipment-state perception, path conflicts among multiple AGVs, and insufficient visual monitoring capability in conventional warehousing systems, this paper proposes a digital-twin-based visualization design method for an intelligent warehousing and AGV scheduling system. First, three-dimensional models of key equipment, including the automated storage warehouse, underride AGVs, racks, inbound/outbound stations, and handling manipulators, are constructed using the three-dimensional modeling platform, and non-critical structures are lightweighted to balance visualization accuracy and simulation efficiency. Second, rigid bodies, collision bodies, motion joints, sensors, actuators, and signal mapping relationships are configured in the NX_MCD mechatronic concept design environment to establish a virtual warehousing system with kinematic constraints and logical response capability. Third, a virtual PLC control system is developed by integrating TIA Portal and PLCSIM Advanced, enabling real-time signal interaction between the PLC control program and the NX_MCD simulation model. On this basis, virtual commissioning of AGV storage and retrieval paths, manipulator handling actions, and inbound/outbound operation processes is realized. Finally, an HMI interface is used to dynamically monitor and visualize rack occupancy, AGV operating status, and inbound/outbound task information. The results show that the proposed method can achieve coordinated mapping among physical objects, control logic, and virtual models in an intelligent warehousing system. It provides a feasible engineering solution for multi-AGV scheduling process verification, warehouse operation monitoring, and early-stage virtual commissioning, and offers practical reference for reducing physical commissioning costs, improving warehouse system design efficiency, and promoting the digital transformation of small- and medium-sized warehousing systems.
+KW  - digital twin
+KW  - smart warehouse
+KW  - automated guided vehicles
+KW  - AGV scheduling
+KW  - virtual commissioning
+KW  - 3D modeling
+KW  - virtual PLC
+KW  - TIA Portal
+KW  - human-machine interaction
+KW  - warehouse monitoring
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7221154504; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin of a Material Handling System Based on a Physical Construction-Kit Model for Educational Applications
+AU  - Rigó, Ladislav
+AU  - Fabianová, Jana
+AU  - Čabaníková, Lucia
+AU  - Palinský, Ján
+PY  - 2026
+DA  - 2026/04/11
+JO  - Machines
+T2  - Machines
+SN  - 2075-1702
+VL  - 14
+IS  - 4
+SP  - 429
+EP  - 429
+DO  - 10.3390/machines14040429
+UR  - https://doi.org/10.3390/machines14040429
+AB  - Digital twin (DT) technology is a key element of Industry 4.0. Despite its rapid development, current research is mainly focused on industrial optimisation and machine-level monitoring. However, its implementation in the educational process lags significantly behind practice. Moreover, existing DT implementations in education often emphasise visualisation or simulation, while neglecting synchronisation and verification of functional equivalence between the physical and virtual systems. This study presents the design, development and experimental verification of a digital twin of a laboratory material handling system. The virtual model created in Tecnomatix Plant Simulation is connected to the physical system controlled by a Siemens PLC SIMATIC S7-1200 and equipped with industrial sensors and an HMI interface. Real-time bidirectional communication is established via the OPC UA protocol using KEPServerEX, ensuring synchronisation between the physical and virtual systems. Experiments confirmed the functional synchronisation of both systems. Additionally, the study presents that DT technology can be adapted for educational purposes and implemented in engineering education.
+KW  - digital twin
+KW  - material handling systems
+KW  - engineering education
+KW  - OPC UA
+KW  - Tecnomatix Plant Simulation
+KW  - industrial sensors
+KW  - HMI interface
+KW  - Industry 4.0
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7154077664; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin based full lifecycle warehousing system for aviation MRO materials
+AU  - Wang, Xun
+AU  - Zhang, Xuanyu
+AU  - Xu, Gangyan
+AU  - Chen, Xi
+PY  - 2026
+DA  - 2026/01/19
+JO  - The International Journal of Advanced Manufacturing Technology
+T2  - The International Journal of Advanced Manufacturing Technology
+SN  - 0268-3768
+VL  - 142
+IS  - 9-10
+SP  - 4665
+EP  - 4687
+DO  - 10.1007/s00170-026-17403-3
+UR  - https://doi.org/10.1007/s00170-026-17403-3
+KW  - digital twin
+KW  - warehouse management
+KW  - full lifecycle management
+KW  - inventory reduction
+KW  - human-machine collaboration
+KW  - Internet of Things
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7124751837; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin based sorting optimization for parcel distribution centers in logistics networks
+AU  - Li, Ran
+AU  - Zhang, Wei
+AU  - Tian, Yuanming
+AU  - Liu, Renming
+AU  - Huang, Boqun
+AU  - Liao, Le
+AU  - Song, Xiang
+AU  - Qin, Xiaoqi
+AU  - Zhang, Han
+AU  - Cui, Shuguang
+AU  - Huang, Chuan
+PY  - 2026
+DA  - 2026/08/26
+JO  - Nature Communications
+T2  - Nature Communications
+SN  - 2041-1723
+VL  - 17
+IS  - 1
+SP  - 10199
+DO  - 10.1038/s41467-026-76915-4
+UR  - https://doi.org/10.1038/s41467-026-76915-4
+AB  - Parcel distribution centers in logistics networks aim to sort inbound parcels for downstream destinations through parcel-sorting systems, where parcels are diverted to assigned grids and packed into bins for outbound truck deliveries. Considering dynamic parcel movements, random packing behaviors, and conveyor congestion, maximizing sorting throughput by assigning grids to destinations presents significant computational challenges. This work establishes a high-fidelity parcel-sorting digital-twin system that models real-time interactions among parcels, sorters, and packers, and simulates throughput performance under specific sorting plans. To address the computational challenges and real-world operational constraints, a digital twin-based structured Monte Carlo tree search optimization framework, combining integer nonlinear programming and geographic destination graph networks, is proposed to optimize sorting plans. The proposed digital twin and optimization framework have been deployed in 146 parcel distribution centers (approximately 30% of SF Express parcel distribution centers in China) and demonstrated their effectiveness through both numerical and field experiments: the proposed framework increases average and peak sorting throughputs by 10.56% and 7.72%, respectively, and reduces recirculated parcels by 60.81%, compared to field-implemented method. Furthermore, it outperforms the basic digital twin-based Monte Carlo tree search baseline by 6.77% and 4.99% in average and peak throughputs, respectively, and reduces recirculated parcels by 54.57%.
+KW  - parcel sorting
+KW  - digital twin
+KW  - Monte Carlo tree search
+KW  - nonlinear integer programming
+KW  - logistics networks
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7204253485; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin simulation and multiagent coordination for optimising robotic shuttle scheduling in automated storage and retrieval
+AU  - Chukwunweike, Joseph
+PY  - 2026
+DA  - 2026/07/01
+JO  - International Journal of Electrical and Data Communication
+T2  - International Journal of Electrical and Data Communication
+SN  - 2708-3969
+VL  - 7
+IS  - 2
+SP  - 93
+EP  - 107
+DO  - 10.22271/27083969.2026.v7.i2a.92441
+UR  - https://doi.org/10.22271/27083969.2026.v7.i2a.92441
+AB  - The increasing demand for efficient, scalable and resilient warehouse operations has accelerated the adoption of intelligent automation and robotic material handling technologies across modern supply chains. However, automated storage and retrieval systems frequently encounter scheduling inefficiencies, resource contention, shuttle congestion and operational disruptions that compromise productivity and energy efficiency. This study proposes an integrated digital twin simulation and multiagent coordination framework for optimising robotic shuttle scheduling under dynamic warehouse conditions. The methodology combines multisource operational data acquisition, equipment-state synchronisation, feature engineering and multiagent reinforcement learning to support adaptive task allocation, route coordination and vertical lift synchronisation. A multiobjective optimisation function incorporates task completion time, energy consumption, resource utilisation, scheduling conflicts and deadline violations. The analytical framework incorporates scenario-based data partitioning, hyperparameter optimisation, independent testing, sensitivity analysis and comparative benchmarking against conventional and intelligent scheduling algorithms. Digital twin fidelity is assessed through mean absolute deviation, while scheduling effectiveness is evaluated using throughput, computational efficiency, operational stability and statistical performance indicators. Relevant industrial standards guide the assessment of interoperability and safety requirements. The framework supports adaptive, energy-efficient and resilient automated warehouse operations.
+KW  - digital twin
+KW  - multi-agent coordination
+KW  - automated storage and retrieval systems
+KW  - warehouse automation
+KW  - multi-agent reinforcement learning
+KW  - multi-objective optimization
+KW  - energy-efficient scheduling
+KW  - task allocation
+KW  - scheduling conflicts
+KW  - warehouse throughput
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7240220191; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-based intelligent warehouse thermal environment simulation and automated control optimization
+AU  - Li, Tianqi
+AU  - Liu, Shuai
+PY  - 2026
+DA  - 2026/01/01
+JO  - Thermal Science
+T2  - Thermal Science
+SN  - 0354-9836
+VL  - 30
+IS  - 1 Part A
+SP  - 41
+EP  - 49
+DO  - 10.2298/tsci2601041l
+UR  - https://doi.org/10.2298/tsci2601041l
+AB  - This study constructed a digital twin model of the intelligent warehouse thermal environment that integrates geometric, physical, and behavioral characteristics. Its accuracy was verified through multi-condition simulation experiments. The experiment involved 96 monitoring points deployed in a 50 m ? 30 m ? 12 m warehouse area over 72 hours. Results showed that the mean temperature simulation error was 0.21?C, with 87% of the monitoring points achieving an error of ? ?0.3?C. The highest accuracy was achieved around the equipment (mean 0.18?C). Humidity and temperature showed a significant negative correlation (correlation coefficient -0.76). Cardboard packaging absorbs 5% moisture by weight, increasing local humidity by 8% in closed aisles. The correlation is dynamic: -0.76 (dry conditions) vs. -0.5 (rainy, external humidity >90%). The weighting of the factors was equipment load (42%) > external temperature (35%) > cargo density (23%). The model accurately predicts thermal environment dynamics, providing support for efficient warehouse management and control.
+KW  - digital twin
+KW  - smart warehouse
+KW  - thermal environment simulation
+KW  - equipment load
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7130705540; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-enabled end-to-end spatial–temporal traceability for intralogistics operations
+AU  - Huang, Bin
+AU  - Guo, Wei
+AU  - Shen, Leidi
+AU  - Liu, Haoran
+AU  - Zhao, Zhiheng
+AU  - Huang, George Q.
+PY  - 2026
+DA  - 2026/11/05
+JO  - Digital engineering.
+T2  - Digital engineering.
+SN  - 2950-550X
+VL  - 12
+SP  - 100147
+EP  - 100147
+DO  - 10.1016/j.dte.2026.100147
+UR  - https://doi.org/10.1016/j.dte.2026.100147
+AB  - Intralogistics operations demand continuous spatial–temporal visibility, yet existing reactive management systems only capture status updates at specific nodes and suffer from severe signal interference in dense metal environments. This paper proposes a spatial–temporal digital twin (STDT) enabled end-to-end traceability framework. First, a Spatial-Temporal Angle Smoother (STAS) is developed to stabilize BLE AoA observations by dynamically coupling temporal recency with angular concentration, suppressing multipath outliers without sacrificing responsiveness. Second, a WLMKF algorithm, integrating Weighted Levenberg–Marquardt (WLM) with Kalman Filter (KF), is developed for robust localization. Its core is a stability-based anchor weighting mechanism that dynamically evaluates gateway reliability and adjusts their influence, effectively mitigating tail-error divergence under heterogeneous signal conditions. These components form the localization foundation for the STDT, which goes beyond passive geometric visualization. The STDT precisely maps spatial–temporal relationships among resources and captures dynamic characteristics, such as dwell times for efficiency evaluation and spatial–temporal proximity for interaction inference. This paradigm shift enables a transition from reactive tracking to proactive management, bridging low-level positioning data with high-level operational semantics. Validated through simulation, laboratory experiments, and a real-world warehouse case study, the framework achieves median errors of 0.56 m and 0.64 m, respectively. Results demonstrate superior tail-error robustness in positioning, while the real-world case study qualitatively validates the STDT’s effectiveness in translating continuous trajectories into actionable operational insights.
+KW  - digital twin
+KW  - intralogistics
+KW  - Bluetooth Low Energy
+KW  - multipath interference
+KW  - warehouse operations
+KW  - asset tracking
+KW  - dwell time analysis
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7225313669; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Edge-Adaptive VMamba-UNet for Congestion Prediction in Automated Warehouse Digital Twins
+AU  - Kurowski, Szymon
+PY  - 2026
+DA  - 2026/07/19
+JO  - Mathematical Modeling in Engineering
+T2  - Mathematical Modeling in Engineering
+SN  - 3136-764X
+VL  - 7
+IS  - 3
+DO  - 10.68406/mme.2026.vol7iss3nm3:28-41
+UR  - https://doi.org/10.68406/mme.2026.vol7iss3nm3:28-41
+AB  - Automated warehouse digital twins require short-horizon forecasts that identify not only whether congestion will occur, but also where a queue front will cross an aisle, buffer, or sorter interface before the next dispatch decision. Existing methods commonly represent synchronized warehouse states as tabular sequences or smooth occupancy maps, which weakens operational boundaries and makes delayed or conflicting sensor observations difficult to handle. This study proposes an edge-adaptive VMamba-UNet for multi-horizon congestion prediction. Camera occupancy, automated guided vehicle telemetry, queue counters, order-release events, route conflicts, and sensor reliability are aligned on a fixed warehouse grid. A pre-encoder fusion module then weights motion discontinuities, topology-defined conflict edges, and confidence changes, while VMamba selective scanning propagates workload pressure across distant zones with linear complexity. The model produces continuous congestion intensity and warning-probability maps at 5, 10, and 15 min horizons. Experiments use a 42-zone simulated and replay-validated warehouse twin containing 2.8 million synchronized records. The proposed model achieves an MAE of 0.061, a warning F1-score of 89.7%, and a boundary F1-score of 83.5%. Compared with Transformer-UNet, MAE decreases from 0.083 to 0.061, warning F1 increases by 7.3 percentage points, and P95 inference latency decreases from 41.8 to 24.6 ms. Removing edge-adaptive fusion increases MAE to 0.070 and reduces boundary F1 to 77.2%. These results indicate that reliability-conditioned boundary preservation and selective state propagation can provide accurate, spatially actionable congestion forecasts within an edge-deployment time budget, although broader multi-site validation remains necessary.
+KW  - digital twin
+KW  - VMamba
+KW  - U-Net
+KW  - edge computing
+KW  - multi-horizon forecasting
+KW  - automated warehouses
+KW  - occupancy grid
+KW  - sensor reliability
+KW  - selective scanning
+KW  - boundary preservation
+KW  - automated guided vehicles
+KW  - inference latency
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7221168880; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Hierarchical Reinforcement Learning for Multi-Robot Task Allocation and Path Planning in Digital Twin Enabled Smart Warehouses
+AU  - Elassadi, Mohanad Ibrahim
+PY  - 2026
+DA  - 2026/09/30
+JO  - International Journal of Innovative Science and Research Technology (IJISRT)
+T2  - International Journal of Innovative Science and Research Technology (IJISRT)
+SN  - 2456-2165
+VL  - 11
+IS  - 9
+SP  - 2043
+EP  - 2043
+DO  - 10.38124/ijisrt/26sep1187
+UR  - https://doi.org/10.38124/ijisrt/26sep1187
+AB  - As more companies embrace the use of autonomous mobile robots to organize their smart warehouses, one of the major issues facing them is the coordination of these fleets under very restrictive throughputs. Task allocation and path planning go hand in hand: if tasks are assigned without considering congestion, then each task can result in a conflict or a deadlock. Conversely, if path planning takes place totally reactively, then the total travel effort and energy lead to wasteful results. This research introduces TwinSync-HRL, a framework that involves the coupling of reinforcement learning for task allocation in multi-robot settings with classical search-based path planning. The allocation is based on a learned Q-learning policy to manage the assignment of pickup-and-delivery tasks to robots while the actual path planning takes place using A* with space-time reservation. TwinSync uses a digital twin of the overall warehouse in order to facilitate synchronization and to quantify the conditions under which this synchronization takes place. The results show that the learned Q-learning allocator is superior to both the greedy and auction-based methods in the sense that it clears all 20 tasks per episode without conflict and at the lowest possible distance (483 ± 5.3 cells traveled). However, it does have a slower rate of task clearing (under mean conditions of 100.6 ± 6.5 steps as compared to 84.4 to 86.5 for the other two methods). When the total synchronization latency time increases from 0 to 15 steps, the number of replans per episode goes from 17.4 to 37.9 and the total conflicts in execution triples.
+KW  - hierarchical reinforcement learning
+KW  - multi-robot task allocation
+KW  - path planning
+KW  - digital twin
+KW  - smart warehouse
+KW  - autonomous mobile robots
+KW  - Q-learning
+KW  - A* algorithm
+KW  - synchronization latency
+KW  - task conflict
+KW  - warehouse throughput
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7214921066; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Integrating Digital Twins into Smart Warehousing: A Practice-Based View Framework for Identifying and Prioritizing Critical Success Factors
+AU  - Ali, Sadia Samar
+AU  - Marmolejo-Saucedo, Jose Antonio
+AU  - Piedra, Rosario Landa
+AU  - Weber, Gerhard-Wilhelm
+PY  - 2026
+DA  - 2026/03/26
+JO  - Logistics
+T2  - Logistics
+SN  - 2305-6290
+VL  - 10
+IS  - 4
+SP  - 73
+EP  - 73
+DO  - 10.3390/logistics10040073
+UR  - https://doi.org/10.3390/logistics10040073
+AB  - Background. Smart warehousing increasingly relies on digital twin technologies to enhance operational efficiency, real-time visibility, and decision-making in logistics systems. However, existing research primarily focuses on technological capabilities while paying limited attention to the organizational practices that shape successful implementation. Methods. This study aims to identify and prioritize the critical success factors (CSFs) for integrating digital twins into smart warehousing using the Practice-Based View (PBV) as the theoretical lens. Based on insights from prior research and expert validation, nine CSFs were identified and evaluated using the Best–Worst Method (BWM). Empirical input was obtained from six industry experts with experience in digital transformation, warehousing, and supply chain management. Results. The results indicate that collaborative learning, contextual training, and gamification elements emerge as the most influential critical success factors, highlighting the importance of organizational practices in supporting digital twin adoption in smart warehousing. Conclusions. By linking technological capabilities with organizational routines, the proposed framework provides both theoretical insights and practical guidance for implementing digital twins in smart warehouse environments.
+KW  - digital twin
+KW  - smart warehousing
+KW  - success factors
+KW  - practice-based view
+KW  - organizational practices
+KW  - digital twin adoption
+KW  - cooperative learning
+KW  - gamification
+KW  - supply chain management
+KW  - warehouse operations
+KW  - digital transformation
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7140481365; cited by: 7
+ER  - 
+
+TY  - JOUR
+TI  - Intelligent warehouse supply chain order picking optimization based on digital twin and genetic algorithm
+AU  - Zhang, JingYun
+PY  - 2026
+DA  - 2026/06/16
+JO  - Discover Applied Sciences
+T2  - Discover Applied Sciences
+SN  - 3004-9261
+VL  - 8
+IS  - 9
+SP  - 984
+DO  - 10.1007/s42452-026-08990-7
+UR  - https://doi.org/10.1007/s42452-026-08990-7
+AB  - Order picking is the most labor-intensive and cost-dominant core operational process in warehouse supply chains, and its efficiency level directly affects the overall responsiveness of logistics systems. To address the limitations of existing genetic algorithms in solving large-scale order picking optimization problems; including crude fitness evaluation, rigid parameter tuning, and insufficient initial population quality; this paper proposes an improved genetic algorithm driven by a digital twin–aligned simulation environment (DT-IGA). At the algorithmic level, this paper designs a hierarchical clustering population initialization strategy based on the spatial similarity of order storage locations, as well as an adaptive genetic operator mechanism that dynamically adjusts crossover and mutation rates according to population fitness distribution, to accelerate convergence while maintaining search diversity. In three sets of simulation experiments with different scales containing 50–300 orders, DT-IGA achieved optimization improvements of 14.7–17.2% in total picking time compared to the standard genetic algorithm, with convergence speed improved by approximately one-third, the average per-picker waiting time reduced by approximately 30–42% relative to the best benchmark, and significantly enhanced operational stability. Module ablation experiments verified the complementary and synergistic gain structure among the three modules: digital twin simulation evaluation, adaptive genetic operators, and clustering initialization. Experimental results demonstrate that embedding a digital twin–aligned simulation environment into the fitness evaluation loop of a genetic algorithm is an effective approach to improving the solution quality of order picking optimization. Statistical significance of the improvements is verified by Wilcoxon signed-rank tests on paired runs generated with a shared-seed protocol (all p < 0.001, W ≤ 12 across the nine pairwise comparisons). Sensitivity analyses conducted on an independent held-out validation scenario further confirm robustness to ± 20% variations in walking speed, picking time, and key algorithm hyperparameters.
+KW  - order picking optimization
+KW  - digital twin
+KW  - genetic algorithm
+KW  - adaptive genetic operators
+KW  - picking time reduction
+KW  - warehouse logistics
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7164940657; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - MODELING EVALUATION FRAMEWORK FOR ROBOTICS AND DIGITAL TWIN SIMULATION PLATFORMS WITH AN UNREAL ENGINE 5 WAREHOUSE CASE STUDY
+AU  - Volodymyr, Nazarenko
+AU  - Bohdan, Ostroushko
+PY  - 2026
+DA  - 2026/02/02
+JO  - Information technologies in economics and environmental sciences
+T2  - Information technologies in economics and environmental sciences
+SN  - 3083-7502
+SP  - 45
+EP  - 55
+DO  - 10.31548/itees.2025.02.045
+UR  - https://doi.org/10.31548/itees.2025.02.045
+AB  - Digital twins and high-fidelity simulators are becoming central to the design, testing, and operation of modern robotic systems in industry, logistics, and human–robot interaction. However, existing comparative studies typically focus on a single robot type, task, or simulator, and rarely consider digital–twin–specific aspects, such as telemetry pipelines, operator interfaces, or cloud connectivity. This article proposes a unified evaluation framework for robotics-oriented digital twin platforms. It applies it across five representative use cases: (i) small UAV inspection, (ii) an industrial hand-robot cell, (iii) a warehouse logistics cell with autonomous mobile robots (AMRs), (iv) HCI/VR-based teleoperation of a mobile manipulator, and (v) a general indoor patrol and docking scenario. The framework standardises inputs (robot and environment profiles, task definitions, digital-twin data contracts) and outputs (physics/task metrics, performance metrics, and DT metrics) and explicitly encodes task complexity via structured phases and control steps per episode. It is implemented on several widely used robotics simulators (Gazebo/gz-sim, Webots, NVIDIA Isaac Sim, CoppeliaSim) and on an Unreal Engine 5 (UE5)–based stack that combines Datasmith asset import, Chaos Physics, Blueprints/Control Rig, and UMG/VR interfaces. As a detailed case study, we instantiate the warehouse logistics use case as a UE5-based digital twin and report quantitative results on order throughput, path lengths, real-time factor, frame times, telemetry bandwidth, and UI-to-actuation latency, along with observed bottlenecks such as Blueprint CPU overhead and visual-load–induced slowdowns. Across all platforms and use cases, the results highlight trade-offs between physical fidelity, scalability, interaction richness, and DT responsiveness, and lead to practical guidelines for selecting and composing simulation and digital-twin stacks for UAV, manipulation, logistics, and HCI-centric applications. The paper concludes with a discussion of limitations, including the simplification of physics and hardware dependence, and outlines future steps toward sim-to-real correlation and automated benchmarking.
+KW  - digital twin
+KW  - robot simulation
+KW  - simulation benchmarking
+KW  - Unreal Engine 5
+KW  - warehouse logistics
+KW  - autonomous mobile robots
+KW  - UAV inspection
+KW  - teleoperation
+KW  - human-robot interaction
+KW  - virtual reality
+KW  - Gazebo
+KW  - NVIDIA Isaac Sim
+KW  - CoppeliaSim
+KW  - Webots
+KW  - real-time factor
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7150759092; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - PRODUCT-TEMPERATURE-AWARE DIGITAL TWIN AND QUALITY-AWARE MPC FOR COLD-STORAGE WAREHOUSES: A REPRODUCIBLE NUMERICAL STUDY
+AU  - Allanov, Muso Berdiyor ugli
+PY  - 2026
+DA  - 2026/11/01
+JO  - Innovation Science and Technology
+T2  - Innovation Science and Technology
+SN  - 3060-5229
+DO  - 10.5281/zenodo.24489661
+UR  - https://doi.org/10.5281/zenodo.24489661
+AB  - This paper proposes a digital twin and quality-oriented MPC that jointly represent air and product temperature in a cold-storage warehouse. Twelve synthetic daily trials compare a thermostat, air-temperature MPC, product-temperature MPC, and quality-aware MPC. Product-temperature RMSE decreased from 0.637 °C to 0.333 °C and 0.264 °C, respectively, while electricity consumption increased. The quality index is an assumed kinetic indicator, not measured product quality. Results expose an energy–product-temperature trade-off; field validation remains necessary.
+KW  - digital twin
+KW  - model predictive control
+KW  - cold storage facilities
+KW  - air temperature control
+KW  - electricity consumption
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7239348751; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Predictive digital twin for 3PL activity
+AU  - Kmiecik, Mariusz
+PY  - 2026
+DA  - 2026/01/01
+JO  - International Journal of Logistics Systems and Management
+T2  - International Journal of Logistics Systems and Management
+SN  - 1742-7967
+VL  - 53
+IS  - 2
+SP  - 163
+EP  - 190
+DO  - 10.1504/ijlsm.2026.151733
+UR  - https://doi.org/10.1504/ijlsm.2026.151733
+AB  - This article showcases a pilot implementation of the predictive digital twin (PDT) in 3PL warehouse management. Using 2D and 3D simulation models, the PDT was applied in an international 3PL company, following a procedure proposed for digital twins adoption. This PDT concept is built on logistic coordination and the role of digital twins in logistics operations. The solution's architecture was adapted from a DT approach, and insights were gained from the pilot study. Despite limitations, the international 3PL company demonstrated its capability to implement PDT in outsourced warehouse services. However, the study focused on selected contract logistics processes and an international perspective, potentially differing for smaller, local logistics operators. This research contributes significantly to management sciences, highlighting PDT's potential to revolutionise supply chain management, enhancing efficiency, process optimisation, and adaptability to market changes.
+KW  - third-party logistics
+KW  - warehouse management
+KW  - contract logistics
+KW  - digital twin adoption
+KW  - logistics processes
+KW  - supply chain management
+KW  - process optimization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7130510038; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Research on the Application of Digital Twin Technology in Smart Warehouse Management
+PY  - 2026
+DA  - 2026/05/20
+JO  - Global Intelligence Insights
+T2  - Global Intelligence Insights
+SN  - 3106-4612
+VL  - 1
+IS  - 5
+DO  - 10.64216/3106-4612.26.05.009
+UR  - https://doi.org/10.64216/3106-4612.26.05.009
+KW  - digital twin
+KW  - smart warehouse
+KW  - warehouse management
+KW  - logistics automation
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7225413372; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Smart Warehouse Management Using Digital Twins and Machine Learning
+AU  - Taquía Gutiérrez, J.A.
+AU  - Machuca de Pina, J.M.
+PY  - 2026
+DA  - 2026/01/01
+JO  - The South African Journal of Industrial Engineering
+T2  - The South African Journal of Industrial Engineering
+SN  - 1012-277X
+VL  - 37
+IS  - 1
+DO  - 10.7166/37-1-3254
+UR  - https://doi.org/10.7166/37-1-3254
+AB  - In warehouse operations, digital twin technology integrates physical systems with software components, thereby improving overall productivity. In this study, we developed a digital twin system using the R programming language to analyse product demand patterns and support the slotting storage configuration of outbound processes in a warehouse. By integrating radio-frequency identification (RFID) tag data with Flexsim simulations, the system enhances productivity tracking by 42% – measured by the number of pallets processed per hour – and reduces the time required for dispatching products in the distribution centre by 41%.
+KW  - warehouse management
+KW  - digital twin
+KW  - product demand forecasting
+KW  - slotting
+KW  - outbound logistics
+KW  - RFID data
+KW  - FlexSim simulation
+KW  - distribution centers
+KW  - warehouse productivity
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7165663043; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Temporal-digital twin-network enabled Out-of-Order synchronized control for production-intralogistics considering disturbance propagation
+AU  - Su, Yifen
+AU  - Li, Mingxing
+AU  - Qu, Ting
+AU  - Huang, George Q.
+PY  - 2026
+DA  - 2026/07/07
+JO  - Robotics and Computer-Integrated Manufacturing
+T2  - Robotics and Computer-Integrated Manufacturing
+SN  - 0736-5845
+VL  - 103
+SP  - 103368
+EP  - 103368
+DO  - 10.1016/j.rcim.2026.103368
+UR  - https://doi.org/10.1016/j.rcim.2026.103368
+KW  - synchronization control
+KW  - disturbance propagation
+KW  - digital twin
+KW  - dynamic networks
+KW  - spatiotemporal coupling
+KW  - production planning and control
+KW  - tardiness
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7167469990; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Toward Industry 5.0: An IoT-Enabled Digital Twin for Joint Sustainability and Resilience Optimization in Automated Warehouses
+AU  - Ho, George To Sum
+AU  - Tang, Valerie
+AU  - Lee, Carmen Kar Hang
+AU  - Tam, Manviel Man Fei
+AU  - Chow, Elle Wing Ho
+PY  - 2026
+DA  - 2026/07/10
+JO  - Journal of theoretical and applied electronic commerce research
+T2  - Journal of theoretical and applied electronic commerce research
+SN  - 0718-1876
+VL  - 21
+IS  - 7
+SP  - 222
+EP  - 222
+DO  - 10.3390/jtaer21070222
+UR  - https://doi.org/10.3390/jtaer21070222
+AB  - As e-commerce expands, automated e-fulfilment centers are important for fast and dependable delivery of orders placed online. Robotic equipment performs most of the operational work in these centers, supported by Internet of Things (IoT) that provide real-time operational data. Although these innovations show the principles of Industry 4.0, the transition to Industry 5.0 creates an economic trade-off between resilience and sustainability for the increasing demand for both. The main challenge is to reduce energy use without compromising the ability to manage demand fluctuations. Existing research has typically focused on sustainability or resilience by improving individual processes in isolation, which limits trade-off of resources usage and performance, as well as the interconnected nature of logistic operations. To respond to this challenge, the study proposes a Digital Twin for Joint Sustainability and Resilience Optimization (DT-JSRO) model to help in decision making coupled sustainability-resilience optimization. The DT-JSRO model lets managers run scenarios for performance evaluation in sustainability and resilience while guiding users on the best resource allocation strategies. A simulation experiment proved the feasibility and effectiveness of the proposed approach. The model simulates different operational scenarios to produce the best resource allocation strategies that can assist practitioners based on practical priorities, including solely sustainability, resilience or jointly optimizing the two when needed.
+KW  - Industry 5.0
+KW  - digital twin
+KW  - Internet of Things
+KW  - automated warehouses
+KW  - energy consumption reduction
+KW  - demand variability
+KW  - resource allocation
+KW  - supply chain resilience
+KW  - e-commerce logistics
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7167888380; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - A digital twin calibration for an automated material handling system in a semiconductor fab
+AU  - Kang, Bonggwon
+AU  - Park, Chiwoo
+AU  - Kim, Haejoong
+AU  - Hong, Soondo
+PY  - 2025
+DA  - 2025/05/08
+JO  - Journal of Manufacturing Systems
+T2  - Journal of Manufacturing Systems
+SN  - 0278-6125
+VL  - 80
+SP  - 1013
+EP  - 1028
+DO  - 10.1016/j.jmsy.2025.04.015
+UR  - https://doi.org/10.1016/j.jmsy.2025.04.015
+KW  - automated material handling systems
+KW  - semiconductor manufacturing
+KW  - Bayesian calibration
+KW  - Gaussian process priors
+KW  - model mismatch
+KW  - model bias
+KW  - parameter uncertainty
+KW  - discrete event simulation
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4410195640; cited by: 18
+ER  - 
+
+TY  - JOUR
+TI  - AI-Driven Cyber-Physical Warehouse Digital Twin for Uncertainty-Aware Inventory Prediction and Adaptive Demand-Based Material Replenishment
+AU  - Kumar, Gautam
+PY  - 2025
+DA  - 2025/01/22
+JO  - International Journal of Engineering & Extended Technologies Research
+T2  - International Journal of Engineering & Extended Technologies Research
+SN  - 2322-0163
+VL  - 7
+IS  - 1
+DO  - 10.15662/ijeetr.2025.0701012
+UR  - https://doi.org/10.15662/ijeetr.2025.0701012
+AB  - Warehouse replenishment depends on accurate stock records, reliable demand estimates, and decisions that respond to shifting operating conditions. This manuscript examines an uncertainty-aware cyber-physical framework integrating Bayesian inventory-state estimation, calibrated quantile demand forecasting, and scenario-based stochastic model predictive control. The supplied analysis covers 1,000 stock-keeping units across two warehouses, with 546,000 historical SKU-day observations and a separately described 12-week operational comparison. Reported summary values favor UACWRF: inventory-state mean absolute error is 3.90 rather than 6.20 units; weighted quantile loss is 7.60 rather than 8.50; and historical replenishment cost is ₹16,200 rather than ₹18,100 per 1,000 requested units against the probabilistic WMS-only comparator. Under the combined WMS-delay and demand-shift condition, additional cost deterioration is reported as 51.9% smaller. All four hypotheses are listed as supported in the supplied summary. Because the source explicitly attributes these numbers to an earlier constructed scenario without accompanying observations or fitted analysis outputs, quantitative claims are retained as source-reported values whose empirical provenance is not independently established.
+KW  - warehouse replenishment
+KW  - inventory prediction
+KW  - digital twin
+KW  - cyber-physical systems
+KW  - stochastic model predictive control
+KW  - demand uncertainty
+KW  - material replenishment
+KW  - replenishment cost
+KW  - warehouse management systems
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7236557607; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Application Status and Development Trend of Intelligent Storage Based on Digital Twin Technology
+AU  - Tian, Chen
+PY  - 2025
+DA  - 2025/01/02
+JO  - Journal of improved oil and gas recovery technology.
+T2  - Journal of improved oil and gas recovery technology.
+SN  - 2572-2972
+VL  - 8
+IS  - 1
+SP  - 18
+EP  - 23
+DO  - 10.53469/wjimt.2025.08(01).04
+UR  - https://doi.org/10.53469/wjimt.2025.08(01).04
+AB  - In recent years, with the economic development and scientific and technological progress, industrial automation technology in the production process is more and more widely used, especially the development of computer technology makes it become an important part of industrial production automation. In this context, the concept of "intelligent warehousing" has also been put forward. Intelligent warehousing is a process that integrates all kinds of intelligent equipment into the logistics system by using modern information and communication technology, to realize supply chain management and improve the efficiency of the logistics system. It mainly includes logistics system software, network equipment, sensors, control software, and intelligent hardware.
+KW  - smart warehouse
+KW  - digital twin
+KW  - intelligent storage
+KW  - industrial automation
+KW  - logistics systems
+KW  - supply chain management
+KW  - smart devices
+KW  - warehouse management software
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4406104105; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Application of digital twin technology in smart warehousing and distribution network optimization
+AU  - Wang, Jianing
+PY  - 2025
+DA  - 2025/09/22
+JO  - Journal of fintech and business analysis.
+T2  - Journal of fintech and business analysis.
+SN  - 3049-5768
+VL  - 2
+IS  - 2
+SP  - 108
+EP  - 114
+DO  - 10.54254/3049-5768/2025.26918
+UR  - https://doi.org/10.54254/3049-5768/2025.26918
+AB  - With the rapid development of smart logistics, the integration of digital twin technology into warehousing and distribution network optimization has emerged as a promising solution to improve operational efficiency, reduce costs, and enhance decision-making capabilities. This study explores how a digital twin framework can be constructed for smart warehousing and how it can be leveraged to optimize distribution networks. We review existing literature on digital twin foundations, smart warehousing systems, and distribution optimization methods, highlighting research gaps and practical challenges. A conceptual three-layer architecture is proposed, comprising the perception layer, data layer, and application layer, along with data flow and functional modules including warehousing simulation, dynamic routing optimization, and predictive maintenance. The discussion elaborates on the advantages, limitations, and managerial implications of the proposed framework. Future research directions include empirical validation, integration with blockchain, and applications in green logistics.
+KW  - digital twin
+KW  - smart warehousing
+KW  - distribution network optimization
+KW  - smart logistics
+KW  - three-tier architecture
+KW  - predictive maintenance
+KW  - blockchain integration
+KW  - green logistics
+KW  - operational efficiency
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4414391867; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Application of digital twin using discrete event simulation in intralogistics processes
+AU  - Dobrzanska, Magdalena
+AU  - Dobrzanski, Pawel
+PY  - 2025
+DA  - 2025/06/30
+JO  - Acta Tecnología
+T2  - Acta Tecnología
+SN  - 2453-675X
+VL  - 11
+IS  - 2
+SP  - 81
+EP  - 85
+DO  - 10.22306/atec.v11i2.279
+UR  - https://doi.org/10.22306/atec.v11i2.279
+AB  - As technology advances, companies are increasingly using technologies such as computer simulations and digital twins. These technologies enable monitoring, analyzing and optimizing the performance of processes in real time. They are also very useful in testing new ideas. This article presents the concept of using discrete event simulation as an integral part of the digital twin in the design and analysis of intralogistics processes. The authors propose using the Enterprise Dynamics discrete event simulator to create a digital twin of the AMR vehicle. For this purpose, they assessed the available technologies and the possibilities of their cooperation within the proposed digital twin.
+KW  - digital twin
+KW  - discrete event simulation
+KW  - intralogistics
+KW  - autonomous mobile robots
+KW  - enterprise dynamics
+KW  - process design
+KW  - process optimization
+KW  - real-time monitoring
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4411728148; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin Applications for Intralogistics Processes: A Literature Review
+AU  - Ferrari, Andrea
+AU  - Mangano, Giulio
+AU  - Zenezini, Giovanni
+PY  - 2025
+DA  - 2025/01/01
+JO  - IFAC-PapersOnLine
+T2  - IFAC-PapersOnLine
+SN  - 2405-8963
+VL  - 59
+IS  - 10
+SP  - 1630
+EP  - 1635
+DO  - 10.1016/j.ifacol.2025.09.274
+UR  - https://doi.org/10.1016/j.ifacol.2025.09.274
+AB  - Intralogistics manages material and information flows within facilities, and Industry 4.0 has introduced digital twin (DT) technology as a tool for managing complex systems. Despite its transformative potential, DT adoption in intralogistics remains limited. Thus, this paper reviews literature to identify trends and challenges in this domain. Findings reveal increasing interest in DT applications for intralogistics, especially in laboratory environments, while the integration of digital models, optimisation algorithms, and machine learning remains underexplored. The study seeks to enhance theoretical understanding of DT’s impact on intralogistics and offer practical insights to help managers implement effective strategies for optimising internal logistics processes.
+KW  - digital twin
+KW  - intralogistics
+KW  - Industry 4.0
+KW  - material flow
+KW  - information flow
+KW  - laboratory logistics
+KW  - digital twin adoption
+KW  - optimization algorithms
+KW  - machine learning
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4414567892; cited by: 6
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin-Driven Intelligent Collaborative Automation Model for Global Warehouse Networks and Application Validation
+AU  - Ni, Dingsong
+PY  - 2025
+DA  - 2025/08/29
+JO  - Innovation in Science and Technology
+T2  - Innovation in Science and Technology
+SN  - 2788-7030
+VL  - 4
+IS  - 7
+SP  - 33
+EP  - 38
+DO  - 10.63593/ist.2788-7030.2025.08.006
+UR  - https://doi.org/10.63593/ist.2788-7030.2025.08.006
+AB  - In the context of accelerated globalization, multinational logistics companies are confronted with significant challenges in global warehousing networks, including information latency, resource misallocation, and inefficient collaboration. This study addresses these issues by introducing digital twin technology to construct a virtual mirroring system for the overseas warehouse layouts of DongGuan Kreen Import and Export Co., Ltd. (with branches in the United States, Canada, Germany, and Vietnam). The digital twin system enables real-time collaboration and automated scheduling across global warehousing nodes, thereby enhancing the resilience of the global supply chain. The research is centered on three main aspects: First, a dynamic digital twin model is developed based on the physical space, equipment status, and business data of global warehousing nodes, achieving millisecond-level synchronization between physical and virtual warehouses. Second, intelligent resource allocation algorithms, automated cross-continental transfer decision mechanisms, and autonomous abnormal event response processes are designed to upgrade warehouse collaboration from a “passive execution” to an “active prediction” mode. Third, the digital twin model is validated in the context of “Amazon FBA headhaul logistics,” focusing on its collaborative efficiency in global warehouse stocking, replenishment, and return/exchange processes, with an emphasis on improving the response speed of cross-border e-commerce supply chains. The study demonstrates that the digital twin-driven intelligent collaborative automation model for global warehouse networks significantly enhances collaborative efficiency and supply chain resilience, forming a technical standard and practical paradigm for digital twin automation collaboration in global warehouses. This provides technological support for multinational logistics companies to address global warehousing collaboration challenges and enhances China’s scheduling discourse power in the global supply chain.
+KW  - digital twin
+KW  - resource allocation
+KW  - automated scheduling
+KW  - cross-border logistics
+KW  - supply chain resilience
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4414182219; cited by: 2
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin driven opti-state control approach for smart warehousing in the synchronous operating environment
+AU  - Zhang, Yongheng
+AU  - Qu, Ting
+AU  - Hong, Zhicong
+AU  - Zhang, Zhongfei
+AU  - Huang, George Q.
+PY  - 2025
+DA  - 2025/08/05
+JO  - Robotics and Computer-Integrated Manufacturing
+T2  - Robotics and Computer-Integrated Manufacturing
+SN  - 0736-5845
+VL  - 97
+SP  - 103099
+EP  - 103099
+DO  - 10.1016/j.rcim.2025.103099
+UR  - https://doi.org/10.1016/j.rcim.2025.103099
+KW  - digital twin
+KW  - warehouse operations
+KW  - smart warehousing
+KW  - storage location assignment
+KW  - genetic algorithm
+KW  - chromosome encoding
+KW  - adaptive perturbation
+KW  - warehouse scheduling
+KW  - warehouse space utilization
+KW  - synchronous operation
+KW  - inventory management
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4412947618; cited by: 5
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-based adaptive opti-state control approach for production-logistics synchronisation system
+AU  - Zhang, Yongheng
+AU  - Qu, Ting
+AU  - Hong, Zhicong
+AU  - Zhang, Zhongfei
+AU  - Zhang, Kai
+AU  - Li, Mingxing
+AU  - Huang, George Q.
+PY  - 2025
+DA  - 2025/08/20
+JO  - International Journal of Production Research
+T2  - International Journal of Production Research
+SN  - 0020-7543
+VL  - 63
+IS  - 24
+SP  - 10208
+EP  - 10240
+DO  - 10.1080/00207543.2025.2546030
+UR  - https://doi.org/10.1080/00207543.2025.2546030
+AB  - The continuous and stochastic occurrence of dynamic disruptions is seriously impairing the collaborative efficiency of Production-Logistics Synchronisation Systems (PLSS). These disruptions disrupt well-planned production, warehousing, and scheduling processes, lower the utilisation of production and logistics resources, and eventually lead to either system breakdowns or soaring costs. Therefore, the key to building a synchronous, resilient, and sustainable PLSS lies in the ability to rapidly sensing disruptions, coordinate unit operations, and adaptively adjusting system plans and objectives to maintain long-term opti-state performance. This paper first designs a multi-granularity state network to guide the development of a Digital Twin-based Adaptive Opti-state Control System (DT-AOsCS). Subsequently, real-time data-driven Adaptive Opti-state Control (AOsC) mechanism and decision-making model are established to equip the system with rapid responses and adaptive decision-making capabilities. Experimental analysis shows that the proposed AOsC approach improves equipment and warehouse utilisation, enhances production-logistics synchronous efficiency, and effectively reduces total operational costs, minimising the impact of disruptions. Finally, the digital solution was successfully implemented at a paint manufacturing company, helping it mitigate dynamic disruptions, save significant costs, and ensure on-time order delivery.
+KW  - digital twin
+KW  - production disruption
+KW  - adaptive decision-making
+KW  - equipment utilization
+KW  - operational cost reduction
+KW  - paint manufacturing
+KW  - on-time delivery
+KW  - system resilience
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4413406939; cited by: 5
+ER  - 
+
+TY  - JOUR
+TI  - Leveraging digital twins for enhanced sustainable warehouse management
+AU  - Drissi Elbouzidi, Adnane
+AU  - Rosin, Frédéric
+AU  - Pellerin, Robert
+AU  - Lamouri, Samir
+AU  - Ait El Cadi, Abdessamad
+PY  - 2025
+DA  - 2025/11/20
+JO  - Cleaner Logistics and Supply Chain
+T2  - Cleaner Logistics and Supply Chain
+SN  - 2772-3909
+VL  - 17
+SP  - 100287
+EP  - 100287
+DO  - 10.1016/j.clscn.2025.100287
+UR  - https://doi.org/10.1016/j.clscn.2025.100287
+AB  - Warehouses are increasingly under pressure to reduce their carbon footprint. Yet, traditional carbon accounting approaches remain ill-suited to support real-time or operational decision-making dedicated to lower their environmental impacts. These methods typically rely on aggregated, static data and offer vague emission estimates. To address this issue, this paper introduces a bottom-up carbon accounting framework embedded within a warehouse Digital Twin (DT), enabling real-time, resource-level emissions tracking and scenario analysis. The framework builds upon the Toyota Business Practices (TBP) method to analyze the results of traditional carbon accounting by integrating data streams from Warehouse Management Systems (WMS) and sensor inputs into DT simulation modules to allocate emissions at the level of equipment and processes. A case study conducted in a 3PL warehouse in France demonstrates the model’s ability to match aggregate estimates from conventional carbon accounting (CCA) tools, while delivering substantially higher resolution. Notably, the DT identified overlooked emission hotspots, including employee commuting and the use of packaging materials made from wood and plastic, to support operational “what-if” analysis and evaluate the carbon and cost trade-offs of alternative scenarios. These findings highlight the potential of Warehouse DTs to shift carbon accounting from a static reporting function to an actionable sustainability management tool.
+KW  - digital twin
+KW  - warehouse management
+KW  - carbon accounting
+KW  - warehouse management systems
+KW  - sensor data
+KW  - scenario analysis
+KW  - third-party logistics
+KW  - packaging materials
+KW  - emission hotspots
+KW  - green logistics
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4416420387; cited by: 7
+ER  - 
+
+TY  - JOUR
+TI  - Optimization of automated guided vehicle scheduling model based on hybrid genetic algorithm and digital twin
+AU  - Liu, Li
+AU  - Ding, Yu
+PY  - 2025
+DA  - 2025/08/18
+JO  - Systems and Soft Computing
+T2  - Systems and Soft Computing
+SN  - 2772-9419
+VL  - 7
+SP  - 200379
+EP  - 200379
+DO  - 10.1016/j.sasc.2025.200379
+UR  - https://doi.org/10.1016/j.sasc.2025.200379
+AB  - The scheduling of automated guided vehicles faces issues due to unpredictable data. To overcome this, research focuses on optimizing path planning and scheduling using hybrid genetic algorithms and digital twins. Firstly, a genetic algorithm improves the bat algorithm to avoid premature convergence to local optima, constructing a path planning model. Additionally, a scheduling optimization model based on digital twins is developed. This study used SolidWorks software to construct a 3D digital twin model of the warehouse environment, which synchronized the automated guided vehicles status in real-time through 10Hz sensor data and mapped it to the virtual model. Results show that the hybrid genetic algorithm achieves a shortest path of 31.88m and an average path of 32.31m, with a runtime of 26.33s (27.19s on average), outperforming the bat algorithm by 3.33s and the genetic algorithm by 2.86s. The dynamic scheduling method based on digital twins runs for 2614s with a 38.3% empty car rate. Furthermore, the proposed improved particle swarm optimization algorithm exhibits fast convergence, avoiding local optima. Overall, this model effectively enhances the loading and unloading efficiency in warehousing or port logistics, promoting industry development.
+KW  - automated guided vehicles
+KW  - AGV scheduling
+KW  - path planning
+KW  - hybrid genetic algorithm
+KW  - bat algorithm
+KW  - digital twin
+KW  - warehouse logistics
+KW  - port logistics
+KW  - particle swarm optimization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4413289352; cited by: 7
+ER  - 
+
+TY  - JOUR
+TI  - Optimizing Human-Centric Warehouse Operations: A Digital Twin Approach Using Dynamic Algorithms and AI/ML
+AU  - Arslan, Erhan
+PY  - 2025
+DA  - 2025/02/03
+JO  - Verimlilik dergisi
+T2  - Verimlilik dergisi
+SN  - 2757-6973
+IS  - PRODUCTIVITY FOR LOGISTICS
+SP  - 119
+EP  - 138
+DO  - 10.51551/verimlilik.1524701
+UR  - https://doi.org/10.51551/verimlilik.1524701
+AB  - Purpose: This study aims to develop a versatile and adaptive system that optimizes manual warehouse operations through the integration of Digital Twin technology and AI/ML models. Methodology: The framework combines Digital Twin technology with advanced AI/ML analytics to dynamically adjust operational strategies based on real-time data collected from warehouse activities. Findings: A prototype implementation demonstrated significant improvements, including a 28.6% reduction in average picking time, a 20% improvement in inventory turnover, an increase in demand forecasting accuracy from 85% to 92%, and a reduction in labor costs by 15%. Originality: This research uniquely applies Digital Twin technology to manual warehouse environments, showcasing its effectiveness in enhancing operational efficiency without the need for full automation.
+KW  - digital twin
+KW  - warehouse operations
+KW  - order picking time
+KW  - inventory turnover
+KW  - demand forecasting
+KW  - labor cost reduction
+KW  - real-time analytics
+KW  - operational efficiency
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4407084738; cited by: 3
+ER  - 
+
+TY  - JOUR
+TI  - Real-Time Warehouse Monitoring with Ceiling Cameras and Digital Twin for Asset Tracking and Scene Analysis
+AU  - Cheng, Jianqiao
+AU  - Verhulst, Connor
+AU  - De Clercq, Pieter
+AU  - Van De Velde, Shannon
+AU  - Sagaert, Steven
+AU  - Mertens, Marc
+AU  - Birem, Merwan
+AU  - Deshmukh, Maithili
+AU  - Broekx, Neel
+AU  - Rademakers, Erwin
+AU  - Bey-Temsamani, Abdellatif
+AU  - Blanquart, Jean-Edouard
+PY  - 2025
+DA  - 2025/10/28
+JO  - Logistics
+T2  - Logistics
+SN  - 2305-6290
+VL  - 9
+IS  - 4
+SP  - 153
+EP  - 153
+DO  - 10.3390/logistics9040153
+UR  - https://doi.org/10.3390/logistics9040153
+AB  - Background: Effective asset tracking and monitoring are critical for modern warehouse management. Methods: In this paper, we present a real-time warehouse monitoring system that leverages ceiling-mounted cameras, computer vision-based object detection, a knowledge-graph based world model. The system is implemented in two architectural configurations: a distributed setup with edge processing and a centralized setup. Results: Experimental results demonstrate the system’s capability to accurately detect and continuously track common warehouse assets such as pallets, boxes, and forklifts. This work provides a detailed methodology, covering aspects from camera placement and neural network training to world model integration and real-world deployment. Conclusions: Our experiments show that the system achieves high detection accuracy and reliable real-time tracking across multiple viewpoints, and it is easily scalable to large-scale logistics and inventory applications.
+KW  - warehouse monitoring
+KW  - asset tracking
+KW  - ceiling-mounted camera
+KW  - digital twin
+KW  - object detection
+KW  - real-time tracking
+KW  - edge computing
+KW  - pallet detection
+KW  - inventory management
+KW  - scene analysis
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4415620534; cited by: 4
+ER  - 
+
+TY  - JOUR
+TI  - Scheduling in Industry 4.0: A Digital Twin-based approach for scheduling and smart Material-Handling Considerations
+AU  - Azab, Ahmed
+AU  - Pourvaziri, Hani
+PY  - 2025
+DA  - 2025/08/01
+JO  - Manufacturing Letters
+T2  - Manufacturing Letters
+SN  - 2213-8463
+VL  - 44
+SP  - 136
+EP  - 147
+DO  - 10.1016/j.mfglet.2025.06.018
+UR  - https://doi.org/10.1016/j.mfglet.2025.06.018
+AB  - Smart manufacturing constitutes the backbone of Industry 4.0 (I4.0), allowing for heightened autonomy of the various interacting cyber-physical systems on the production floor. Connectivity, a vital enabler, plays a crucial role through state-of-the-art Digital Twin (DT) technologies driven by underlying innovations like the industrial Internet of Things, Cloud Computing, and advancements in sensory devices. In this article, it is argued that a pre-DT optimal approach employing queuing aspects of the machine buffers can play a crucial role in optimally determining the baseline schedules for the shop as well as a few related system-design aspects vis-à-vis the size of the utilized fleet of smart Automated Guided Vehicles (sAGVs) and the employed buffer capacities. sAGVs are autonomous vehicles used for material transportation between machines, reducing manual handling and improving efficiency. Initial dispatching rules for the sAGVs are also determined at that stage. Such initially produced schedules and sAGV dispatching rules are constantly revisited, though, later in the development lifecycle of the manufacturing system at the DT level, according to the undertaking disruptions on the shop floor. At that DT stage, other operational aspects pertaining to the material handling system, namely, aisle directionality, mobile modular buffers, and input/output points of the work centers, are adjusted. The employed two-stage planning framework, integrating both Pre-DT and full-scale DT planning, aims to optimize aspects of the system from the design phase to its real-time operations, employing a novel methodology leveraging mathematical programming, queuing models, and deep learning. A key finding of this study is that dynamically adjusting aisle directionality, rerouting AGVs through alternative paths, and deploying modular mobile buffers while optimizing job scheduling significantly reduce transportation time, minimize delays, and enhance real-time adaptability. The proposed framework effectively mitigates disruptions, achieving 100% elimination of machine failure impact, a 33% reduction in aisle congestion delays, and a 37% decrease in buffer overflow delays, demonstrating notable improvements in system performance and resilience.
+KW  - digital twin
+KW  - production scheduling
+KW  - smart manufacturing
+KW  - automated guided vehicles
+KW  - material handling
+KW  - queuing model
+KW  - buffering capacity
+KW  - two-stage planning
+KW  - deep learning
+KW  - transportation time reduction
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4413948252; cited by: 6
+ER  - 
+
+TY  - JOUR
+TI  - The Factory Supply Chain Management Optimization Model based on Digital Twins and Reinforcement Learning
+AU  - Zhao, Xinbo
+AU  - Wang, Zhihong
+PY  - 2025
+DA  - 2025/01/05
+JO  - Scalable Computing Practice and Experience
+T2  - Scalable Computing Practice and Experience
+SN  - 1895-1767
+VL  - 26
+IS  - 1
+SP  - 241
+EP  - 249
+DO  - 10.12694/scpe.v26i1.3765
+UR  - https://doi.org/10.12694/scpe.v26i1.3765
+AB  - This paper introduces the "digital twin" to solve the problem of material allocation and real-time scheduling in the warehouse site. This project intends first to establish mathematical modeling based on a digital twin unmanned warehouse and dynamically optimize materials in the unmanned warehouse by combining visual analysis and deep reinforcement learning. Then, a security sharing mechanism of digital twin-edge network data based on blockchain fragmentation is proposed. For twin models with time-varying characteristics, a multi-node adaptive resource optimization method such as multipoint cluster selection, local base station consistent access selection, spectrum and computational consistency is constructed. This is done to maximize blockchain business processing power. A two-layer near-end strategy optimization (PPO) algorithm is proposed to solve the adaptive resource optimization problem. Experiments have proved that this method can significantly improve the overall processing power of the blockchain. In addition, this method is more adaptable than conventional deep reinforcement learning.
+KW  - digital twin
+KW  - material allocation
+KW  - warehouse scheduling
+KW  - deep reinforcement learning
+KW  - blockchain data security
+KW  - edge computing
+KW  - resource optimization
+KW  - proximal policy optimization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4406073635; cited by: 3
+ER  - 
+
+TY  - JOUR
+TI  - Towards a digital twin solution for manual order-picking operations in a wholesale distribution center
+AU  - Legato, Pasquale
+AU  - Matteucci, Massimiliano
+AU  - Mazza, Rina Mary
+PY  - 2025
+DA  - 2025/12/16
+JO  - Simulation Modelling Practice and Theory
+T2  - Simulation Modelling Practice and Theory
+SN  - 1569-190X
+VL  - 147
+SP  - 103246
+EP  - 103246
+DO  - 10.1016/j.simpat.2025.103246
+UR  - https://doi.org/10.1016/j.simpat.2025.103246
+KW  - digital twin
+KW  - manual order picking
+KW  - warehouse reorganization
+KW  - queueing dynamics
+KW  - resource locking
+KW  - starvation
+KW  - control policies
+KW  - resource productivity
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7115582661; cited by: 1
+ER  - 
+
+TY  - JOUR
+TI  - A simulation-based Digital Twin for smart warehouse: Towards standardization
+AU  - Rizqi, Zakka Ugih
+AU  - Chou, Shuo-Yan
+AU  - Cahyo, Winda Nur
+PY  - 2024
+DA  - 2024/08/17
+JO  - Decision Analytics Journal
+T2  - Decision Analytics Journal
+SN  - 2772-6622
+VL  - 12
+SP  - 100509
+EP  - 100509
+DO  - 10.1016/j.dajour.2024.100509
+UR  - https://doi.org/10.1016/j.dajour.2024.100509
+AB  - Cyber–physical systems are developed to meet the need to improve process flexibility, optimality, and transparency through Digital Twin (DT). Unfortunately, the application of DT is still limited in practice, and there is no standard way to achieve integration. An Asset Administration Shell (AAS) appears as a promising concept for realizing DT in a standard manner. A literature review shows that most studies only reached static DT and only considered a few specific assets, especially unmovable ones. This study contributes to DT development by proposing 3D-based computer simulation technology as dynamic DT based on the AAS Framework. The proposed concept enables DT to conduct dynamic monitoring, optimization, and direct controlling. A smart warehouse in Taiwan is used to verify the proposed concept. Assets considered include Automated Guided Vehicles (AGVs), Operator, Conveyor, Forklift, and Storage Rack. AAS structure, simulation model built in FlexSim software, and system integration architecture have been constructed. Two advantages of using simulation for DT are demonstrated: multi-objective simulation–optimization for AGV capacity planning and creating dynamic dashboards. Based on the proposed concept, industry 4.0 scenarios can be integrated comprehensively.
+KW  - digital twin
+KW  - smart warehouse
+KW  - Asset Administration Shell
+KW  - cyber-physical systems
+KW  - three-dimensional simulation
+KW  - automated guided vehicles
+KW  - dynamic dashboards
+KW  - Industry 4.0
+KW  - system integration architecture
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4401664887; cited by: 43
+ER  - 
+
+TY  - JOUR
+TI  - Balancing picking and outbound loading efficiency in an SBS/RS through a digital twin
+AU  - Guerrazzi, Emanuele
+AU  - Mininno, Valeria
+AU  - Aloini, Davide
+PY  - 2024
+DA  - 2024/06/14
+JO  - Flexible Services and Manufacturing Journal
+T2  - Flexible Services and Manufacturing Journal
+SN  - 1936-6582
+DO  - 10.1007/s10696-024-09554-w
+UR  - https://doi.org/10.1007/s10696-024-09554-w
+AB  - Warehouses are essential elements of almost every Supply Chain and have a significant impact on its performance. However, existing research on warehouse operations mainly aims at maximizing operational performance, neglecting their effect on downstream nodes. In this paper, we propose the use of a digital twin (DT) to support warehouse managers to identify the picking policy that most effectively balances picking and outbound loading efficiencies in an SBS/RS, with the aim of providing both a cost-effective and timely delivery to the subsequent nodes. The problem is set referring to a real case study of the logistics hub of a tire distributor company. The DT was built and validated based on real data from plant sensors and information systems. Afterwards, the DT was used to define three picking strategies that differently impact on both picking and outbound loading efficiency. The DT was then employed on a daily basis and fed with real orders, machine and rack availability to replicate stocking and picking operations and to directly communicate the recommended picking strategy to the warehouse PLC. Several demand scenarios have been considered to extend managerial inferences. Results show that the DT is a valuable tool to support the balancing of picking and outbound loading performance.
+KW  - digital twin
+KW  - warehouse operations
+KW  - order picking
+KW  - replenishment policy
+KW  - tire distribution
+KW  - warehouse management
+KW  - demand scenarios
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4399686756; cited by: 11
+ER  - 
+
+TY  - JOUR
+TI  - Designing Digital Twin with IoT and AI in Warehouse to Support Optimization and Safety in Engineer-to-Order Manufacturing Process for Prefabricated Building Products
+AU  - Pracucci, Alessandro
+PY  - 2024
+DA  - 2024/08/05
+JO  - Applied Sciences
+T2  - Applied Sciences
+SN  - 2076-3417
+VL  - 14
+IS  - 15
+SP  - 6835
+EP  - 6835
+DO  - 10.3390/app14156835
+UR  - https://doi.org/10.3390/app14156835
+AB  - Engineer-to-order manufacturing, characterized by highly customized products and complex workflows, presents unique challenges for warehouse management and operational efficiency. This paper explores the potential of a digital twin as a transformative solution for engineer-to-order environments in manufacturing companies realizing prefabricated building components. This paper outlines a methodology encompassing users’ requirements and the design to support the development of a digital twin that integrates Internet of Things devices, Building Information Modeling, and artificial intelligence capabilities. It delves into the specific challenges of outdoor warehouse optimization and worker safety within the context of engineer-to-order manufacturing, and how the digital twin aims to address these issues through data collection, analysis, and visualization. The research is conducted through an in-depth analysis of the warehouse of Focchi S.p.A., a leading manufacturer of high-tech prefabricated building envelopes. Focchi’s production processes and stakeholder interactions are investigated, and the paper identifies key user groups and their multiple requirements for warehouse improvement. It also examines the potential of the digital twin to streamline communication, improve decision-making, and enhance safety protocols. While preliminary testing results are not yet available, the paper concludes by underlining the significant opportunities offered by a BIM-, IoT-, and AI-powered digital twin for engineer-to-order manufacturers. This research, developed within the IRIS project, serves as a promising model for integrating digital technologies into complex warehouse environments, paving the way for increased efficiency, safety, and ultimately, a competitive edge in the market of manufacturing companies working in the construction industry.
+KW  - digital twin
+KW  - engineer-to-order manufacturing
+KW  - warehouse management
+KW  - Internet of Things
+KW  - artificial intelligence
+KW  - building information modeling
+KW  - occupational safety
+KW  - warehouse optimization
+KW  - stakeholder needs
+KW  - construction industry
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4401322493; cited by: 39
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin-Assisted Intelligent Logistics and Warehouse Automation
+AU  - P.K, Iyengar
+PY  - 2024
+DA  - 2024/01/01
+JO  - International Journal of Emerging Trends in Multidisciplinary Research
+T2  - International Journal of Emerging Trends in Multidisciplinary Research
+SN  - 3071-5636
+VL  - 7
+SP  - 01
+EP  - 18
+DO  - 10.67228/30715636/ijetmr-2024pi4k7x
+UR  - https://doi.org/10.67228/30715636/ijetmr-2024pi4k7x
+AB  - As the world has moved into the fourth industrial revolution, the logistics and warehouses have become more and more part of a digital ecosystem, where intelligent technologies are helping companies to reach unprecedented levels of operational efficiency, flexibility and sustainability. Digital Twin (DT) technology has become a game-changer as it enables virtual representations of physical logistics assets, warehouse structures and processes to be created in real-time. Digital Twins, when supported by Artificial Intelligence (AI), the Internet of Things (IoT), cloud computing, and big data analytics, enable predictive monitoring, autonomous decision making, dynamic resource allocation and ongoing process optimisation. This paper provides a thorough overview of Digital Twin-driven intelligent logistics and warehouse automation, discusses recent developments in technology, implementation models, and their industrial applications. The study covers the challenges of embedding IoT connected sensors, autonomous mobile robots, cyber-physical systems, edge-cloud computing, and machine learning algorithms to improve the productivity, inventory control, route optimization, and predictive maintenance of warehouses. Additionally, the paper examines weaknesses of traditional WMS and uncovers existing problems and gaps in the field of scalability, interoperability, cyber security and real-time synchronization. The survey presented in this work shows the importance of Digital Twin as a crucial enabling technology for new generation smart warehouses and for the intelligent supply chain in Industry 5.0, as well as the opportunities for future research in autonomous logistics operations in Industry 5.0.
+KW  - digital twin
+KW  - warehouse automation
+KW  - smart logistics
+KW  - smart warehouse
+KW  - Internet of Things
+KW  - autonomous mobile robots
+KW  - cyber-physical systems
+KW  - edge-cloud computing
+KW  - predictive maintenance
+KW  - route optimization
+KW  - inventory management
+KW  - warehouse management systems
+KW  - Industry 5.0
+KW  - supply chain digitalization
+KW  - interoperability
+KW  - cybersecurity
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7171291643; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin model construction for intelligent Internet of Things logistics and warehousing systems
+AU  - Cai, Yuan
+PY  - 2024
+DA  - 2024/06/28
+JO  - Intelligent Decision Technologies
+T2  - Intelligent Decision Technologies
+SN  - 1872-4981
+VL  - 18
+IS  - 3
+SP  - 2407
+EP  - 2420
+DO  - 10.3233/idt-240324
+UR  - https://doi.org/10.3233/idt-240324
+AB  - Accompanied by a series of developments in information technology, such as the Internet of Things, big data, and digital twin technology, these innovations came into existence and began to gain significance. Targeting the issues of hierarchical confusion and inadequate visualization in traditional logistics and warehousing systems, this study begins by analyzing the framework structure of the warehousing system. It uses genetic algorithm calculation to obtain the solution set for optimizing cargo pull objectives. Finally, it proposes a novel intelligent IoT logistics and warehousing system by integrating digital twin technology. The experiment results indicated the genetic algorithm could optimize up to 60% of the cargo pull optimization objective function in this model with at least 300 iterations. The simulation and actual times of outgoing and incoming storage under this model varied between 0 to 1. The error throughout the range was a minimum of 0.1 seconds. The study found that the storage density achieved a maximum value of nearly 98%, while the minimum storage cost was approximately $3 per order and the maximum was $9 per order. Overall, the proposed model can aid enterprises in optimizing their operations by improving efficiency and reducing logistics and warehousing costs, ultimately promoting the digital and intelligent development of the logistics industry.
+KW  - digital twin
+KW  - Internet of Things
+KW  - logistics systems
+KW  - warehousing systems
+KW  - genetic algorithm
+KW  - storage density
+KW  - storage costs
+KW  - warehouse operations
+KW  - smart logistics
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4400116793; cited by: 7
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-based multi-granularity synchronisation for production-warehousing under batch processing mode
+AU  - Zhang, Yongheng
+AU  - Qu, Ting
+AU  - Li, Mingxing
+AU  - Zhang, Zhongfei
+AU  - Zhang, Kai
+AU  - Hong, Zhicong
+AU  - Huang, George Q.
+AU  - Chen, Zefeng
+PY  - 2024
+DA  - 2024/10/03
+JO  - International Journal of Production Research
+T2  - International Journal of Production Research
+SN  - 0020-7543
+VL  - 64
+IS  - 22
+SP  - 9949
+EP  - 9968
+DO  - 10.1080/00207543.2024.2408671
+UR  - https://doi.org/10.1080/00207543.2024.2408671
+AB  - Batch production is a cost-effective way that boosts efficiency in manufacturing systems. As customer demands become increasingly customised, there is a growing need to consolidate numerous small-batch orders. However, if batch production exceeds the optimal level, it may lead to the premature completion of customer orders, causing temporary congestion in the finished goods warehouse and prolonged resource occupation. Consequently, an essential focus of this study pertains to coordinating decision-making units like workshops and warehouses within batch production setups to ensure stable system operation amidst dynamic customer demands. The proposed solution encompasses a Digital Twin-based Multi-level Synchronised Control System (DTMCS) framework, featuring the Multi-granularity Synchronised Control Mechanism (MgSCM) and a collaborative optimisation model for batch production and warehouse planning. By examining a practical case study from a paint manufacturing company, the research delves into the effects of four synchronised control patterns on various system performance metrics, such as operating costs, equipment and warehouse utilisation rates, and system stability. Overall, this study provides an adaptable and cost-effective solution for enhancing production-logistics synchronisation.
+KW  - digital twin
+KW  - batch production
+KW  - warehouse planning
+KW  - paint manufacturing
+KW  - system stability
+KW  - equipment utilization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4403145082; cited by: 39
+ER  - 
+
+TY  - JOUR
+TI  - Discrete event simulation and Digital Twins in warehouse logistics: a bibliometric and content analysis-based systematic literature review
+AU  - Aretoulaki, Eleni
+AU  - Ponis, Stavros T.
+AU  - Plakas, George
+AU  - Tzanetou, Dimitra
+PY  - 2024
+DA  - 2024/02/25
+JO  - International Journal of Computer Integrated Manufacturing
+T2  - International Journal of Computer Integrated Manufacturing
+SN  - 0951-192X
+VL  - 37
+IS  - 10-11
+SP  - 1376
+EP  - 1403
+DO  - 10.1080/0951192x.2024.2314772
+UR  - https://doi.org/10.1080/0951192x.2024.2314772
+AB  - In Warehouse Logistics (WL), the growing adoption of Industry 4.0 automations coupled with the demand for efficient and almost instantly responsive decision-making has already created a paradigm shift from the traditional Discrete Event Simulation (DES) models into innovative new ones utilizing the inherent functionalities of ‘Digital Twins’ (DTs), one of today’s most disruptive Industry 4.0 technologies. DTs are ‘real-world aware’ through the creation of exact software replicas of actual systems, allowing the convergence of physical and virtual entities and facilitating real-time responsive decision-making. In this paper, a bibliometric and content analysis-based systematic literature review is performed to explore the adoption, implementation and evaluation of DES and DTs in WL. The authors focus on how and to what extent these two methods are integrated into the various WL theoretical and real-life applications to enhance a plethora of performance factors as well as look into their exploitation, as standalone solutions or in tandem with one another and other modelling and simulation approaches, technologies, algorithms, methods, methodologies and strategies in different contexts and environments. Based on the review results, a conceptual framework is proposed combining the multiple perspectives examined, contributing to the systematization and standardization of the field and pinpointing future research directions.
+KW  - discrete event simulation
+KW  - digital twin
+KW  - warehouse logistics
+KW  - Industry 4.0
+KW  - real-time decision making
+KW  - conceptual framework
+LA  - en
+M3  - review
+N1  - OpenAlex ID: https://openalex.org/W4392165077; cited by: 32
+ER  - 
+
+TY  - JOUR
+TI  - Initialization of Simulation-Based Digital Twins for Internal Transport Systems
+AU  - Galka, Stefan
+AU  - Schmid, Florian
+PY  - 2024
+DA  - 2024/01/01
+JO  - IFAC-PapersOnLine
+T2  - IFAC-PapersOnLine
+SN  - 2405-8963
+VL  - 58
+IS  - 19
+SP  - 1084
+EP  - 1089
+DO  - 10.1016/j.ifacol.2024.09.127
+UR  - https://doi.org/10.1016/j.ifacol.2024.09.127
+AB  - To support operational decisions using simulation-based digital twins, it is crucial to synchronize the simulation model quickly and accurately with the load state in the real system. This minimizes the typical transient behavior of material flow simulations to a short period of time. This paper presents a concept for initializing a simulation model using the example of a distribution center that uses SAP EWM as a warehouse management system. As part of a study, the influence of the presented initialization concept on the simulation models’ transient behavior is investigated. The simulation model used as a reference is in an ‘empty’ load state at the beginning of the simulation. The study results indicate that the proposed approach can significantly shorten the transient behavior.
+KW  - material flow simulation
+KW  - transient response
+KW  - distribution centers
+KW  - warehouse management systems
+KW  - operational decision support
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4403242736; cited by: 2
+ER  - 
+
+TY  - JOUR
+TI  - The Popularity of Digital Twins at Intralogistics
+AU  - HOFFA-DABROWSKA, Patrycja
+PY  - 2024
+DA  - 2024/01/01
+JO  - Communications of International Proceedings
+T2  - Communications of International Proceedings
+SN  - 2994-2403
+DO  - 10.5171/2024.4433424
+UR  - https://doi.org/10.5171/2024.4433424
+AB  - Digital twin and broadly understood digitalization are becoming increasingly popular. Computer simulations have been an indispensable element for many years in both industry and science. In recent years, digital twins have been gaining popularity. In recent years, there has also been a growing interest in the area of intralogistics, also known as internal logistics, in-house logistics. It is therefore interesting whether and to what extent digital twin is related to intralogistics, how popular this area is in scientific works. This article shows the growing interest in the topic of digital twins in the context of intralogistics. At this article author described results of literature searching in few databases. Author present number of articles in searched bases in context of intralogistics and digital twin, which allowed for demonstrating a growing trend of interest in the described topic.
+KW  - digital twin
+KW  - intralogistics
+KW  - digitalization
+KW  - computer simulation
+KW  - research trends
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4407526411; cited by: 0
+ER  - 
+
+TY  - JOUR
+TI  - A digital twin-based modularized design approach for smart warehouses
+AU  - Wu, Zhenyong
+AU  - Zhou, Rong
+AU  - Goh, Mark
+AU  - Wang, Yuan
+AU  - Xu, Zhitao
+AU  - Song, Wenyan
+PY  - 2023
+DA  - 2023/11/05
+JO  - International Journal of Computer Integrated Manufacturing
+T2  - International Journal of Computer Integrated Manufacturing
+SN  - 0951-192X
+VL  - 37
+IS  - 10-11
+SP  - 1404
+EP  - 1425
+DO  - 10.1080/0951192x.2023.2278100
+UR  - https://doi.org/10.1080/0951192x.2023.2278100
+AB  - The rapid emergence and widespread adoption of next-generation information technologies have led to a growing recognition of the need for digitalized warehouse designs. However, creating a digital replica of a physical warehouse in a virtual environment is a complex task. This research introduces a framework for designing smart warehouses based on digital twins, consisting of four key steps: (1) defining the dimensions of the digital twin, (2) establishing a digital twin framework that encompasses the physical warehouse, digital twin, and design processes, (3) implementing modularization techniques for the digital twin, and (4) operating the smart warehouse based on the digital twin. To validate the proposed framework, we present a detailed case study involving a semiconductor manufacturing plant. The results demonstrate the effectiveness of the digital twin-based smart warehouse design and its operational processes.
+KW  - digital twin
+KW  - smart warehouse
+KW  - warehouse design
+KW  - modularization
+KW  - semiconductor manufacturing
+KW  - warehouse operations
+KW  - digital twin framework
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4388398910; cited by: 33
+ER  - 
+
+TY  - JOUR
+TI  - A method for developing and validating simulation models for automated storage and retrieval system digital twins
+AU  - Ferrari, Andrea
+AU  - Carlin, Antonio
+AU  - Rafele, Carlo
+AU  - Zenezini, Giovanni
+PY  - 2023
+DA  - 2023/11/24
+JO  - The International Journal of Advanced Manufacturing Technology
+T2  - The International Journal of Advanced Manufacturing Technology
+SN  - 0268-3768
+VL  - 131
+IS  - 11
+SP  - 5369
+EP  - 5382
+DO  - 10.1007/s00170-023-12660-y
+UR  - https://doi.org/10.1007/s00170-023-12660-y
+AB  - Automated storage and retrieval systems have become increasingly popular in modern supply chains due to their significant advantages over traditional warehousing systems. Due to the high complexity of these systems, simulation approaches can be used to generate accurate performance measures for a specific system configuration. Simulation models are also the cornerstone of digital twins, one of the latest technological innovations that can further improve warehouse operations. Therefore, the aim of this research is to describe an approach for the development of a discrete event simulation model of an automated storage and retrieval system with a perspective towards the implementation of a digital twin. To be consistent with the objectives of the digital twin, the proposed model represents both the physical system and the overarching information technology architecture, such as the warehouse management system and the warehouse control system. In addition, this paper describes a methodology to validate such a simulation model by setting up an experimental campaign based on the principles of design of experiment. The experiments conducted in a logistics laboratory were used to iteratively calibrate the model until its performance accurately reflected the functioning of the real system. The results obtained demonstrate the effectiveness of the proposed method. Finally, this work contributes to the literature on warehouse digital twins by highlighting new variables to be considered when defining travel time models and their stochastic nature.
+KW  - automated storage and retrieval systems
+KW  - digital twin
+KW  - discrete event simulation
+KW  - simulation validation
+KW  - model calibration
+KW  - experimental design
+KW  - warehouse management systems
+KW  - warehouse control system
+KW  - travel time modeling
+KW  - stochastic travel times
+KW  - warehouse operations
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4388960982; cited by: 36
+ER  - 
+
+TY  - JOUR
+TI  - Architecture, application and implementation of a digital twin of the RFID-enabled material flow in real-time for automotive intralogistics
+AU  - Knapp, Henriette
+AU  - Romagnoli, Giovanni
+AU  - Uckelmann, Dieter
+PY  - 2023
+DA  - 2023/01/12
+JO  - International Journal of RF Technologies
+T2  - International Journal of RF Technologies
+SN  - 1754-5730
+VL  - 13
+IS  - 1
+SP  - 53
+EP  - 90
+DO  - 10.3233/rft-221513
+UR  - https://doi.org/10.3233/rft-221513
+AB  - RFID is used in logistics in the automotive industry to automate processes and optimise material flow. However, the data generated by RFID installations during operation offer more potential for further analyses to collect even more benefits from the technology. Therefore, in this paper, RFID data will be used to create a digital twin of the RFID-enabled material flow (DTRMF) in real-time and to programme various big data analyses. The architecture of the DTRMF must meet various qualitative requirements. Since the big data and digital twin architectures available in the literature either do not optimally fulfil all these requirements, or they are not described in enough detail to support real applications, this paper presents a new digital twin architecture for RFID-enabled material flow. This architecture consists of the data ingestion layer, data processing and analyses layer, data storage layer, visualisation layer, and the optional semantic layer. In addition, suitable technologies for the implementation of the architecture are described, and the feasibility of the architecture is demonstrated and verified by means of a case study.
+KW  - digital twin
+KW  - RFID
+KW  - material flow
+KW  - real-time data
+KW  - big data analytics
+KW  - digital twin architecture
+KW  - data ingestion
+KW  - data storage
+KW  - data visualization
+KW  - semantic layer
+KW  - logistics automation
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4310985519; cited by: 6
+ER  - 
+
+TY  - JOUR
+TI  - Construction of Digital Twin System for Cold Chain Logistics Stereo Warehouse
+AU  - Hu, Bin
+AU  - Guo, Hui
+AU  - Tao, Xiongjie
+AU  - Zhang, Yingyi
+PY  - 2023
+DA  - 2023/01/01
+JO  - IEEE Access
+T2  - IEEE Access
+SN  - 2169-3536
+VL  - 11
+SP  - 73850
+EP  - 73862
+DO  - 10.1109/access.2023.3295819
+UR  - https://doi.org/10.1109/access.2023.3295819
+AB  - The current stereo warehouse in the cold chain logistics industry faces problems such as high product loss rate, severe temperature deviations, and low level of informatization. To ensure the food quality and safety of cold chain logistics warehouses, and achieve cost reduction and efficiency improvement, this study focuses on the operational scenarios of stereo warehouses in cold chain logistics, and designs a five-dimensional digital twin model with full mapping and multidimensional simulation. By integrating heterogeneous data from multiple sources, it achieves real-time visualization and monitoring of all elements in warehouses, and proposes a model optimization strategy that supports system-linked decision-making. This strategy intelligently adjusts the load and thermal distribution in the temperature-controlled zones of warehouses to maximize operational efficiency and reduce operating costs. Using this approach, a digital twin system for cold chain logistics warehouses was constructed. By comparing the warehouse operation data before and after optimization, the loss rate of fresh vegetables under the same storage conditions was reduced by 25-30%. This system achieves precise mapping and coordinated operation of real-time data from cold chain logistics warehouses and dynamic virtual models. The practical application of this solution is demonstrated in a cold-chain warehouse of a supply chain company in Guangdong, forming an integrated control model for cold chain logistics warehouses. This model provides a reference for the application of digital twin technology in the operation, scheduling, decision-making, and collaborative operations of cold chain logistics warehouses and offers new possibilities for establishing improved packaging for perishable products and ensuring cold chain food quality and safety.
+KW  - digital twin
+KW  - cold chain
+KW  - temperature-controlled storage
+KW  - food quality and safety
+KW  - heterogeneous data integration
+KW  - real-time monitoring
+KW  - load distribution optimization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4384521487; cited by: 55
+ER  - 
+
+TY  - JOUR
+TI  - DIGITAL TWIN MODELING OF REFRIGERATED WAREHOUSES
+AU  - ZARAGOZA FERNANDEZ, SONIA
+AU  - GOMEZ VAZQUEZ, SAMUEL
+AU  - BARREIRO MONTES, JULIO
+AU  - CAEIRO OLIVEIRA, SANDRO
+PY  - 2023
+DA  - 2023/05/01
+JO  - DYNA
+T2  - DYNA
+SN  - 0012-7361
+VL  - 98
+IS  - 3
+SP  - 234
+EP  - 439
+DO  - 10.6036/10736
+UR  - https://doi.org/10.6036/10736
+AB  - Energy optimization in cold food storage processes is a complex issue, as many variables have to be taken into consideration, according to the nature of the food to be stored. In addition, energy optimization requires exhaustive supervision, especially of the cooling temperatures of the different types of food, as refrigeration is essential for maintaining optimum storage, minimizing product losses. The goal of this study is to present the use of digitization of a process to carry out energy control in real time so that, with a reasonable investment, the quality of the product is maintained and the economic profitability of the facilities is improved. To this aim, we use Industry 4.0 techniques, together with programmable mathematical algorithms in cloud platforms, to build a Digital Twin of a refrigerated food warehouse that will allow automatic supervision of food storage conditions and consumption, as well as to optimize cold generation and the profitability of the process throughout the facility. Keywords: Digital Twin, Smart and sustainable Warehouse, IoT
+KW  - digital twin
+KW  - cold storage facilities
+KW  - energy optimization
+KW  - Industry 4.0
+KW  - Internet of Things
+KW  - real-time monitoring
+KW  - cloud computing
+KW  - cold generation
+KW  - smart warehouse
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4318997140; cited by: 7
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin Technology and IoT-Enabled AI Using Real-Time Analytics for Smart Warehouse Management and Predictive Inventory Optimization
+AU  - Devi, Durga Praveen
+AU  - Allur, Naga Sushma
+AU  - Dondapati, Koteswararao
+AU  - Chetlapalli, Himabindu
+AU  - Kodadi, Sharadha
+AU  - Perumal, Thinagaran
+PY  - 2023
+DA  - 2023/11/11
+JO  - International Journal of Mechanical Engineering Research and Technology
+T2  - International Journal of Mechanical Engineering Research and Technology
+SN  - 2454-535X
+UR  - https://ijmert.com/index.php/ijmert/article/view/279
+AB  - Digital Twin Technology (DTT) and AI-powered solutions of IoT have become game-changer solutions in the smart warehouse management landscape, enabling real-time analytics for predictive inventory optimization. These technologies allow the seamless integration of IoTsensors, Waehouse Management Systems (WMS), and machine learning to track and get optimized warehouse operations. DTT and IoT work together to allow for better decision making and resource allocation through the continual monitoring of inventory levels, product movements and environmental factors, thereby reducing operational costs and improving efficiency. Thisstudy aims to examine the role of DTT and IoT-integrated AI in improving warehouse management systems by assessing its influence on predictive inventory forecasting and real-time decision-making. Summary robots train on up to Oct'2022 data with robot robots are not very good at summarization, rather than a few keywords, they do not spit out sentences in the right order. Introduction: Data-driven transformation (DTT) and Internet of Things (IoT) technologies have revolutionized the way businesses operate, enabling real-time monitoring and analysis of inventory systems. The prediction algorithms proved highly accurate forecasting demand with over 90% accuracy and delivered significant cost-savings in warehousing operations. Thus, including these two technologies combined certainly provides the best of from both worlds for the most accurate and efficient inventory control, that will lead to reducing operational inefficiencies, and can improve warehouse management significantly; thus making supply chains morecompetitive in terms of cost and agility.
+KW  - digital twin
+KW  - Internet of Things
+KW  - warehouse management systems
+KW  - inventory forecasting
+KW  - real-time analytics
+KW  - machine learning
+KW  - demand forecasting
+KW  - supply chain efficiency
+KW  - warehouse operations
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W7217609226; cited by: 12
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-based warehouse management system: a theoretical toolbox for future research and applications
+AU  - Maheshwari, Pratik
+AU  - Kamble, Sachin
+AU  - Kumar, Satish
+AU  - Belhadi, Amine
+AU  - Gupta, Shivam
+PY  - 2023
+DA  - 2023/07/04
+JO  - The International Journal of Logistics Management
+T2  - The International Journal of Logistics Management
+SN  - 0957-4093
+VL  - 35
+IS  - 4
+SP  - 1073
+EP  - 1106
+DO  - 10.1108/ijlm-01-2023-0030
+UR  - https://doi.org/10.1108/ijlm-01-2023-0030
+AB  - Purpose The digital warehouse management system is an emergence that forms a critical part of the transformation of economic structure in Industry 4.0. In the present business scenario, the warehouse management system encounters a messy layout, poor damage control, unsatisfactory order management, lack of visibility and lack of technological interventions. Digital twin (DT) based warehouse system shows the ontology and knowledge graphs for competitive advantage by consolidating and transferring goods directly from an inbound supplier to an outbound customer on short notice and with no or limited storage. There remains a lack of clarity on how the DT can be implemented successfully in warehouse management. Design/methodology/approach The current literature remains largely unstructured and scattered due to a lack of a systematic approach to integrating the research implications and analysis. This paper probes the conceptualization of the DT with the help of theoretical analysis using the systematic literature analysis method. Findings The study explores essential concepts such as interoperability and integrability in implementing DT. Further, it analyzes the role of a supply chain control tower (SCCT) in modern supply chain management. A research framework is proposed for practitioners and academicians by incorporating the opportunities and challenges associated with DT implementation. The research findings are mainly threefold: Conceptualization of DT, Featuring SCCT and Exploration of cross-computer platform interfaces, scalability and maintenance strategies. Originality/value This study is among the first to analyze and review DT applications in warehouse management. Moreover, the study proposes a theoretical toolbox for the practitioners to successfully implement the DT in warehouse DT-based warehouse management system: A theoretical toolbox for future research and applications.
+KW  - digital twin
+KW  - warehouse management systems
+KW  - Industry 4.0
+KW  - interoperability
+KW  - integrability
+KW  - scalability
+KW  - supply chain visibility
+KW  - order management
+KW  - damage control
+KW  - research framework
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4382877045; cited by: 106
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-enabled automated anomaly detection and bottleneck identification in complex manufacturing systems using a multi-agent approach
+AU  - Latsou, Christina
+AU  - Farsi, Maryam
+AU  - Erkoyuncu, John Ahmet
+PY  - 2023
+DA  - 2023/02/11
+JO  - Journal of Manufacturing Systems
+T2  - Journal of Manufacturing Systems
+SN  - 0278-6125
+VL  - 67
+SP  - 242
+EP  - 264
+DO  - 10.1016/j.jmsy.2023.02.008
+UR  - https://doi.org/10.1016/j.jmsy.2023.02.008
+AB  - Digital twin (DT) models are increasingly being used to improve the performance of complex manufacturing systems. In this context, DTs automatically enabling anomaly detection, such as increase in orders, and bottleneck identification, such as shortage of products, can significantly enhance decision-making to mitigate the consequences of the identified bottlenecks. The existing literature has mainly focused on implementing top-down approaches for analysing the bottlenecks without considering the emergent behaviour of micro-level agents, including inventory levels and human resources, and their impact on the macro-level system’s performance. In order to handle the aforementioned challenges, this paper extends the current literature by proposing a novel DT integrated in a multi-agent cyber physical system (CPS) for detecting anomalies in sensor data, while identifying and removing bottlenecks that emerge during the operation of complex manufacturing systems. An extended 5 C CPS architecture, using multi-agent approach, is implemented to allow DT integration. The agent-based simulation technique enables capturing the probabilistic variability, and aggregate parallelism and dynamism of parallel dynamic interactions within the DT-CPS. A new single agent at the exo-level of the multi-level agent-based modelling structure, called the ‘monitoring agent’, is introduced in this research. The agent detects anomalies and identify bottlenecks through communicating with other agents in different levels automatically. The DT-CPS provides feedback automatically to the physical space to remove and mitigate the identified bottlenecks. The proposed DT based multi-agent CPS has been tested successfully on a real case study in a cryogenic warehouse shop-floor from the cell and gene therapy industry. The performance of the studied cryogenic warehouse is continuously measured using real-time sensor data. The analyses of the results show that the proposed DT-CPS improves the utilisation rates of human resources, on average, by 30% supporting decision making and control in complex manufacturing systems.
+KW  - digital twin
+KW  - multi-agent systems
+KW  - bottleneck identification
+KW  - anomaly detection
+KW  - cyber-physical systems
+KW  - agent-based modeling
+KW  - monitoring agents
+KW  - cell and gene therapy manufacturing
+KW  - sensor data
+KW  - production decision-making
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4320085791; cited by: 97
+ER  - 
+
+TY  - JOUR
+TI  - Experimental Evaluation of AGV Dispatching Methods in an Agent-Based Simulation Environment and a Digital Twin
+AU  - Maas genannt Bermpohl, Fabian
+AU  - Bresser, Andreas
+AU  - Langosz, Malte
+PY  - 2023
+DA  - 2023/05/18
+JO  - Applied Sciences
+T2  - Applied Sciences
+SN  - 2076-3417
+VL  - 13
+IS  - 10
+SP  - 6171
+EP  - 6171
+DO  - 10.3390/app13106171
+UR  - https://doi.org/10.3390/app13106171
+AB  - A critical part of Automated Material Handling Systems (AMHS) is the task allocation and dispatching strategy employed. In order to better understand and investigate this component, we here present an extensive experimental evaluation of three different approaches with randomly generated, as well as custom designed, environment configurations. While previous studies typically focused on use cases based on highly constrained navigation capabilities (e.g., overhead hoist transport systems), our evaluation is built around highly mobile, free-ranging vehicles, i.e., Autonomous Mobile Robots (AMR) that are gaining popularity in a broad range of applications. Consequently, our experiments are conducted using a microscopic agent-based simulation, instead of the more common discrete-event simulation model. Dispatching methods often are built around the assumption of the asynchronous evaluation of an event-based model, i.e., vehicles trigger a cascade of individual dispatching decisions, e.g., when reaching intersections. We find that this does not translate very well to a fleet of highly mobile systems that can change direction at any time. With this in mind, we present formulations of well known dispatching approaches that are better suited for a synchronous evaluation of the dispatching decisions. The formulations are based on the Stable Marriage Problem (SMP) and the Linear Sum Assignment Problem (LSAP). We use matching and assignment algorithms to compute the actual dispatching decisions. The selected algorithms are evaluated in a multi-agent simulation environment. To integrate a centralised fleet management, a digital twin concept is proposed and implemented. By this approach, the fleet management is independent of the implementation of the specific agents, allowing to quickly adapt to other simulation-based or real application scenarios. For the experimental evaluation, two new performance measures related to the efficiency of a material handling system are proposed, Travel Efficiency and Throughput Effort. The experimental evaluation indicates that reassignment mechanisms in the dispatching method can help to increase the overall efficiency of the fleet. We did not find significant differences in absolute performance in terms of throughput rate. Additionally, the difference in performance between SMP- and LSAP-based dispatching with reassignment seems negligible. We conclude with a discussion, where we consider potential confounding factors and relate the findings to previously reported results found in the literature.
+KW  - automated guided vehicles
+KW  - autonomous mobile robots
+KW  - task dispatching
+KW  - task allocation
+KW  - stable marriage problem
+KW  - agent-based modeling
+KW  - digital twin
+KW  - fleet management
+KW  - travel efficiency
+KW  - material handling systems
+KW  - multi-agent systems
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4377103558; cited by: 7
+ER  - 
+
+TY  - JOUR
+TI  - MADTwin: a framework for multi-agent digital twin development: smart warehouse case study
+AU  - Marah, Hussein
+AU  - Challenger, Moharram
+PY  - 2023
+DA  - 2023/07/25
+JO  - Annals of Mathematics and Artificial Intelligence
+T2  - Annals of Mathematics and Artificial Intelligence
+SN  - 1012-2443
+VL  - 92
+IS  - 4
+SP  - 975
+EP  - 1005
+DO  - 10.1007/s10472-023-09872-z
+UR  - https://doi.org/10.1007/s10472-023-09872-z
+KW  - digital twin
+KW  - multi-agent systems
+KW  - smart warehouse
+KW  - multi-robot systems
+KW  - cyber-physical systems
+KW  - agent-based modeling
+KW  - upper ontology
+KW  - agent cooperation
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4385234345; cited by: 49
+ER  - 
+
+TY  - JOUR
+TI  - The Role of AI in Warehouse Digital Twins: Literature Review
+AU  - Drissi Elbouzidi, Adnane
+AU  - Ait El Cadi, Abdessamad
+AU  - Pellerin, Robert
+AU  - Lamouri, Samir
+AU  - Tobon Valencia, Estefania
+AU  - Bélanger, Marie-Jane
+PY  - 2023
+DA  - 2023/06/01
+JO  - Applied Sciences
+T2  - Applied Sciences
+SN  - 2076-3417
+VL  - 13
+IS  - 11
+SP  - 6746
+EP  - 6746
+DO  - 10.3390/app13116746
+UR  - https://doi.org/10.3390/app13116746
+AB  - In the era of industry 5.0, digital twins (DTs) play an increasingly pivotal role in contemporary society. Despite the literature’s lack of a consistent definition, DTs have been applied to numerous areas as virtual replicas of physical objects, machines, or systems, particularly in manufacturing, production, and operations. One of the major advantages of digital twins is their ability to supervise the system’s evolution and run simulations, making them connected and capable of supporting decision-making. Additionally, they are highly compatible with artificial intelligence (AI) as they can be mapped to all data types and intelligence associated with the physical system. Given their potential benefits, it is surprising that the utilization of DTs for warehouse management has been relatively neglected over the years, despite its importance in ensuring supply chain and production uptime. Effective warehouse management is crucial for ensuring supply chain and production continuity in both manufacturing and retail operations. It also involves uncertain material handling operations, making it challenging to control the activity. This paper aims to evaluate the synergies between AI and digital twins as state-of-the-art technologies and examines warehouse digital twins’ (WDT) use cases to assess the maturity of AI applications within WDT, including techniques, objectives, and challenges. We also identify inconsistencies and research gaps, which pave the way for future development and innovation. Ultimately, this research work’s findings can contribute to improving warehouse management, supply chain optimization, and operational efficiency in various industries.
+KW  - artificial intelligence
+KW  - warehouse management
+KW  - material handling
+KW  - supply chain optimization
+KW  - Industry 5.0
+KW  - operational efficiency
+LA  - en
+M3  - review
+N1  - OpenAlex ID: https://openalex.org/W4379231690; cited by: 96
+ER  - 
+
+TY  - JOUR
+TI  - Towards a Digital Twin Warehouse through the Optimization of Internal Transport
+AU  - Félix-Cigalat, Joaquín S.
+AU  - Domingo, Rosario
+PY  - 2023
+DA  - 2023/04/07
+JO  - Applied Sciences
+T2  - Applied Sciences
+SN  - 2076-3417
+VL  - 13
+IS  - 8
+SP  - 4652
+EP  - 4652
+DO  - 10.3390/app13084652
+UR  - https://doi.org/10.3390/app13084652
+AB  - Through the construction of parametric simulation models in which possible storage space distributions and positioning logics are also considered as variables, it is possible to build scenarios that allow analyzing the changing reality of storage needs in order to minimize material movements in each case, optimize internal transportation, and increase the efficiency of production processes. This article shows a particular analysis of a restricted storage space in height, typical to when it comes to logistics associated with raw material in a “big bag” format made of recycled and easily deteriorated material. In conjunction, a location management solution based on passive RFID (radio-frequency identification) tags has been chosen. The process is carried out through simulations with object-oriented discrete event software, where the optimization of the internal transport associated with the layout is carried out considering network theory to define the shortest path between warehouse nodes. The combination of both approaches allows, on the one hand, the evaluation of alternatives in terms of distribution and positioning logics, while the implemented system enables the possibility of making agile changes in the physical configuration of this type of storage space.
+KW  - material handling
+KW  - passive RFID tags
+KW  - discrete event simulation
+KW  - production process efficiency
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4362698953; cited by: 37
+ER  - 
+
+TY  - JOUR
+TI  - A Roadmap towards an Automated Warehouse Digital Twin: current implementations and future developments
+AU  - Ferrari, Andrea
+AU  - Zenezini, Giovanni
+AU  - Rafele, Carlo
+AU  - Carlin, Antonio
+PY  - 2022
+DA  - 2022/01/01
+JO  - IFAC-PapersOnLine
+T2  - IFAC-PapersOnLine
+SN  - 2405-8963
+VL  - 55
+IS  - 10
+SP  - 1899
+EP  - 1905
+DO  - 10.1016/j.ifacol.2022.09.676
+UR  - https://doi.org/10.1016/j.ifacol.2022.09.676
+AB  - Automation and digitization increase the effectiveness and efficiency of logistics processes. In warehousing, Automated Storage and Retrieval Systems (AS/RS) are largely adopted due to their considerable advantages over traditional warehousing, namely high space utilization, shorter cycle times and improved inventory control. To further enhance such advantages, warehouse operations can be digitized via a Digital Twin (DT) which retrieves data from the real-world industrial process, mimics its behaviour and feeds specific inputs back to the real-world process, after elaboration from a simulation-based digital model. This work presents a DT proposal for a real-world AS/RS system, highlighting its current implementations together with its future developments.
+KW  - digital twin
+KW  - automated storage and retrieval systems
+KW  - warehouse automation
+KW  - simulation-based modeling
+KW  - logistics
+KW  - inventory management
+KW  - cycle time reduction
+KW  - space use
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4312636411; cited by: 46
+ER  - 
+
+TY  - JOUR
+TI  - A Digital Twin Approach for the Improvement of an Autonomous Mobile Robots (AMR’s) Operating Environment—A Case Study
+AU  - Stączek, Paweł
+AU  - Pizoń, Jakub
+AU  - Danilczuk, Wojciech
+AU  - Gola, Arkadiusz
+PY  - 2021
+DA  - 2021/11/25
+JO  - Sensors
+T2  - Sensors
+SN  - 1424-8220
+VL  - 21
+IS  - 23
+SP  - 7830
+EP  - 7830
+DO  - 10.3390/s21237830
+UR  - https://doi.org/10.3390/s21237830
+AB  - The contemporary market creates a demand for continuous improvement of production, service, and management processes. Increasingly advanced IT technologies help designers to meet this demand, as they allow them to abandon classic design and design-testing methods in favor of techniques that do not require the use of real-life systems and thus significantly reduce the costs and time of implementing new solutions. This is particularly important when re-engineering production and logistics processes in existing production companies, where physical testing is often infeasible as it would require suspension of production for the testing period. In this article, we showed how the Digital Twin technology can be used to test the operating environment of an autonomous mobile robot (AMR). In particular, the concept of the Digital Twin was used to assess the correctness of the design assumptions adopted for the early phase of the implementation of an AMR vehicle in a company's production hall. This was done by testing and improving the case of a selected intralogistics task in a potentially "problematic" part of the shop floor with narrow communication routes. Three test scenarios were analyzed. The results confirmed that the use of digital twins could accelerate the implementation of automated intralogistics systems and reduce its costs.
+KW  - digital twin
+KW  - autonomous mobile robots
+KW  - intralogistics
+KW  - automated logistics systems
+KW  - test scenarios
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W3215195244; cited by: 115
+ER  - 
+
+TY  - JOUR
+TI  - Development and Application of Digital Twin for the Design Verification and Operation Management of Automated Material Handling Systems
+AU  - Lee, Donggun
+AU  - Song, Seunghyun
+AU  - Lee, Chanhyeok
+AU  - Noh, Sang Do
+AU  - Yun, Sangmun
+AU  - Lee, Hyeonyeong
+PY  - 2021
+DA  - 2021/12/14
+JO  - Korean Journal of Computational Design and Engineering
+T2  - Korean Journal of Computational Design and Engineering
+SN  - 1226-0606
+VL  - 26
+IS  - 4
+SP  - 313
+EP  - 323
+DO  - 10.7315/cde.2021.313
+UR  - https://doi.org/10.7315/cde.2021.313
+AB  - With the introduction of Smart Manufacturing and the Industry 4.0 technologies in recent, many manufacturing companies are introducing automated facilities such as Automated Material Handling Systems (AMHSs) to increase operational efficiency and productivity, or to become unmanned factories. AMHSs enable automation of logistics within and between processes through intelligent material handling robots by replacing the existing workers" transportation of products or materials. However, when designing and managing these AMHSs, there are many difficulties because possible problems cannot be predicted and responded in advance until the system is configured and operated. To solve these difficulties and problems, it is necessary to preview and verify AMHSs in a virtual environment in the design stage, and to introduce a digital twin that can monitor and analyze the configured systems in real time in the operation stage. In this paper, the development and application of Digital Twin that can be used for diagnosis, analysis, prediction, and optimization in the design and operation of AMHSs have been proposed. In addition, the Digital Twin was constructed and applied to a domestic manufacturing company that develops and operates an Automated Guided Vehicle (AGV) system to verify its effectiveness. #Automated material handling system (AMHS) #Digital twin #Digital twin application #System design verification #System operation management
+KW  - digital twin
+KW  - automated material handling systems
+KW  - automated guided vehicles
+KW  - design verification
+KW  - operations management
+KW  - real-time monitoring
+KW  - fault diagnosis
+KW  - smart manufacturing
+KW  - Industry 4.0
+KW  - material handling robots
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W4200576224; cited by: 8
+ER  - 
+
+TY  - JOUR
+TI  - Digital Twin Lean Intralogistics: Research Implications
+AU  - Pawlewski, Pawel
+AU  - Kosacka-Olejnik, Monika
+AU  - Werner-Lewandowska, Karolina
+PY  - 2021
+DA  - 2021/02/07
+JO  - Applied Sciences
+T2  - Applied Sciences
+SN  - 2076-3417
+VL  - 11
+IS  - 4
+SP  - 1495
+EP  - 1495
+DO  - 10.3390/app11041495
+UR  - https://doi.org/10.3390/app11041495
+AB  - This article presents research implications related to the analysis of current trends occurring in the industry and resulting from the analysis of trends in literature. A new trend is noticeable in the range of computer simulations using digital twin technologies in the optimization of intralogistics processes, the implementation of which is based on Lean philosophy. This article shows the connection of Industry 4.0 with Lean in the context of Digital Twin (simulation) in the area of intralogistics. A three-step methodology of literature research was developed and described. In accordance with the adopted research methodology, research questions were indicated and a detailed list of selection criteria was developed. The research methods included brainstorming and statistical analysis. The research results are presented in three sections: the results of the trend analysis, the results of the quantitative literature research, and the results of the complementary research. The research results confirm the existence of a new trend and form the basis for formulating objectives for further research.
+KW  - digital twin
+KW  - lean thinking
+KW  - Industry 4.0
+KW  - computer simulation
+KW  - research trends
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W3127558155; cited by: 23
+ER  - 
+
+TY  - JOUR
+TI  - From traditional warehouses to Physical Internet hubs: A digital twin-based inbound synchronization framework for PI-order management
+AU  - Leung, Eric K.H.
+AU  - Lee, Carmen Kar Hang
+AU  - Ouyang, Zhiyuan
+PY  - 2021
+DA  - 2021/11/10
+JO  - International Journal of Production Economics
+T2  - International Journal of Production Economics
+SN  - 0925-5273
+VL  - 244
+SP  - 108353
+EP  - 108353
+DO  - 10.1016/j.ijpe.2021.108353
+UR  - https://doi.org/10.1016/j.ijpe.2021.108353
+KW  - Physical Internet
+KW  - digital twin
+KW  - urban logistics
+KW  - last-mile delivery
+KW  - order fulfillment
+KW  - replenishment
+KW  - inventory management
+KW  - Internet of Things
+KW  - machine learning
+KW  - information synchronization
+KW  - process synchronization
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W3213146672; cited by: 114
+ER  - 
+
+TY  - JOUR
+TI  - How Digital Twin Concept Supports Internal Transport Systems?—Literature Review
+AU  - Kosacka-Olejnik, Monika
+AU  - Kostrzewski, Mariusz
+AU  - Marczewska, Magdalena
+AU  - Mrówczyńska, Bogna
+AU  - Pawlewski, Paweł
+PY  - 2021
+DA  - 2021/08/11
+JO  - Energies
+T2  - Energies
+SN  - 1996-1073
+VL  - 14
+IS  - 16
+SP  - 4919
+EP  - 4919
+DO  - 10.3390/en14164919
+UR  - https://doi.org/10.3390/en14164919
+AB  - In the Industry 4.0 era, the Digital Twin has become one of the most promising enabling technologies supporting material flow. Although the literature on the Digital Twin is becoming relatively well explored, including a certain number of review papers, the context of the Digital Twins application in internal transport systems has not been investigated so far. This paper thoroughly reviews the research on the Digital Twins applied in internal transport systems concerning major research trends within this research area and identification of future research directions. It provides clarification of various definitions related to the Digital Twin concept, including misconceptions such as a digital shadow, a digital model, and a digital mirror. Additionally, the relationships between terms such as material handling, material flow, and intralogistics in the context of internal transport systems coupled with the Digital Twin are explained. This paper’s contribution to the current state of the art of the Digital Twins is three-fold: (1) recognition of the most influential and high-impact journals, papers, and researchers; (2) identification of the major research trends related to the Digital Twins applications in internal transport systems, and (3) presentation of future research agendas in investigating Digital Twins applied for internal transport systems.
+KW  - digital twin
+KW  - material flow
+KW  - intralogistics
+KW  - material handling
+KW  - Industry 4.0
+KW  - digital twin definition
+KW  - research trends
+KW  - future research directions
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W3188316251; cited by: 65
+ER  - 
+
+TY  - JOUR
+TI  - Discrete Event Simulation and Digital Twins: Review and Challenges for Logistics
+AU  - Agalianos, K.
+AU  - Ponis, S.T.
+AU  - Aretoulaki, E.
+AU  - Plakas, G.
+AU  - Efthymiou, O.
+PY  - 2020
+DA  - 2020/01/01
+JO  - Procedia Manufacturing
+T2  - Procedia Manufacturing
+SN  - 2351-9789
+VL  - 51
+SP  - 1636
+EP  - 1641
+DO  - 10.1016/j.promfg.2020.10.228
+UR  - https://doi.org/10.1016/j.promfg.2020.10.228
+AB  - In the Logistics 4.0 era, the demand for anticipating asset behaviour and make decisions in an almost real time fashion has led to the evolution of DES into an integral part of what is currently known as the Digital Twins (DTs). A Discrete Event Simulation software is assuming the role of the cyber twin, executing simulation software queries on real time data produced by IoT devices embedded on the physical twin, i.e. the automation, which are then processed, updating the simulation to the next system state. In that way, DTs facilitate the convergence of the physical and virtual warehouse, thus supporting efficient and responsive warehouse planning, management and decision making. This paper explores the current literature on the integration of DES and DTs and identifies trends and challenges for contemporary Logistics.
+KW  - discrete event simulation
+KW  - digital twin
+KW  - Logistics 4.0
+KW  - warehouse management
+KW  - warehouse planning
+KW  - Internet of Things
+KW  - cyber-physical integration
+KW  - real-time decision making
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W3098698939; cited by: 237
+ER  - 
+
+TY  - JOUR
+TI  - Modeling and implementation of a digital twin of material flows based on physics simulation
+AU  - Glatt, Moritz
+AU  - Sinnwell, Chantal
+AU  - Yi, Li
+AU  - Donohoe, Sean
+AU  - Ravani, Bahram
+AU  - Aurich, Jan C.
+PY  - 2020
+DA  - 2020/05/26
+JO  - Journal of Manufacturing Systems
+T2  - Journal of Manufacturing Systems
+SN  - 0278-6125
+VL  - 58
+SP  - 231
+EP  - 245
+DO  - 10.1016/j.jmsy.2020.04.015
+UR  - https://doi.org/10.1016/j.jmsy.2020.04.015
+AB  - Cyber-physical production systems enable adaptivity and flexibility when manufacturing customized products in small batches. Due to varying routes and a high variance of workpieces, material flows in cyber-physical production systems can get highly complex, which can lead to physically induced disturbances that can result in accidents or decreased throughput and high costs. This issue can be addressed by applying a physics engine to simulate the physical interaction between workpieces and the material handling systems during the operation. Connecting such a digital model to a real material handling system in order to derive simulation-based decision support leads to the concept of digital twins. To date, few practical implementations of digital twins in manufacturing outside the machine tool domain were reported. Therefore, this paper describes the modeling and the subsequent implementation of an integrated system that consists of a real material handling system and its digital twin, based on physics simulation. A practical use case demonstrates the versatile advantages of the implemented solution for a manufacturing system with respect to the three digital twin functions prediction, monitoring and diagnosis.
+KW  - digital twin
+KW  - material flow
+KW  - physics simulation
+KW  - physics engine
+KW  - cyber-physical production systems
+KW  - material handling systems
+KW  - workpiece handling
+KW  - simulation-based decision support
+KW  - small-batch production
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W3031513235; cited by: 201
+ER  - 
+
+TY  - JOUR
+TI  - Digital twin-driven joint optimisation of packing and storage assignment in large-scale automated high-rise warehouse product-service system
+AU  - Leng, Jiewu
+AU  - Yan, Douxi
+AU  - Liu, Qiang
+AU  - Zhang, Hao
+AU  - Zhao, Gege
+AU  - Wei, Lijun
+AU  - Zhang, Ding
+AU  - Yu, Ailin
+AU  - Chen, Xin
+PY  - 2019
+DA  - 2019/09/29
+JO  - International Journal of Computer Integrated Manufacturing
+T2  - International Journal of Computer Integrated Manufacturing
+SN  - 0951-192X
+VL  - 34
+IS  - 7-8
+SP  - 783
+EP  - 800
+DO  - 10.1080/0951192x.2019.1667032
+UR  - https://doi.org/10.1080/0951192x.2019.1667032
+AB  - Current mass individualisation and service-oriented paradigm calls for high flexibility and agility in the warehouse system to adapt changes in products. This paper proposes a novel digital twin-driven joint optimisation approach for warehousing in large-scale automated high-rise warehouse product-service system. A Digital Twin System is developed to aggregate real-time data from physical warehouse product-service system and then to map it to the cyber model. A joint optimisation model on how to timely optimise stacked packing and storage assignment of warehouse product-service system is integrated to the Digital Twin System. Through perceiving online data from the physical warehouse product-service system, periodical optimal decisions can be obtained via the joint optimisation model and then fed back to the semi-physical simulation engine in the Digital Twin System for verifying the implementation result. A demonstrative prototype is developed and verified with a case study of a tobacco warehouse product-service system. The proposed approach can maximise the utilisation and efficiency of the large-scale automated high-rise warehouse product-service system.
+KW  - digital twin
+KW  - product-service systems
+KW  - joint optimisation
+KW  - storage location assignment
+KW  - warehouse order picking
+KW  - real-time data aggregation
+KW  - semi-physical simulation
+KW  - tobacco warehouses
+LA  - en
+M3  - article
+N1  - OpenAlex ID: https://openalex.org/W2978435286; cited by: 226
+ER  - 

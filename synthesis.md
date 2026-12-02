@@ -1,0 +1,62 @@
+# Phase 4 – Synthesis
+
+Topic: Digital twins for warehouse and logistics operations.
+Basis: the full texts of 7 papers (shortlist). NotebookLM gave a first version; every number below was then checked in the PDF text (see `prisma_log.md`, Decision 19).
+
+## 1. Source matrix
+
+| # | Paper | Method and data | Digital twin and process | Main result (from the paper) | Limits named by the authors |
+|---|-------|-----------------|--------------------------|------------------------------|-----------------------------|
+| 1 | Li et al. (2026), *Nature Communications* | Field deployment and field test; 146 parcel distribution centres (about 30% of the company's centres) | Parcel-sorting twin fed by industrial IoT data, with a tree-search optimiser; process: sorting | Average sorting throughput +10.56%, peak +7.72%, recirculated parcels −60.81%, compared with the method used in the field before | Needs good operational data; high computing effort; limited adaptability; the twin software is proprietary |
+| 2 | Alam et al. (2026), *ICT Express* | Literature review of AI-based digital twins in warehouses | Many types; processes: routing of vehicles, storage, task allocation | Collects results of other studies (for example 11.11% higher efficiency for Q-learning route planning); says that economic effects and ROI "have not been thoroughly explored" | No own empirical data; human–AI collaboration is "still in its early stages" |
+| 3 | Ali et al. (2026), *Logistics* | Expert study with the Best–Worst Method; 6 experts with more than 10 years of experience; Gurgaon, India | No twin built; ranks 9 critical success factors for adoption | Top factors: collaborative learning (weight 0.188), contextual training (0.170), gamification elements (0.153) | Small expert group from one region; no real-world test; effects over time not studied |
+| 4 | Drissi Elbouzidi et al. (2025), *Cleaner Logistics and Supply Chain* | Single case study; 28,000 m2 warehouse of a logistics service provider in France | Carbon-accounting twin that uses WMS and sensor data; process: all warehouse activities | Twin results differ by 12–23% from conventional carbon accounting; it shows hotspots that the standard method hides (employee commuting, packaging) | One site; data gaps filled with assumptions; up-front investment and link to existing WMS are barriers |
+| 5 | Rizqi et al. (2024), *Decision Analytics Journal* | Simulation study; one smart warehouse in Taiwan | Twin in FlexSim based on the Asset Administration Shell standard; process: capacity of automated guided vehicles | A standard architecture that can monitor, control and optimise; best load capacity found for 5 vehicles | "Does not reach the physical implementation stage"; asks for "an economical way to implement DT" |
+| 6 | Guerrazzi et al. (2024), *Flexible Services and Manufacturing Journal* | Single case study; logistics hub of a tyre distributor; 30 days (24 for validation, 6 for use) | Simulation twin fed with WMS, ERP and PLC data at the end of each day; process: picking and outbound loading | Average cycle-time error below 5% in validation; 198 scenarios; an early completion point gives faster picking (260 s) but more overlaps (32) than a late one (415 s, 3 overlaps) | Short period, no seasonal effects; barriers in practice: lack of specialists and "lack of integration between IT systems" |
+| 7 | Pracucci (2024), *Applied Sciences* | Design study with user stories; one engineer-to-order manufacturer | Design of a twin with IoT, BIM and AI; process: outdoor warehouse, optimisation and safety | 26 user stories, 19 of them (73%) about efficiency; "preliminary testing results are not yet available" | One use case; impact on KPIs still has to be measured |
+
+## 2. Where the papers disagree
+
+1. **How strong is the evidence for better performance?** Li et al. (2026) measure gains in 146 centres. Guerrazzi et al. (2024) and Drissi Elbouzidi et al. (2025) each study one site for a short time. Rizqi et al. (2024) and Pracucci (2024) report no measured effect in a real warehouse. At the same time, Alam et al. (2026) and Ali et al. (2026) repeat general benefit figures from other literature (Ali et al.: order processing time reduced by "approximately 15–20%"). So the general claims are larger than what most case studies in this set can show.
+2. **Technology or organisation?** Li et al. (2026), Rizqi et al. (2024) and Alam et al. (2026) explain success with data quality, algorithms and standards. Ali et al. (2026) rank learning and training practices highest, and Pracucci (2024) starts from the needs of the workers. Drissi Elbouzidi et al. (2025) stand in the middle: the twin works technically, but wide use "requires a cultural shift".
+3. **How mature is the technology?** Li et al. (2026) show a twin that runs at industrial scale, but inside one company and with proprietary software. Rizqi et al. (2024) argue that without a standard "each industry will have its own DT" without integration. Both can be true: maturity inside one firm, no maturity between firms.
+4. **Can enterprise systems deliver the data?** Guerrazzi et al. (2024) feed their twin from WMS and ERP, but with a file export once per day. Drissi Elbouzidi et al. (2025) show that the WMS has no activity data for most resources (their Table 3), so the twin must create these data itself.
+
+## 3. Three research gaps for Business Informatics
+
+**Gap 1 – The economic value is not measured.**
+Alam et al. (2026) state that ROI and long-term financial sustainability "have not been thoroughly explored". The other six papers do not use the terms ROI, return on investment or payback at all. They report operational measures only (throughput, cycle time, emissions). Rizqi et al. (2024) ask for "an economical way to implement DT", and Drissi Elbouzidi et al. (2025) name the up-front investment as a barrier for small organisations. Missing: studies that compare the cost of a warehouse digital twin with its financial benefit, especially for small and medium enterprises.
+
+**Gap 2 – Integration with enterprise information systems is weak and not standardised.**
+Guerrazzi et al. (2024) connect the twin to WMS and ERP only through a daily file and name the "lack of integration between IT systems" as a barrier. Drissi Elbouzidi et al. (2025) say the twin should "pull data from and push insights to" existing systems, which is not reached yet. Rizqi et al. (2024) propose a standard but do not implement it physically. The only large deployment (Li et al., 2026) is proprietary. Missing: tested, open reference architectures for a two-way, near real-time link between digital twin, WMS and ERP.
+
+**Gap 3 – Adoption by people and long-term use in daily decisions are not studied.**
+Ali et al. (2026) find that organisational factors matter most, but their result rests on six experts, and they ask for "real-world testing". Pracucci (2024) collects user needs but has no results from use. Guerrazzi et al. (2024) observe managers using the twin for only six days. Alam et al. (2026) see human–AI collaboration at an early stage. Missing: long-term field studies that measure whether managers and workers really use the twin, and how it changes their decisions.
+
+## 4. Synthesis paragraph – draft (version 2, before Paperpal)
+
+> Recent studies agree that digital twins can support decisions in warehouses, but the strength of the evidence differs a lot. Li et al. (2026) report the strongest results: their digital twin for parcel sorting runs in 146 distribution centres and increased average sorting throughput by 10.56%. Guerrazzi et al. (2024) and Drissi Elbouzidi et al. (2025) each tested a digital twin in one real warehouse, for picking strategies and for carbon accounting, but only for a short period. In contrast, Rizqi et al. (2024) stay at the level of simulation, and Pracucci (2024) presents a design without test results. The authors also disagree about what makes a digital twin successful. Li et al. (2026) and Rizqi et al. (2024) focus on data, algorithms and standards, while Ali et al. (2026) find that organisational practices such as collaborative learning and training are the most important success factors. Finally, the review by Alam et al. (2026) notes that return on investment has not been thoroughly explored, and none of the other six papers reports it. Overall, the technical benefits are shown in single cases, but the economic value, the integration with enterprise systems and the adoption by employees are still weakly studied.
+
+## 5. References (APA 7)
+
+Alam, M. M., Ugli, R. A. N., Tanha, K. J., & Jun, T. (2026). AI-enhanced digital twin systems for warehouse logistics optimization: A review of challenges with solutions and future directions. *ICT Express, 12*(2), 459–479. https://doi.org/10.1016/j.icte.2026.01.009
+
+Ali, S. S., Marmolejo-Saucedo, J. A., Piedra, R. L., & Weber, G.-W. (2026). Integrating digital twins into smart warehousing: A practice-based view framework for identifying and prioritizing critical success factors. *Logistics, 10*(4), Article 73. https://doi.org/10.3390/logistics10040073
+
+Drissi Elbouzidi, A., Rosin, F., Pellerin, R., Lamouri, S., & Ait El Cadi, A. (2025). Leveraging digital twins for enhanced sustainable warehouse management. *Cleaner Logistics and Supply Chain, 17*, Article 100287. https://doi.org/10.1016/j.clscn.2025.100287
+
+Guerrazzi, E., Mininno, V., & Aloini, D. (2024). Balancing picking and outbound loading efficiency in an SBS/RS through a digital twin. *Flexible Services and Manufacturing Journal*. Advance online publication. https://doi.org/10.1007/s10696-024-09554-w
+
+Li, R., Zhang, W., Tian, Y., Liu, R., Huang, B., Liao, L., Song, X., Qin, X., Zhang, H., Cui, S., & Huang, C. (2026). Digital twin based sorting optimization for parcel distribution centers in logistics networks. *Nature Communications, 17*(1), Article 10199. https://doi.org/10.1038/s41467-026-76915-4
+
+Pracucci, A. (2024). Designing digital twin with IoT and AI in warehouse to support optimization and safety in engineer-to-order manufacturing process for prefabricated building products. *Applied Sciences, 14*(15), Article 6835. https://doi.org/10.3390/app14156835
+
+Rizqi, Z. U., Chou, S.-Y., & Cahyo, W. N. (2024). A simulation-based digital twin for smart warehouse: Towards standardization. *Decision Analytics Journal, 12*, Article 100509. https://doi.org/10.1016/j.dajour.2024.100509
+
+## 6. Synthesis paragraph – polished with Paperpal (2 Dec 2026)
+
+Tool steps: Rewrite > Make Academic (run in two parts, because the free plan allows 150 words per run), then the Grammar check (1 suggestion accepted). One manual correction after Paperpal, marked in the log: the sentence about return on investment was changed so that it is clear that the count of papers is our own finding and not a statement by Alam et al.
+
+> Recent research consistently indicates that digital twins can facilitate decision-making in warehouse operations; however, the robustness of the evidence varies significantly. Li et al. (2026) provide the most compelling findings, demonstrating that their digital twin for parcel sorting, implemented in 146 distribution centers, enhanced average sorting throughput by 10.56%. In contrast, Guerrazzi et al. (2024) and Drissi Elbouzidi et al. (2025) each evaluated a digital twin in a single operational warehouse, focusing on picking strategies and carbon accounting, albeit for limited durations. Conversely, Rizqi et al. (2024) remain at the simulation stage, while Pracucci (2024) offers a design without accompanying test results. The authors present differing views on the determinants of a successful digital twin. Li et al. (2026) and Rizqi et al. (2024) emphasize the significance of data, algorithms, and standards. In contrast, Ali et al. (2026) argue that organizational practices, such as collaborative learning and training, are the primary success factors. Alam et al. (2026) further highlight that return on investment remains insufficiently examined, and none of the other six studies addresses it. While technical benefits are demonstrated in isolated cases, the economic value, integration with enterprise systems, and employee adoption remain underexplored.
+
+Paperpal output before the manual correction (sentence 8): "Alam et al. (2026) further highlight that the aspect of return on investment remains insufficiently examined, with none of the other six studies addressing it."
